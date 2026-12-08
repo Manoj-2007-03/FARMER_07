@@ -269,28 +269,34 @@ def get_scheme_response(query: str = "") -> dict[str, Any]:
 async def _forward_complaint_to_admin(payload: dict[str, Any]) -> None:
     """Best-effort non-blocking forward of WhatsApp complaints to the Admin Dashboard."""
     settings = get_settings()
-    if not settings.admin_dashboard_webhook_url:
+    raw_url = (settings.admin_dashboard_webhook_url or "").strip().rstrip("/")
+    if not raw_url:
         print("[dashboard-forward] SKIPPED: ADMIN_DASHBOARD_WEBHOOK_URL is empty", flush=True)
         return
-    try:
-        raw = json.dumps(payload, separators=(",", ":"))
-        sig = hmac.new(
-            settings.admin_dashboard_webhook_secret.encode(),
-            raw.encode(),
-            hashlib.sha256,
-        ).hexdigest()
-        client = get_http_client()
-        resp = await client.post(
-            settings.admin_dashboard_webhook_url,
-            content=raw,
-            headers={"Content-Type": "application/json", "X-Webhook-Signature": sig},
-            timeout=60.0,
-        )
-        print(f"[dashboard-forward] {payload.get('complaint_id')} -> {resp.status_code} {resp.text[:200]}", flush=True)
-    except Exception as exc:
-        print(f"[dashboard-forward] FAILED {payload.get('complaint_id')}: {exc!r}", flush=True)
-        
+    url = raw_url if raw_url.endswith("/api/integrations/whatsapp/complaints") else f"{raw_url}/api/integrations/whatsapp/complaints"
 
+    raw = json.dumps(payload, separators=(",", ":"))
+    sig = hmac.new(
+        settings.admin_dashboard_webhook_secret.encode(),
+        raw.encode(),
+        hashlib.sha256,
+    ).hexdigest()
+    client = get_http_client()
+    for attempt in range(3):
+        try:
+            resp = await client.post(
+                url,
+                content=raw,
+                headers={"Content-Type": "application/json", "X-Webhook-Signature": sig},
+                timeout=60.0,
+            )
+            print(f"[dashboard-forward] {payload.get('complaint_id')} -> {resp.status_code} {resp.text[:200]}", flush=True)
+            if resp.status_code < 500:
+                return
+        except Exception as exc:
+            print(f"[dashboard-forward] attempt={attempt + 1} FAILED {payload.get('complaint_id')}: {exc!r}", flush=True)
+        if attempt < 2:
+            await asyncio.sleep(3.0 * (attempt + 1))
 
 def register_complaint(
     channel: str,
