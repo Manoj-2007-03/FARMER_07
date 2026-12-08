@@ -3,6 +3,7 @@
 Never fabricates forecasts or substitutes a wrong district when a location is unknown or unreachable.
 """
 
+import asyncio
 import time
 from typing import Any
 
@@ -64,8 +65,8 @@ async def _geocode_place(place_name: str) -> tuple[float, float, str, str] | Non
     url = "https://geocoding-api.open-meteo.com/v1/search"
     params = {"name": place_name.strip(), "count": 5, "language": "en", "format": "json"}
     try:
-        client = get_http_client(timeout=6.0)
-        resp = await client.get(url, params=params)
+        client = get_http_client(timeout=10.0)
+        resp = await client.get(url, params=params, timeout=10.0)
         resp.raise_for_status()
         results = resp.json().get("results") or []
     except Exception:
@@ -125,10 +126,21 @@ async def fetch_live_weather(location_query: str) -> dict[str, Any]:
         "&timezone=Asia%2FKolkata&forecast_days=5"
     )
     try:
-        client = get_http_client(timeout=6.0)
-        resp = await client.get(url)
-        resp.raise_for_status()
-        data = resp.json()
+        client = get_http_client(timeout=10.0)
+        data = None
+        last_exc: Exception | None = None
+        for attempt in range(2):
+            try:
+                resp = await client.get(url, timeout=10.0)
+                resp.raise_for_status()
+                data = resp.json()
+                break
+            except Exception as exc:
+                last_exc = exc
+                if attempt == 0:
+                    await asyncio.sleep(0.4)
+        if data is None:
+            raise last_exc or RuntimeError("Weather request failed")
 
         curr = data["current"]
         daily = data["daily"]
@@ -220,7 +232,8 @@ async def fetch_live_weather(location_query: str) -> dict[str, Any]:
         }
         _WEATHER_CACHE[weather_key] = (time.monotonic(), result)
         return result.copy()
-    except Exception:
+    except Exception as exc:
+        print(f"[weather-live] FAILED {location_query}: {exc!r}", flush=True)
         return {
             "found": resolved,
             "live": False,

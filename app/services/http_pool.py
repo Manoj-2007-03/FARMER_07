@@ -16,7 +16,7 @@ def get_http_client(timeout: float = 12.0) -> httpx.AsyncClient:
     client = _LOOP_CLIENTS.get(loop)
     if client is None or client.is_closed:
         client = httpx.AsyncClient(
-            timeout=timeout,
+            timeout=max(timeout, 12.0),
             limits=httpx.Limits(max_connections=30, max_keepalive_connections=15),
         )
         _LOOP_CLIENTS[loop] = client

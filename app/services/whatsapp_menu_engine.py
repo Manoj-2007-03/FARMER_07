@@ -68,7 +68,7 @@ async def _get_bot_config() -> dict[str, Any]:
         return _CONFIG_CACHE[1]
     fallback = {"categories": DEFAULT_COMPLAINT_CATEGORIES, "features": DEFAULT_FEATURES}
     try:
-        client = get_http_client(timeout=1.5)
+        client = get_http_client()
         admin_base = get_settings().admin_dashboard_webhook_url.split("/api/")[0].rstrip("/")
         resp = await client.get(f"{admin_base}/api/bot-config", timeout=8.0)
         if resp.is_success:
