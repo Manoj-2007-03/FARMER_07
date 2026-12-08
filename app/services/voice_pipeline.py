@@ -20,6 +20,7 @@ from app.services.brain import handle_query
 from app.services.http_pool import get_http_client
 from app.services.multilingual import save_last_reply_for_farmer
 from app.services.voice_stt import SUPPORTED_VOICE_LANGS, transcribe_audio
+from app.services.whatsapp_menu_engine import get_session
 from app.services.voice_tts import (
     _transcode_mp3_to_ogg_opus,
     build_spoken_english_weather,
@@ -384,8 +385,21 @@ async def process_voice_message(msg: dict, sender: str) -> dict[str, Any]:
         out["delivery"] = await _text(sender, message)
         return out
 
-    # 3. speech to text
-    stt = await transcribe_audio(stt_bytes, stt_mime)
+    # 3. speech to text (with optional session context for cross-checking place/crop names)
+    context_parts: list[str] = []
+    try:
+        sess = get_session(sender)
+        st = sess.get("state") or {}
+        if st.get("district_en"):
+            context_parts.append(f"District: {st['district_en']}")
+        if st.get("village"):
+            context_parts.append(f"Village: {st['village']}")
+        if st.get("category_label"):
+            context_parts.append(f"Topic: {st['category_label']}")
+    except Exception:
+        pass
+    context_hint = ", ".join(context_parts)
+    stt = await (transcribe_audio(stt_bytes, stt_mime, context_hint=context_hint) if context_hint else transcribe_audio(stt_bytes, stt_mime))
     if not stt.ok:
         out["status"] = f"stt_{stt.reason}"
         if stt.reason == "no_api_key":
@@ -402,6 +416,11 @@ async def process_voice_message(msg: dict, sender: str) -> dict[str, Any]:
         out["status"] = "unclear_or_unknown_language"
         message = _UNCLEAR.get(lang, _UNCLEAR_BILINGUAL) if lang in SUPPORTED_VOICE_LANGS else _UNCLEAR_BILINGUAL
         out["delivery"] = await _text(sender, message)
+        return out
+
+    if getattr(stt, "needs_clarification", False) and getattr(stt, "clarification_question", None):
+        out["status"] = "needs_clarification"
+        out["delivery"] = await _text(sender, str(stt.clarification_question))
         return out
 
     logger.info("Voice transcribed from=%s lang=%s chars=%d conf=%.2f", tag, lang, len(stt.transcript), stt.confidence)
