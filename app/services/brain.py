@@ -266,6 +266,9 @@ def get_scheme_response(query: str = "") -> dict[str, Any]:
     }
 
 
+_BG_TASKS: set[asyncio.Task[Any]] = set()
+
+
 async def _forward_complaint_to_admin(payload: dict[str, Any]) -> None:
     """Best-effort non-blocking forward of WhatsApp complaints to the Admin Dashboard."""
     settings = get_settings()
@@ -275,10 +278,11 @@ async def _forward_complaint_to_admin(payload: dict[str, Any]) -> None:
         return
     url = raw_url if raw_url.endswith("/api/integrations/whatsapp/complaints") else f"{raw_url}/api/integrations/whatsapp/complaints"
 
+    secret = (settings.admin_dashboard_webhook_secret or "").strip()
     raw = json.dumps(payload, separators=(",", ":"))
     sig = hmac.new(
-        settings.admin_dashboard_webhook_secret.encode(),
-        raw.encode(),
+        secret.encode("utf-8"),
+        raw.encode("utf-8"),
         hashlib.sha256,
     ).hexdigest()
     client = get_http_client()
@@ -317,7 +321,7 @@ def register_complaint(
         )
     try:
         loop = asyncio.get_running_loop()
-        loop.create_task(
+        task = loop.create_task(
             _forward_complaint_to_admin(
                 {
                     "complaint_id": tracking_id,
@@ -331,6 +335,8 @@ def register_complaint(
                 }
             )
         )
+        _BG_TASKS.add(task)
+        task.add_done_callback(_BG_TASKS.discard)
     except RuntimeError:
         pass
     reply_ta = (

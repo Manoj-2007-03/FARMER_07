@@ -372,21 +372,6 @@ async def _finalize_complaint(sender: str, lang: str, state: dict[str, Any]) -> 
             (complaint_id, sender, district, category_canonical, desc, created_at),
         )
 
-    asyncio.create_task(
-        _forward_complaint_to_admin(
-            {
-                "complaint_id": complaint_id,
-                "farmer_name": "WhatsApp Farmer",
-                "phone_number": sender,
-                "category": category_canonical,
-                "description": desc,
-                "district": district,
-                "village": village,
-                "submitted_at": created_at,
-            }
-        )
-    )
-
     save_session(sender, lang, "menu", "idle", {}, [])
     msg = format_complaint_final(
         lang=lang,
@@ -403,6 +388,18 @@ async def _finalize_complaint(sender: str, lang: str, state: dict[str, Any]) -> 
             {"id": "nav_main", "title": _t(lang, "Main Menu", "முகப்பு மெனு")},
             {"id": "nav_complain", "title": _t(lang, "New Complaint", "புதிய புகார்")},
         ],
+    )
+    await _forward_complaint_to_admin(
+        {
+            "complaint_id": complaint_id,
+            "farmer_name": "WhatsApp Farmer",
+            "phone_number": sender,
+            "category": category_canonical,
+            "description": desc,
+            "district": district,
+            "village": village,
+            "submitted_at": created_at,
+        }
     )
     return {"type": "complaint_registered", "complaint_id": complaint_id, "delivery": res}
 
