@@ -70,7 +70,7 @@ async def _get_bot_config() -> dict[str, Any]:
     try:
         client = get_http_client(timeout=1.5)
         admin_base = get_settings().admin_dashboard_webhook_url.split("/api/")[0].rstrip("/")
-        resp = await client.get(f"{admin_base}/api/bot-config")
+        resp = await client.get(f"{admin_base}/api/bot-config", timeout=8.0)
         if resp.is_success:
             data = resp.json()
             cats = [c for c in (data.get("categories") or []) if c.get("enabled", True)]
