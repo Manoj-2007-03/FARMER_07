@@ -270,6 +270,7 @@ async def _forward_complaint_to_admin(payload: dict[str, Any]) -> None:
     """Best-effort non-blocking forward of WhatsApp complaints to the Admin Dashboard."""
     settings = get_settings()
     if not settings.admin_dashboard_webhook_url:
+        print("[dashboard-forward] SKIPPED: ADMIN_DASHBOARD_WEBHOOK_URL is empty", flush=True)
         return
     try:
         raw = json.dumps(payload, separators=(",", ":"))
@@ -278,14 +279,15 @@ async def _forward_complaint_to_admin(payload: dict[str, Any]) -> None:
             raw.encode(),
             hashlib.sha256,
         ).hexdigest()
-        client = get_http_client(timeout=4.0)
-        await client.post(
+        client = get_http_client(timeout=60.0)
+        resp = await client.post(
             settings.admin_dashboard_webhook_url,
             content=raw,
             headers={"Content-Type": "application/json", "X-Webhook-Signature": sig},
         )
-    except Exception:
-        pass
+        print(f"[dashboard-forward] {payload.get('complaint_id')} -> {resp.status_code} {resp.text[:200]}", flush=True)
+    except Exception as exc:
+        print(f"[dashboard-forward] FAILED {payload.get('complaint_id')}: {exc!r}", flush=True)
 
 
 def register_complaint(
