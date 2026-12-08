@@ -1,5 +1,7 @@
+# Farmer Helpline - Render Blueprint (3 services, all free tier)
+# After first deploy, set every "sync: false" value in the Render dashboard.
 services:
-  # 1. WhatsApp AI Bot + Dial IVR (FastAPI)
+  # 1. FastAPI: WhatsApp bot + Dial IVR
   - type: web
     name: farmer-helpline-bot
     runtime: python
@@ -11,25 +13,36 @@ services:
       - key: PYTHON_VERSION
         value: 3.11.9
       - key: WHATSAPP_VERIFY_TOKEN
-        value: farmer-helpline-verify-2026
+        sync: false
       - key: WHATSAPP_ACCESS_TOKEN
         sync: false
       - key: WHATSAPP_PHONE_NUMBER_ID
+        sync: false
+      - key: WHATSAPP_APP_SECRET
+        sync: false
+      - key: GEMINI_API_KEY
         sync: false
       - key: GROQ_API_KEY
         sync: false
       - key: SARVAM_API_KEY
         sync: false
-      - key: GEMINI_API_KEY
-        sync: false
       - key: DATA_GOV_API_KEY
         sync: false
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: TWILIO_PHONE_NUMBER
+        sync: false
+      # Full URL of the admin server, e.g.
+      # https://agri-admin-server.onrender.com/api/integrations/whatsapp/complaints
       - key: ADMIN_DASHBOARD_WEBHOOK_URL
         sync: false
+      # Must be the SAME value as WHATSAPP_WEBHOOK_SECRET on agri-admin-server
       - key: ADMIN_DASHBOARD_WEBHOOK_SECRET
-        value: agri-whatsapp-bridge-secret-2026
+        sync: false
 
-  # 2. Admin Grievance Backend (Node.js + Express + Socket.IO + MongoDB Atlas)
+  # 2. Node/Express + Socket.IO admin backend (needs MongoDB Atlas free cluster)
   - type: web
     name: agri-admin-server
     runtime: node
@@ -39,22 +52,30 @@ services:
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:
+      - key: NODE_VERSION
+        value: 20
       - key: MONGODB_URI
         sync: false
       - key: JWT_SECRET
         generateValue: true
       - key: WHATSAPP_WEBHOOK_SECRET
-        value: agri-whatsapp-bridge-secret-2026
+        sync: false
+      # URL of agri-admin-ui, e.g. https://agri-admin-ui.onrender.com (no trailing slash)
       - key: CLIENT_ORIGIN
         sync: false
 
-  # 3. Admin Grievance Dashboard UI (React + Vite Static Site)
+  # 3. React admin dashboard (static)
   - type: web
     name: agri-admin-ui
     runtime: static
     rootDir: admin-dashboard/client
     buildCommand: npm install && npm run build
     staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
     envVars:
+      # URL of agri-admin-server, e.g. https://agri-admin-server.onrender.com
       - key: VITE_API_BASE_URL
         sync: false
