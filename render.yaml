@@ -1,0 +1,60 @@
+services:
+  # 1. WhatsApp AI Bot + Dial IVR (FastAPI)
+  - type: web
+    name: farmer-helpline-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: WHATSAPP_VERIFY_TOKEN
+        value: farmer-helpline-verify-2026
+      - key: WHATSAPP_ACCESS_TOKEN
+        sync: false
+      - key: WHATSAPP_PHONE_NUMBER_ID
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: SARVAM_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: DATA_GOV_API_KEY
+        sync: false
+      - key: ADMIN_DASHBOARD_WEBHOOK_URL
+        sync: false
+      - key: ADMIN_DASHBOARD_WEBHOOK_SECRET
+        value: agri-whatsapp-bridge-secret-2026
+
+  # 2. Admin Grievance Backend (Node.js + Express + Socket.IO + MongoDB Atlas)
+  - type: web
+    name: agri-admin-server
+    runtime: node
+    rootDir: admin-dashboard/server
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: WHATSAPP_WEBHOOK_SECRET
+        value: agri-whatsapp-bridge-secret-2026
+      - key: CLIENT_ORIGIN
+        sync: false
+
+  # 3. Admin Grievance Dashboard UI (React + Vite Static Site)
+  - type: web
+    name: agri-admin-ui
+    runtime: static
+    rootDir: admin-dashboard/client
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        sync: false

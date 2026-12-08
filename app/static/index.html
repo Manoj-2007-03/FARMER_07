@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmer Helpline — Two Doors, One Brain (Stage 1)</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">🌾</div>
+      <div>
+        <h1>Farmer Helpline <span class="badge">Stage 1: Core Demo</span></h1>
+        <p class="subtitle">Two Doors, One Brain — Tamil-First Dial IVR &amp; WhatsApp Bot</p>
+      </div>
+    </div>
+    <div class="topbar-controls">
+      <label class="control-group">
+        <span>District</span>
+        <select id="districtSelect">
+          <option value="madurai">Madurai (மதுரை)</option>
+          <option value="thanjavur">Thanjavur (தஞ்சாவூர்)</option>
+          <option value="coimbatore">Coimbatore (கோவை)</option>
+          <option value="salem">Salem (சேலம்)</option>
+          <option value="trichy">Trichy (திருச்சி)</option>
+          <option value="chennai">Chennai (சென்னை)</option>
+        </select>
+      </label>
+      <label class="control-group">
+        <span>Voice Output</span>
+        <button id="ttsToggle" class="pill-btn active" type="button">🔊 Audio On</button>
+      </label>
+      <div id="aiModeBadge" class="status-pill">Checking...</div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- DOOR 1: DIAL SYSTEM -->
+    <section class="panel dial-panel">
+      <div class="panel-header">
+        <div>
+          <span class="door-tag">Door 1</span>
+          <h2>The Dial System (IVR)</h2>
+        </div>
+        <span class="mini-note">No internet • Any button phone</span>
+      </div>
+
+      <div class="feature-phone">
+        <div class="phone-speaker"></div>
+        <div class="phone-screen">
+          <div class="call-status-bar">
+            <span id="callStatusText">Ready • 1800-FARM-HELP</span>
+            <span id="callTimer">00:00</span>
+          </div>
+          <div id="ivrTranscript" class="ivr-transcript">
+            <div class="ivr-msg system">
+              Press the green <strong>Call</strong> button to start a Tamil voice call.
+            </div>
+          </div>
+        </div>
+
+        <div class="voice-bar">
+          <button id="ivrMicBtn" class="mic-btn" type="button" disabled>🎤 Speak Tamil</button>
+          <button class="chip-btn" type="button" onclick="sendIvrSpeech('Tomorrow mazhai varuma?')">"Tomorrow mazhai varuma?"</button>
+          <button class="chip-btn" type="button" onclick="sendIvrSpeech('தக்காளி விலை என்ன?')">"தக்காளி விலை?"</button>
+        </div>
+
+        <div class="call-actions">
+          <button id="startCallBtn" class="call-btn start" type="button">📞 Call</button>
+          <button id="endCallBtn" class="call-btn end" type="button" disabled>✖ End</button>
+        </div>
+
+        <div class="keypad">
+          <button class="key" data-digit="1">1<span>Weather</span></button>
+          <button class="key" data-digit="2">2<span>Prices</span></button>
+          <button class="key" data-digit="3">3<span>Schemes</span></button>
+          <button class="key" data-digit="4">4<span>Report</span></button>
+          <button class="key" data-digit="5">5<span>Soil</span></button>
+          <button class="key" data-digit="6">6<span>Pests</span></button>
+          <button class="key" data-digit="7">7<span>Claims</span></button>
+          <button class="key" data-digit="8">8<span>Tools</span></button>
+          <button class="key" data-digit="9">9<span>Storage</span></button>
+          <button class="key" data-digit="*">*<span>Menu</span></button>
+          <button class="key" data-digit="0">0<span>AI Ask</span></button>
+          <button class="key" data-digit="#">#<span>Repeat</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOOR 2: WHATSAPP BOT -->
+    <section class="panel wa-panel">
+      <div class="panel-header">
+        <div>
+          <span class="door-tag wa">Door 2</span>
+          <h2>The WhatsApp Bot</h2>
+        </div>
+        <span class="mini-note">Text • Voice Note • Plant Photo</span>
+      </div>
+
+      <div class="smartphone">
+        <div class="wa-header">
+          <div class="wa-avatar">🌱</div>
+          <div>
+            <div class="wa-title">உழவர் உதவி மையம் (Farmer Bot)</div>
+            <div class="wa-sub">Online • Connected to Shared Brain</div>
+          </div>
+        </div>
+
+        <div id="waChat" class="wa-chat">
+          <div class="wa-msg bot">
+            <div class="ta">வணக்கம்! நான் உழவர் உதவி பாட். செடி புகைப்படம் அனுப்பலாம், அல்லது வானிலை, விலை, PM-KISAN திட்டம் பற்றி கேட்கலாம்.</div>
+            <div class="en">Vanakkam! Send a sick plant photo for diagnosis, or ask about weather, market prices, PM-KISAN scheme, or price alerts.</div>
+          </div>
+        </div>
+
+        <div class="wa-quick-chips">
+          <button type="button" onclick="sendWaQuick('PM-KISAN scheme details')">PM-KISAN</button>
+          <button type="button" onclick="sendWaQuick('Tomato price today')">Tomato Price</button>
+          <button type="button" onclick="sendWaQuick('Alert me when tomato price crosses 35')">+ Price Alert</button>
+          <button type="button" onclick="sendWaQuick('Fake fertilizer complaint in Madurai')">Report Fake</button>
+        </div>
+
+        <div class="wa-input-bar">
+          <label class="attach-btn" title="Upload Plant Photo">
+            📷
+            <input id="plantPhotoInput" type="file" accept="image/*" hidden />
+          </label>
+          <button id="waMicBtn" class="wa-mic-btn" type="button" title="Tamil Voice Note">🎤</button>
+          <input id="waTextInput" type="text" placeholder="Type in Tamil or English..." />
+          <button id="waSendBtn" class="wa-send-btn" type="button">Send</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONE BRAIN: LIVE DATABASE & PROACTIVE ALERTS -->
+    <section class="panel brain-panel">
+      <div class="panel-header">
+        <div>
+          <span class="door-tag brain">One Brain</span>
+          <h2>Live Backend &amp; Database</h2>
+        </div>
+        <button id="triggerAlertsBtn" class="alert-trigger-btn" type="button">🔔 Trigger Price Alerts</button>
+      </div>
+
+      <div class="brain-cards">
+        <div class="brain-card">
+          <h3>📋 Registered Complaints <span id="complaintCount" class="count-pill">0</span></h3>
+          <div id="complaintsList" class="card-list empty">No complaints yet.</div>
+        </div>
+
+        <div class="brain-card">
+          <h3>🌿 Plant Photo Diagnoses <span id="diagnosisCount" class="count-pill">0</span></h3>
+          <div id="diagnosesList" class="card-list empty">Upload a plant photo in WhatsApp to test.</div>
+        </div>
+
+        <div class="brain-card">
+          <h3>📈 Active Price Alerts <span id="alertCount" class="count-pill">0</span></h3>
+          <div id="alertsList" class="card-list empty">No active price alerts.</div>
+        </div>
+
+        <div class="brain-card">
+          <h3>🧠 Shared Brain Activity Log <span id="logCount" class="count-pill">0</span></h3>
+          <div id="logsList" class="card-list empty">Waiting for calls or messages...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
