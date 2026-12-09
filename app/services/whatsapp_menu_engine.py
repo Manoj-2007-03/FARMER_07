@@ -10,6 +10,7 @@ Integrates:
 import asyncio
 import json
 import re
+import secrets
 import time
 from typing import Any
 
@@ -342,7 +343,8 @@ async def _send_complain_confirm(sender: str, lang: str, state: dict[str, Any], 
 def _next_fas_complaint_id(conn) -> str:
     row = conn.execute("SELECT COUNT(*) FROM complaints").fetchone()
     seq = int(row[0]) + 1 if row else 1
-    return f"FAS2026{seq:04d}"
+    suffix = secrets.token_hex(2).upper()
+    return f"FAS2026{seq:04d}{suffix}"
 
 
 async def _finalize_complaint(sender: str, lang: str, state: dict[str, Any]) -> dict[str, Any]:

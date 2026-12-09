@@ -1,3 +1,4 @@
+import secrets
 import sqlite3
 from contextlib import contextmanager
 from datetime import datetime, timezone
@@ -213,4 +214,5 @@ def now_iso() -> str:
 def next_tracking_id(conn: sqlite3.Connection) -> str:
     row = conn.execute("SELECT COALESCE(MAX(id), 0) + 1 AS next_id FROM complaints").fetchone()
     seq = int(row["next_id"]) if row else 1
-    return f"FH-2026-{seq:04d}"
+    suffix = secrets.token_hex(2).upper()
+    return f"FH-2026-{seq:04d}-{suffix}"
