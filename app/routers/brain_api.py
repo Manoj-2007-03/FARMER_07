@@ -6,7 +6,7 @@ from pydantic import BaseModel
 from app.data.crop_manuals import find_crop_manual, format_crop_manual_reply
 from app.data.sample_data import MARKET_PRICES
 from app.database import get_db
-from app.services.farmer_profile import get_farmer_profile, upsert_farmer_profile
+from app.services.farmer_profile import delete_farmer_profile, get_farmer_profile, upsert_farmer_profile
 from app.services.brain import (
     get_complaint_status,
     get_market_price_response,
@@ -189,6 +189,12 @@ def read_farmer_profile(farmer_phone: str):
 @router.post("/profile/{farmer_phone}")
 def save_farmer_profile(farmer_phone: str, req: FarmerProfileRequest):
     return upsert_farmer_profile(farmer_phone, **req.model_dump())
+
+
+@router.delete("/profile/{farmer_phone}")
+def remove_farmer_profile(farmer_phone: str):
+    deleted = delete_farmer_profile(farmer_phone)
+    return {"farmer_phone": farmer_phone, "deleted": deleted}
 
 
 @router.get("/logs")

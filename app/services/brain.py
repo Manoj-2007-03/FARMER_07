@@ -17,7 +17,14 @@ from app.services.agri_knowledge import (
     try_simple_fast_reply,
 )
 from app.services.agri_prompt import BILINGUAL_FORMAT_SUFFIX, MASTER_SYSTEM_PROMPT
-from app.services.farmer_profile import extract_and_save_profile_hints, get_farmer_profile
+from app.services.agri_rag import format_rag_prompt_block, retrieve_agri_context
+from app.services.disease_risk import assess_weather_disease_risk
+from app.services.farmer_profile import (
+    extract_and_save_profile_hints,
+    format_profile_context,
+    get_farmer_profile,
+    record_farmer_issue,
+)
 from app.services.http_pool import get_http_client
 from app.services.mandi_intel import (
     MULTILINGUAL_COMMODITY_ALIASES,
@@ -177,12 +184,20 @@ def detect_intent(text: str) -> str:
     return "ai_advisor"
 
 
-async def get_weather_response(location: str = "madurai") -> dict[str, Any]:
+async def get_weather_response(
+    location: str = "madurai",
+    crop: str | None = None,
+    growth_stage: str | None = None,
+) -> dict[str, Any]:
     resolved_loc = extract_location_query(location, default=location)
     w = await fetch_live_weather(resolved_loc)
     reply_ta = f"{w['district_ta']} வானிலை: {w['today_ta']} ஆலோசனை: {w['action_ta']}"
     reply_en = f"{w['district_en']} Weather: {w['today_en']} Action: {w['action_en']}"
-    return {
+    disease_risk = assess_weather_disease_risk(w, crop=crop, growth_stage=growth_stage)
+    if disease_risk:
+        reply_ta += f"\n\n{disease_risk['message_ta']}"
+        reply_en += f"\n\n{disease_risk['message_en']}"
+    out: dict[str, Any] = {
         "intent": "weather",
         "district": w["district_en"],
         "live": w.get("live", False),
@@ -192,6 +207,9 @@ async def get_weather_response(location: str = "madurai") -> dict[str, Any]:
         "reply_en": reply_en,
         "data": w,
     }
+    if disease_risk:
+        out["disease_risk"] = disease_risk
+    return out
 
 
 async def get_market_price_response(crop: str = "tomato", farmer_phone: str = "") -> dict[str, Any]:
@@ -447,37 +465,45 @@ async def _ask_gemini_advisor(
     question: str,
     district: str,
     history: list[dict[str, Any]] | None = None,
+    profile: dict[str, Any] | None = None,
 ) -> dict[str, str] | None:
     settings = get_settings()
     if not settings.gemini_api_key:
         return None
 
-    # Compact context summary: active crop + up to 3 truncated turns
-    known_crop = None
+    # Compact context summary: active crop + farmer profile + up to 5 truncated turns
+    known_crop = extract_crop_from_text(question) or (profile or {}).get("current_crops")
     history_lines = []
     for turn in reversed(history or []):
         if not known_crop:
             known_crop = extract_crop_from_text(f"{turn['user_input']} {turn['reply_en']}")
         short_reply = turn["reply_en"][:160].replace("\n", " ")
-        history_lines.append(f"Farmer: {turn['user_input'][:120]} -> Assistant: {short_reply}")
+        history_lines.append(f"Farmer: {turn['user_input'][:140]} -> Assistant: {short_reply}")
     history_block = "\n".join(history_lines)
+
+    profile_block = format_profile_context(profile or {})
+    rag_snippets = retrieve_agri_context(question, active_crop=str(known_crop or ""), top_k=2)
+    rag_block = format_rag_prompt_block(rag_snippets)
 
     complexity = _classify_ai_complexity(question)
     context_meta = f"Location: {district}." + (f" Active crop: {known_crop}." if known_crop else "")
     prompt = (
         f"{context_meta}\n"
+        + (f"Farmer profile: {profile_block}\n" if profile_block else "")
+        + (f"{rag_block}\n\n" if rag_block else "")
         + (f"Recent turns:\n{history_block}\n\n" if history_block else "")
         + f"Farmer: {question}\n"
         + BILINGUAL_FORMAT_SUFFIX
     )
     url = (
         f"https://generativelanguage.googleapis.com/v1beta/models/{settings.gemini_model}:streamGenerateContent"
-        f"?alt=sse&key={settings.gemini_api_key}"
+        f"?alt=sse"
     )
+    headers = {"x-goog-api-key": settings.gemini_api_key, "Content-Type": "application/json"}
     body: dict[str, Any] = {
         "system_instruction": {"parts": [{"text": MASTER_SYSTEM_PROMPT}]},
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 450},
+        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 550},
     }
     if complexity == "fast" and "2.5" in settings.gemini_model:
         body["generationConfig"]["thinkingConfig"] = {"thinkingBudget": 0}
@@ -487,7 +513,7 @@ async def _ask_gemini_advisor(
     chunks: list[str] = []
     try:
         client = get_http_client(timeout=12.0)
-        async with client.stream("POST", url, json=body) as resp:
+        async with client.stream("POST", url, headers=headers, json=body) as resp:
             resp.raise_for_status()
             async for line in resp.aiter_lines():
                 if not line.startswith("data: "):
@@ -562,7 +588,13 @@ async def handle_query(
 
     if intent == "weather":
         t_ext = time.perf_counter()
-        result = await get_weather_response(detected_loc)
+        profile = get_farmer_profile(farmer_phone) if farmer_phone else {}
+        crop_hint = extract_crop_from_text(text) or profile.get("current_crops")
+        result = await get_weather_response(
+            detected_loc,
+            crop=crop_hint,
+            growth_stage=profile.get("cultivation_stage"),
+        )
         record_metric("external_api_ms", (time.perf_counter() - t_ext) * 1000.0)
     elif intent == "market_price":
         t_ext = time.perf_counter()
@@ -614,9 +646,9 @@ async def handle_query(
                 "reply_en": simple_hit["reply_en"],
             }
         else:
-            history = _get_farmer_history(farmer_phone, limit=3)
+            history = _get_farmer_history(farmer_phone, limit=5)
             profile = extract_and_save_profile_hints(farmer_phone, text, detected_loc)
-            gemini_reply = await _ask_gemini_advisor(text, detected_loc, history=history)
+            gemini_reply = await _ask_gemini_advisor(text, detected_loc, history=history, profile=profile)
             if gemini_reply:
                 result = {
                     "intent": "ai_advisor",
@@ -630,6 +662,8 @@ async def handle_query(
                     "reply_ta": agri_reply["reply_ta"],
                     "reply_en": agri_reply["reply_en"],
                 }
+            if any(k in text.lower() for k in ("yellow", "spot", "wilt", "pest", "disease", "rot", "மஞ்சள்", "நோய்", "பூச்சி")):
+                record_farmer_issue(farmer_phone, text[:120], result["reply_en"][:200])
 
     _log_interaction(
         channel=channel,

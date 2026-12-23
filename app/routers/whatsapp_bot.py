@@ -15,6 +15,7 @@ from pydantic import BaseModel
 from app.config import get_settings
 from app.database import claim_webhook_message
 from app.services.brain import handle_query
+from app.services.farmer_profile import format_profile_context, get_farmer_profile
 from app.services.multilingual import (
     INTERACTIVE_LANG_MAP,
     SUPPORTED_LANGUAGES,
@@ -286,6 +287,7 @@ async def _process_single_message(msg: dict, send_waiting_hint: bool = False) ->
                 caption = image_info.get("caption", "")
                 if media_id:
                     img_bytes, mime_type = await download_whatsapp_media(media_id)
+                    profile_ctx = format_profile_context(get_farmer_profile(sender))
                     diag = await diagnose_plant_photo(
                         image_bytes=img_bytes,
                         filename=f"whatsapp_{media_id}.jpg",
@@ -293,6 +295,7 @@ async def _process_single_message(msg: dict, send_waiting_hint: bool = False) ->
                         note=caption,
                         farmer_phone=sender,
                         channel="whatsapp",
+                        context_summary=profile_ctx,
                     )
                     state = get_farmer_language_state(sender)
                     active_lang = state.get("preferred_lang") or "ta"

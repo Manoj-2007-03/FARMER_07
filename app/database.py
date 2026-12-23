@@ -193,6 +193,11 @@ def init_db() -> None:
         cols = [r["name"] for r in conn.execute("PRAGMA table_info(farmer_language_state)").fetchall()]
         if "last_bot_msg_id" not in cols:
             conn.execute("ALTER TABLE farmer_language_state ADD COLUMN last_bot_msg_id TEXT")
+        # Backward-compatible migration for enriched farmer_profiles fields
+        p_cols = [r["name"] for r in conn.execute("PRAGMA table_info(farmer_profiles)").fetchall()]
+        for new_col in ("cultivation_stage", "previous_issues", "previous_recommendations"):
+            if new_col not in p_cols:
+                conn.execute(f"ALTER TABLE farmer_profiles ADD COLUMN {new_col} TEXT")
 
 
 def claim_webhook_message(message_id: str, sender: str) -> bool:
