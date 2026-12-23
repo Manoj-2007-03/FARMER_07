@@ -568,25 +568,70 @@ def _format_ai_advisor(reply: dict[str, Any], user_text: str, lang: str = "ta") 
 
 
 def _format_diagnosis_card(diag: dict[str, Any], lang: str = "ta") -> str:
-    if lang == "ta":
-        return sanitize_whatsapp_markdown(
-            "🚨 *செடி புகைப்பட ஆரோக்கியப் பகுப்பாய்வு*\n\n"
-            f"🌱 *பயிர்:* *{diag.get('crop_name', '')}*\n"
-            f"🔍 *கண்டறியப்பட்ட அறிகுறி:* *{diag.get('disease_name', '')}*\n"
-            f"📊 *மதிப்பீடு:* {diag.get('confidence', '')}\n\n"
-            f"{_DIVIDER}\n\n"
-            f"✅ *பரிந்துரைக்கப்படும் நடவடிக்கைகள்:*\n{diag.get('advice_ta', '')}\n\n"
-            "⚠️ *குறிப்பு:* புகைப்படப் பகுப்பாய்வு முதற்கட்ட வழிகாட்டல் மட்டுமே. ரசாயன மருந்து தெளிப்பதற்கு முன் வேளாண் அலுவலர் அல்லது KVK மையத்தை அணுகவும்."
-        )
-    return sanitize_whatsapp_markdown(
-        "🚨 *PLANT PHOTO HEALTH ANALYSIS*\n\n"
-        f"🌱 *Crop:* *{diag.get('crop_name', 'Unknown')}*\n"
-        f"🔍 *Possible Issue:* *{diag.get('disease_name', 'Needs review')}*\n"
-        f"📊 *Match Confidence:* {diag.get('confidence', 'Preliminary')}\n\n"
-        f"{_DIVIDER}\n\n"
-        f"✅ *Recommended Actions:*\n{diag.get('advice_en', '')}\n\n"
-        "⚠️ *Note:* Photo screening is indicative only. Consult your local Agricultural Officer or KVK before chemical sprays."
-    )
+    is_ta = lang == "ta"
+    is_plant = diag.get("is_plant_image", True)
+
+    # Low-quality or non-plant photos: send the clear, helpful guidance directly
+    if not is_plant or diag.get("image_quality") in {"poor", "unrelated", "blurry", "too_dark", "overexposed", "too_small", "corrupt_image", "invalid_or_empty"}:
+        body = (diag.get("advice_ta") if is_ta else diag.get("advice_en")) or ""
+        return sanitize_whatsapp_markdown(body)
+
+    crop = (diag.get("crop_name_ta") or diag.get("crop_name") or "").strip() if is_ta else (diag.get("crop_name") or "").strip()
+    part = (diag.get("plant_part_ta") or "").strip() if is_ta else (diag.get("plant_part") or "").strip()
+    symptoms = (diag.get("visible_symptoms_ta") if is_ta else diag.get("visible_symptoms_en")) or []
+    causes = (diag.get("possible_causes_ta") if is_ta else diag.get("possible_causes_en")) or []
+    actions = (diag.get("recommended_actions_ta") if is_ta else diag.get("recommended_actions_en")) or []
+    uncertainty = (diag.get("uncertainty_ta") if is_ta else diag.get("uncertainty_en")) or ""
+    question = (diag.get("follow_up_question_ta") if is_ta else diag.get("follow_up_question_en")) or ""
+
+    if is_ta:
+        sections: list[str] = ["🌱 *பயிர் ஆய்வு*"]
+        header_lines = []
+        if crop and crop.lower() not in {"unknown", "unconfirmed crop"}:
+            crop_disp = f"{crop} ({part})" if part else crop
+            header_lines.append(f"🌿 *பயிர்:* *{crop_disp}*")
+        issue = (diag.get("disease_name_ta") or diag.get("disease_name") or "").strip()
+        if issue and issue.lower() not in {"needs visual ai review", "needs inspection", "uncertain"}:
+            header_lines.append(f"🔎 *கவனிக்கப்பட்ட பிரச்சினை:* {issue}")
+        if header_lines:
+            sections.append("\n".join(header_lines))
+        if symptoms:
+            sections.append("🔍 *காணப்படும் அறிகுறிகள்:*\n" + "\n".join(f"• {s}" for s in symptoms[:4]))
+        if causes:
+            sections.append("🦠 *சாத்தியமான காரணங்கள்:*\n" + "\n".join(f"• {c}" for c in causes[:4]))
+        if actions:
+            sections.append("📋 *அடுத்து என்ன செய்ய வேண்டும்?*\n" + "\n".join(f"• {a}" for a in actions[:4]))
+        elif diag.get("advice_ta"):
+            sections.append(f"📋 *அடுத்து என்ன செய்ய வேண்டும்?*\n{diag.get('advice_ta')}")
+        if question:
+            sections.append(f"❓ *ஒரு முக்கியமான கேள்வி:*\n{question}")
+        if uncertainty:
+            sections.append(f"ℹ️ *குறிப்பு:* {uncertainty}")
+        return sanitize_whatsapp_markdown("\n\n".join(sections))
+
+    sections_en: list[str] = ["🌱 *CROP HEALTH ASSESSMENT*"]
+    header_en = []
+    if crop and crop.lower() not in {"unknown", "unconfirmed crop"}:
+        crop_disp_en = f"{crop} ({part})" if part else crop
+        header_en.append(f"🌿 *Crop:* *{crop_disp_en}*")
+    issue_en = (diag.get("disease_name") or "").strip()
+    if issue_en and issue_en.lower() not in {"needs visual ai review", "needs inspection", "uncertain"}:
+        header_en.append(f"🔎 *Possible Issue:* {issue_en}")
+    if header_en:
+        sections_en.append("\n".join(header_en))
+    if symptoms:
+        sections_en.append("🔍 *Visible Symptoms:*\n" + "\n".join(f"• {s}" for s in symptoms[:4]))
+    if causes:
+        sections_en.append("🦠 *Possible Causes:*\n" + "\n".join(f"• {c}" for c in causes[:4]))
+    if actions:
+        sections_en.append("📋 *Recommended Next Steps:*\n" + "\n".join(f"• {a}" for a in actions[:4]))
+    elif diag.get("advice_en"):
+        sections_en.append(f"📋 *Recommended Next Steps:*\n{diag.get('advice_en')}")
+    if question:
+        sections_en.append(f"❓ *Quick Question:*\n{question}")
+    if uncertainty:
+        sections_en.append(f"ℹ️ *Note:* {uncertainty}")
+    return sanitize_whatsapp_markdown("\n\n".join(sections_en))
 
 
 def format_whatsapp_reply(reply: dict[str, Any], user_text: str = "", lang: str = "ta", include_footer: bool = False) -> str:
