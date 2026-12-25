@@ -1,0 +1,1238 @@
+{
+  "crop_id": "mustard",
+  "name_en": "Mustard",
+  "name_ta": "கடுகு",
+  "scientific_name": "Brassica juncea",
+  "botanical_family": "Brassicaceae",
+  "category": {
+    "en": "Oilseeds",
+    "ta": "எண்ணெய் வித்துக்கள்"
+  },
+  "regional_names": {
+    "en": "Kadugu (Tamil), Sarson / Rai (Hindi), Avalu (Telugu), Sasive (Kannada)",
+    "ta": "Kadugu (Tamil), Sarson / Rai (Hindi), Avalu (Telugu), Sasive (Kannada)"
+  },
+  "aliases": [
+    "mustard",
+    "sarson",
+    "kadugu",
+    "கடுகு"
+  ],
+  "tanglish_aliases": [
+    "kadugu",
+    "mustard",
+    "sarson"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Sowing (DAS) in the main field.",
+    "ta": "நாள் 1 என்பது வயலில் விதை விதைக்கும் நாளைக் குறிக்கும்."
+  },
+  "introduction": {
+    "en": "Indian Mustard (Brassica juncea) is India's premier Rabi oilseed crop.\n- Major States: Rajasthan, Madhya Pradesh, UP, Haryana, West Bengal.",
+    "ta": "கடுகு (Brassica juncea) இந்தியாவின் முக்கிய ரபி எண்ணெய் வித்துப் பயிராகும்."
+  },
+  "climate": {
+    "en": "- Cool dry Rabi season (10–25°C); frost at flowering/podding damages crop.",
+    "ta": "- குளிர்ந்த ரபி பருவம் (10–25°C); உறைபனி பூக்களைப் பாதிக்கும்."
+  },
+  "soil": {
+    "en": "- Well-drained sandy loam to clay loam soils; ideal pH 6.0–7.5; avoid waterlogged saline fields.",
+    "ta": "- நல்ல வடிகால் வசதியுள்ள மணல் கலந்த இருமண் முதல் களிமண் வரை; உகந்த pH 6.0–7.5."
+  },
+  "varieties": [
+    {
+      "name": "Pusa Mustard 30",
+      "type": {
+        "en": "Low Erucic (Zero-2%)",
+        "ta": "குறைந்த எருசிக் அமிலம்"
+      },
+      "duration_days": "135d",
+      "regions": {
+        "en": "North-West India",
+        "ta": "வடமேற்கு இந்தியா"
+      },
+      "season": {
+        "en": "Rabi (Oct)",
+        "ta": "ரபி (அக்)"
+      },
+      "yield_potential": {
+        "en": "1.8–2.2 t/ha",
+        "ta": "1.8–2.2 டன்/எக்"
+      },
+      "features": {
+        "en": "Healthy edible oil quality.",
+        "ta": "சிறந்த சமையல் எண்ணெய் தரம்."
+      }
+    },
+    {
+      "name": "RH 749",
+      "type": {
+        "en": "High Yield",
+        "ta": "அதிக மகசூல்"
+      },
+      "duration_days": "140d",
+      "regions": {
+        "en": "Haryana, Rajasthan, Punjab",
+        "ta": "ஹரியானா, ராஜஸ்தான்"
+      },
+      "season": {
+        "en": "Rabi",
+        "ta": "ரபி"
+      },
+      "yield_potential": {
+        "en": "2.4–2.6 t/ha",
+        "ta": "2.4–2.6 டன்/எக்"
+      },
+      "features": {
+        "en": "Bold seeded.",
+        "ta": "தடிமனான விதை."
+      }
+    },
+    {
+      "name": "Giriraj (DRMRIJ 31)",
+      "type": {
+        "en": "High Oil",
+        "ta": "அதிக எண்ணெய்"
+      },
+      "duration_days": "135d",
+      "regions": {
+        "en": "Rajasthan, UP, MP",
+        "ta": "ராஜஸ்தான், உ.பி, ம.பி"
+      },
+      "season": {
+        "en": "Rabi",
+        "ta": "ரபி"
+      },
+      "yield_potential": {
+        "en": "2.2–2.5 t/ha",
+        "ta": "2.2–2.5 டன்/எக்"
+      },
+      "features": {
+        "en": "41% oil content.",
+        "ta": "41% எண்ணெய்."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "Rabi Season: Mid-October to Mid-November in North & Central India; late sowing increases aphid risk.",
+    "ta": "ரபி: அக்டோபர் மத்தி முதல் நவம்பர் மத்தி வரை; தாமத விதைப்பு அசுவினி பாதிப்பைக் கூட்டும்."
+  },
+  "land_preparation": {
+    "en": "1. 2–3 ploughings to fine tilth + 10–12.5 t/ha FYM.\n2. Form ridges/furrows or flat beds with drainage channels.",
+    "ta": "1. 2–3 முறை உழவு + 10–12.5 டன்/எக் தொழுஉரம்.\n2. வடிகால் வாய்க்கால்களுடன் பாத்தி/பார்கள் அமைக்கவும்."
+  },
+  "seed_selection": {
+    "en": "- Certified seed.\n- Seed Rate: 4–5 kg/ha (1.6–2 kg/acre).\n- Treat with Trichoderma viride (4 g/kg) + crop-specific biofertilizer.",
+    "ta": "- சான்றளிக்கப்பட்ட விதை.\n- விதை அளவு: 4–5 கிலோ/எக்டர் (1.6–2 கிலோ/ஏக்கர்).\n- டிரைக்கோடெர்மா + உயிர் உர விதை நேர்த்தி."
+  },
+  "nursery_management": {
+    "en": "Direct-sown field crop; no nursery required. Prepare fine seedbed and treat seeds before sowing.",
+    "ta": "நேரடி விதைப்புப் பயிர்; நாற்றங்கால் தேவையில்லை. விதை நேர்த்தி செய்து விதைக்கவும்."
+  },
+  "sowing_transplanting": {
+    "en": "- Spacing: 30×10–15 cm (or 45×15 cm). at 2–3 cm depth; thin at 12–15 DAS.",
+    "ta": "- இடைவெளி: 30×10–15 செ.மீ. (2–3 செ.மீ ஆழம்); 12–15 நாளில் பயிர் கலைத்தல்."
+  },
+  "calendar": [
+    {
+      "day_range": "Day 1 – 18 DAS",
+      "stage": {
+        "en": "Emergence & Thinning",
+        "ta": "முளைப்பு & கலைத்தல்"
+      },
+      "expected_condition": {
+        "en": "Uniform seedlings",
+        "ta": "சீரான முளைப்பு"
+      },
+      "activities": {
+        "en": "Thin to 1 plant/hill at 12–15 DAS; 1st weeding at 15–20 DAS.",
+        "ta": "12–15 நாளில் பயிர் கலைத்தல்; 15–20 நாளில் களை."
+      },
+      "irrigation": {
+        "en": "Light life irrigation if dry",
+        "ta": "தேவைப்பட்டால் லேசான பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal NPK + Sulphur (20–30 kg/ha)",
+        "ta": "அடியுரம் NPK + கந்தகம்"
+      },
+      "weed_mgmt": {
+        "en": "1st weeding at 15–20 DAS",
+        "ta": "15–20 நாளில் களை"
+      },
+      "pest_monitoring": {
+        "en": "Watch defoliators & sawfly",
+        "ta": "இலை உண்ணும் பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Watch seedling blight",
+        "ta": "நாற்று கருகல்"
+      },
+      "precautions": {
+        "en": "Avoid deep sowing >3 cm",
+        "ta": "3 செ.மீ மேல் ஆழம் வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Optimal stand",
+        "ta": "சீரான பயிர்"
+      }
+    },
+    {
+      "day_range": "Days 19 – 40 DAS",
+      "stage": {
+        "en": "Vegetative & Branching",
+        "ta": "வளர்ச்சிப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Active branching",
+        "ta": "கிளைகள் பிரிதல்"
+      },
+      "activities": {
+        "en": "2nd weeding at 30–35 DAS + top dress N if irrigated.",
+        "ta": "30–35 நாளில் களை + மேலுரம்."
+      },
+      "irrigation": {
+        "en": "Irrigate at 25–30 DAS",
+        "ta": "25–30 நாளில் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Top dress remaining N (if split)",
+        "ta": "மீதமுள்ள N மேலுரம்"
+      },
+      "weed_mgmt": {
+        "en": "Critical weed-free period (15–35 DAS)",
+        "ta": "களை இல்லா முக்கியக் காலம்"
+      },
+      "pest_monitoring": {
+        "en": "Yellow sticky traps; watch sucking pests",
+        "ta": "மஞ்சள் ஒட்டுப்பொறி"
+      },
+      "disease_monitoring": {
+        "en": "Watch leaf spot / mildew",
+        "ta": "இலைப்புள்ளி / சாம்பல் நோய்"
+      },
+      "precautions": {
+        "en": "Drain excess rainwater",
+        "ta": "மழைநீர் வடிக்கவும்"
+      },
+      "expected_outcome": {
+        "en": "Healthy branching",
+        "ta": "நல்ல கிளை வளர்ச்சி"
+      }
+    },
+    {
+      "day_range": "Days 41 – 65 DAS",
+      "stage": {
+        "en": "Flowering",
+        "ta": "பூக்கும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Full bloom",
+        "ta": "முழு பூக்கும் நிலை"
+      },
+      "activities": {
+        "en": "Protect pollinators (avoid midday sprays); supplement Boron if needed.",
+        "ta": "தேனீக்களைப் பாதுகாக்கவும்; போரான் தெளிப்பு."
+      },
+      "irrigation": {
+        "en": "CRITICAL: Irrigate at flowering",
+        "ta": "பூக்கும் பருவப் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Borax 0.2% foliar if needed (Sunflower)",
+        "ta": "தேவைப்பட்டால் போராக்ஸ் 0.2%"
+      },
+      "weed_mgmt": {
+        "en": "Clean",
+        "ta": "சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch head borer / pod borer / aphids",
+        "ta": "புழு & அசுவினி கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch Alternaria / Rust",
+        "ta": "ஆல்டர்நேரியா / துரு"
+      },
+      "precautions": {
+        "en": "NEVER spray insecticides when bees are active",
+        "ta": "தேனீ நேரத்தில் மருந்து தெளிக்காதீர்கள்"
+      },
+      "expected_outcome": {
+        "en": "High seed set",
+        "ta": "நிறைந்த விதைப் பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Days 66 – 90 DAS",
+      "stage": {
+        "en": "Seed / Capsule Filling",
+        "ta": "காய் / மணி பிடிக்கும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Pods/heads filling",
+        "ta": "மணிகள் திரளுதல்"
+      },
+      "activities": {
+        "en": "Maintain moisture; bird scaring (Sunflower).",
+        "ta": "ஈரப்பதம் காத்தல்; பறவை பாதுகாப்பு."
+      },
+      "irrigation": {
+        "en": "CRITICAL: Irrigate at seed filling",
+        "ta": "மணி பிடிப்புப் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "pest_monitoring": {
+        "en": "Watch pod/capsule borers",
+        "ta": "காய்ப்புழு கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch Sclerotinia / Alternaria",
+        "ta": "நோய் கண்காணிப்பு"
+      },
+      "precautions": {
+        "en": "Stop irrigation 10–15d before harvest",
+        "ta": "10–15 நாள் முன் பாசனம் நிறுத்தம்"
+      },
+      "expected_outcome": {
+        "en": "Plump oil-rich seeds",
+        "ta": "எண்ணெய் சத்து நிறைந்த விதை"
+      }
+    },
+    {
+      "day_range": "Days 91 – 115 DAS",
+      "stage": {
+        "en": "Maturity & Harvest",
+        "ta": "முதிர்ச்சி & அறுவடை"
+      },
+      "expected_condition": {
+        "en": "Leaves/pods yellowing",
+        "ta": "இலை/காய் மஞ்சளாதல்"
+      },
+      "activities": {
+        "en": "Harvest before pods shatter!",
+        "ta": "காய் வெடித்து சிதறுமுன் அறுவடை!"
+      },
+      "irrigation": {
+        "en": "Stopped",
+        "ta": "நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "pest_monitoring": {
+        "en": "Bird scaring",
+        "ta": "பறவை பாதுகாப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Harvest dry",
+        "ta": "உலர் நிலையில் அறுவடை"
+      },
+      "precautions": {
+        "en": "Avoid over-ripening shattering loss",
+        "ta": "தாமதித்தால் விதை சிதறும்"
+      },
+      "expected_outcome": {
+        "en": "High oilseed harvest",
+        "ta": "நல்ல மகசூல்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Threshing, Drying & Storage",
+        "ta": "கதிரடித்தல் & சேமிப்பு"
+      },
+      "expected_condition": {
+        "en": "Clean dry oilseed",
+        "ta": "சுத்தமான உலர் விதை"
+      },
+      "activities": {
+        "en": "Sun-dry, thresh gently, clean & dry seed to <=8–9% moisture.",
+        "ta": "சூரிய ஒளியில் காய வைத்து <=8–9% ஈரப்பதத்தில் சேமிப்பு."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "Clean yard",
+        "ta": "களம் சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch storage pests",
+        "ta": "சேமிப்புப் பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Dry to <=8–9% moisture",
+        "ta": "<=8–9% ஈரப்பதம்"
+      },
+      "precautions": {
+        "en": "Avoid crushing seed during threshing",
+        "ta": "விதை உடையாமல் கதிரடிக்கவும்"
+      },
+      "expected_outcome": {
+        "en": "High oil quality in storage",
+        "ta": "தரமான எண்ணெய் வித்து"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Critical at flowering and pod/seed filling; sensitive to waterlogging. Stop 10–15d before harvest.",
+    "ta": "பூக்கும் மற்றும் மணி பிடிக்கும் பருவத்தில் நீர் அவசியம்; நீர் தேங்கக் கூடாது."
+  },
+  "fertilizer_notes": {
+    "en": "80:40:40:30 kg N:P2O5:K2O:S/ha (Irrigated) per Soil Health Card.",
+    "ta": "மண் வள அட்டைப்படி 80:40:40:30 கிலோ N:P2O5:K2O:S/எக்டர் பாசனப் பயிருக்கு இடவும்."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Basal",
+        "ta": "அடியுரம்"
+      },
+      "nutrient": {
+        "en": "50% N + 100% P, K, S",
+        "ta": "50% N + 100% P, K, S"
+      },
+      "quantity": {
+        "en": "40:40:40:30 kg/ha",
+        "ta": "40:40:40:30 கிலோ/எக்"
+      },
+      "method": {
+        "en": "Drill at sowing",
+        "ta": "விதைப்புடன்"
+      },
+      "source": "ICAR-DRMR"
+    },
+    {
+      "stage": {
+        "en": "30–35 DAS (1st Irrigation)",
+        "ta": "30–35ம் நாள்"
+      },
+      "nutrient": {
+        "en": "Remaining 50% N",
+        "ta": "மீதமுள்ள 50% N"
+      },
+      "quantity": {
+        "en": "40 kg N/ha",
+        "ta": "40 கிலோ N/எக்"
+      },
+      "method": {
+        "en": "Top dress after 1st irrigation",
+        "ta": "முதல் பாசனத்திற்குப் பின்"
+      },
+      "source": "ICAR-DRMR"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Keep weed-free first 35 days; hand weeding at 15 & 30 DAS.",
+    "ta": "முதல் 35 நாட்கள் களை இல்லாமல் வைக்கவும்; 15 & 30ம் நாளில் களை."
+  },
+  "pests": [
+    {
+      "name_en": "Mustard Aphid",
+      "name_ta": "கடுகு அசுவினி",
+      "scientific_name": "Lipaphis erysimi",
+      "affected_parts": {
+        "en": "Shoots, flowers & pods",
+        "ta": "நுனி, பூ & காய்"
+      },
+      "symptoms": {
+        "en": "Dense colonies sucking sap, curling & poor pod set.",
+        "ta": "நுனியில் கூட்டம் கூட்டமாகச் சாறு உறிஞ்சுதல்."
+      },
+      "favourable_conditions": {
+        "en": "Cloudy cool Jan–Feb",
+        "ta": "ஜன–பிப் மேகமூட்டம்"
+      },
+      "risk_stage": {
+        "en": "Flowering–Podding",
+        "ta": "பூ–காய் பருவம்"
+      },
+      "prevention": {
+        "en": "Timely Oct sowing; yellow sticky traps.",
+        "ta": "அக்டோபர் விதைப்பு; மஞ்சள் ஒட்டுப்பொறி."
+      },
+      "management": {
+        "en": "NSKE 5% or Neem oil 3%; consult AO if >20 aphids/10cm shoot.",
+        "ta": "NSKE 5%; 20-க்கு மேல் எனில் AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Painted Bug",
+      "name_ta": "வண்ணப் பூச்சி",
+      "scientific_name": "Bagrada hilaris",
+      "affected_parts": {
+        "en": "Seedlings & pods",
+        "ta": "நாற்று & காய்"
+      },
+      "symptoms": {
+        "en": "White blotches & drying of seedlings.",
+        "ta": "நாற்றுகள் காய்ந்து போதல்."
+      },
+      "favourable_conditions": {
+        "en": "Warm Oct & Mar",
+        "ta": "அக்டோபர் வெப்பம்"
+      },
+      "risk_stage": {
+        "en": "Seedling & Maturity",
+        "ta": "இளம் & முதிர்ச்சி"
+      },
+      "prevention": {
+        "en": "Clean bunds; irrigate.",
+        "ta": "வரப்புச் சுத்தம்; பாசனம்."
+      },
+      "management": {
+        "en": "Neem/AO advice.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Mustard Sawfly",
+      "name_ta": "கடுகு ரம்ப ஈ",
+      "scientific_name": "Athalia lugens proxima",
+      "affected_parts": {
+        "en": "Leaves",
+        "ta": "இலைகள்"
+      },
+      "symptoms": {
+        "en": "Irregular holes in young leaves.",
+        "ta": "இளம் இலைகளில் துளை."
+      },
+      "favourable_conditions": {
+        "en": "Early Rabi",
+        "ta": "ஆரம்ப ரபி"
+      },
+      "risk_stage": {
+        "en": "15–35 DAS",
+        "ta": "15–35 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Summer ploughing.",
+        "ta": "கோடை உழவு."
+      },
+      "management": {
+        "en": "Irrigate or NSKE 5%.",
+        "ta": "பாசனம் / NSKE 5%."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Alternaria Blight",
+      "name_ta": "ஆல்டர்நேரியா கருகல்",
+      "causal_organism": "Alternaria brassicae",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Dark concentric spots on leaves & pods.",
+        "ta": "இலை & காய்களில் வட்டப் புள்ளிகள்."
+      },
+      "favourable_conditions": {
+        "en": "Humid cool weather",
+        "ta": "குளிர் ஈரப்பதம்"
+      },
+      "prevention": {
+        "en": "Clean seed, timely sowing.",
+        "ta": "சுத்தமான விதை."
+      },
+      "management": {
+        "en": "Consult AO.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "White Rust",
+      "name_ta": "வெள்ளை துரு",
+      "causal_organism": "Albugo candida",
+      "disease_type": {
+        "en": "Oomycete",
+        "ta": "பூஞ்சாண வகை"
+      },
+      "symptoms": {
+        "en": "White creamy pustules on leaf underside & 'staghead' floral malformation.",
+        "ta": "இலை அடியில் வெள்ளைப் புள்ளிகள் & பூ வீக்கம்."
+      },
+      "favourable_conditions": {
+        "en": "Cool wet weather",
+        "ta": "குளிர் ஈரப்பதம்"
+      },
+      "prevention": {
+        "en": "Resistant varieties, crop rotation.",
+        "ta": "எதிர்ப்பு ரகம்."
+      },
+      "management": {
+        "en": "Consult AO.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Sclerotinia Stem Rot",
+      "name_ta": "தண்டு அழுகல்",
+      "causal_organism": "Sclerotinia sclerotiorum",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Bleached stem with black sclerotia inside.",
+        "ta": "தண்டு வெளுத்து உள்ளே கருப்பு வித்து."
+      },
+      "favourable_conditions": {
+        "en": "Excess moisture",
+        "ta": "அதிக ஈரம்"
+      },
+      "prevention": {
+        "en": "Rotate with cereals.",
+        "ta": "தானியப் பயிர் சுழற்சி."
+      },
+      "management": {
+        "en": "Trichoderma soil application.",
+        "ta": "டிரைக்கோடெர்மா."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Mustard.",
+        "ta": "கடுகு பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Open drains during heavy rain to prevent waterlogging; irrigate during dry spells at flowering.",
+    "ta": "கனமழையில் நீர் வடிய வடிகால் திறக்கவும்; பூக்கும் மற்றும் காய் பருவ வறட்சியில் பாசனம் செய்யவும்."
+  },
+  "organic_cultivation": {
+    "en": "10–12.5 t/ha FYM + biofertilizers + Sulphur + Neem IPM.",
+    "ta": "10–12.5 டன் தொழுஉரம் + உயிர் உரம் + கந்தகம் + வேப்பம் IPM."
+  },
+  "intercultural_operations": {
+    "en": "Thinning at 12–15 DAS; hoeing/weeding at 15 & 30 DAS.",
+    "ta": "12–15 நாளில் பயிர் கலைத்தல்; 15 & 30 நாளில் களை."
+  },
+  "harvesting": {
+    "en": "Harvest at 110–135 days when 75–80% siliquae (pods) turn yellow.",
+    "ta": "75–80% காய்கள் மஞ்சளாகும்போது (110–135 நாள்) அறுவடை."
+  },
+  "post_harvest": {
+    "en": "Sun-dry seeds to <=8–9% moisture and store in clean dry bags/bins.",
+    "ta": "<=8–9% ஈரப்பதத்திற்குக் காய வைத்துச் சேமிக்கவும்."
+  },
+  "yield_economics": {
+    "en": "Expected Yield: 1.6–2.4 t/ha (6.5–9.5 q/acre). Net Profit = (Yield × Selling Price) − Cultivation Cost.",
+    "ta": "எதிர்பார்க்கப்படும் மகசூல்: 1.6–2.4 டன்/எக்டர் (6.5–9.5 குவிண்டால்/ஏக்கர்). நிகர லாபம் = வருமானம் − செலவு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Delaying harvest until pods shatter",
+        "ta": "காய் வெடிக்கும் வரை அறுவடையைத் தாமதித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Waiting for 100% dry plants",
+        "ta": "முழுவதும் காயும் வரை காத்திருத்தல்"
+      },
+      "crop_impact": {
+        "en": "20–30% seed shattering loss",
+        "ta": "20–30% விதை சிதறி இழப்பு"
+      },
+      "prevention": {
+        "en": "Harvest at physiological maturity",
+        "ta": "உரிய பருவத்தில் அறுவடை"
+      },
+      "correct_practice": {
+        "en": "Harvest when 75–80% pods turn yellow-brown",
+        "ta": "75–80% காய்கள் மஞ்சளாகும்போது அறுவடை"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Delayed harvesting after full maturity",
+        "ta": "முதிர்ந்த பின் அறுவடையைத் தாமதித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Waiting for labor/harvester",
+        "ta": "ஆள்/இயந்திரம் தாமதம்"
+      },
+      "crop_impact": {
+        "en": "Grain shattering, bird loss & rain damage",
+        "ta": "மணி உதிர்தல் & மழைச் சேதம்"
+      },
+      "prevention": {
+        "en": "Book harvester early",
+        "ta": "முன்கூட்டியே ஏற்பாடு"
+      },
+      "correct_practice": {
+        "en": "Harvest promptly at physiological maturity",
+        "ta": "முதிர்ந்தவுடன் உடனே அறுவடை"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Mustard?",
+        "ta": "கடுகு விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Rabi Season: Mid-October to Mid-November in North & Central India; late sowing increases aphid risk.",
+        "ta": "ரபி: அக்டோபர் மத்தி முதல் நவம்பர் மத்தி வரை; தாமத விதைப்பு அசுவினி பாதிப்பைக் கூட்டும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Mustard seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு கடுகு விதை தேவை?"
+      },
+      "answer": {
+        "en": "4–5 kg/ha (1.6–2 kg/acre).",
+        "ta": "4–5 கிலோ/எக்டர் (1.6–2 கிலோ/ஏக்கர்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Mustard?",
+        "ta": "கடுகு பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Critical at flowering and seed filling; avoid waterlogging.",
+        "ta": "பூக்கும் & மணிப் பருவத்தில் நீர் அவசியம்; நீர் தேங்கக் கூடாது."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Mustard?",
+        "ta": "கடுகு பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "80:40:40:30 kg N:P2O5:K2O:S/ha (Irrigated) per Soil Health Card.",
+        "ta": "மண் வள அட்டைப்படி 80:40:40:30 கிலோ N:P2O5:K2O:S/எக்டர் பாசனப் பயிருக்கு இடவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Mustard?",
+        "ta": "கடுகு பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Mustard leaves turning yellow?",
+        "ta": "கடுகு இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Mustard?",
+        "ta": "கடுகு பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Seed treatment, sticky/pheromone traps, and Neem/Bt IPM (protect bees!).",
+        "ta": "விதை நேர்த்தி, பொறிகள் & தேனீக்களைக் காக்கும் வேப்பம் IPM."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Mustard?",
+        "ta": "கடுகு அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "Harvest at 110–135 days when 75–80% siliquae (pods) turn yellow.",
+        "ta": "75–80% காய்கள் மஞ்சளாகும்போது (110–135 நாள்) அறுவடை."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Mustard be stored?",
+        "ta": "அறுவடை செய்த கடுகு தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Dry seeds to <=8–9% moisture in dry bags/bins.",
+        "ta": "<=8–9% ஈரப்பதத்திற்குக் காய வைத்துச் சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Mustard?",
+        "ta": "கடுகு பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "Expected Yield: 1.6–2.4 t/ha (6.5–9.5 q/acre). Net Profit = (Yield × Selling Price) − Cultivation Cost.",
+        "ta": "எதிர்பார்க்கப்படும் மகசூல்: 1.6–2.4 டன்/எக்டர் (6.5–9.5 குவிண்டால்/ஏக்கர்). நிகர லாபம் = வருமானம் − செலவு."
+      }
+    },
+    {
+      "question": {
+        "en": "Why is Sulphur important for Mustard?",
+        "ta": "கடுகு பயிருக்குக் கந்தகம் (Sulphur) ஏன் அவசியம்?"
+      },
+      "answer": {
+        "en": "Sulphur boosts oil synthesis and seed filling in all oilseeds (apply 20–30 kg S/ha or Gypsum).",
+        "ta": "எண்ணெய் சத்து மற்றும் விதைத் திரட்சிக்குக் கந்தகம் மிக அவசியம்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the spacing for Mustard?",
+        "ta": "கடுகு பயிருக்கு இடைவெளி என்ன?"
+      },
+      "answer": {
+        "en": "30×10–15 cm (or 45×15 cm).",
+        "ta": "30×10–15 செ.மீ."
+      }
+    },
+    {
+      "question": {
+        "en": "How to protect honeybees during flowering?",
+        "ta": "பூக்கும்போது தேனீக்களை எவ்வாறு பாதுகாப்பது?"
+      },
+      "answer": {
+        "en": "Avoid spraying chemical insecticides during morning/daytime bloom; honeybees boost yield by 20–30%.",
+        "ta": "பூக்கும் நேரத்தில் ரசாயனம் தெளிக்காதீர்கள்; தேனீக்கள் மகசூலைக் கூட்டும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Can Mustard be grown as an intercrop?",
+        "ta": "கடுகு ஊடுபயிராகப் பயிரிடலாமா?"
+      },
+      "answer": {
+        "en": "Yes, pairs well with pulses, sorghum, or cotton depending on season.",
+        "ta": "ஆம், பருவத்திற்கு ஏற்பப் பயறு/பருத்தியுடன் பயிரிடலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "What moisture % is safe for storing Mustard?",
+        "ta": "கடுகு விதையை எத்தனை % ஈரப்பதத்தில் சேமிக்க வேண்டும்?"
+      },
+      "answer": {
+        "en": "8–9% moisture or lower to prevent rancidity and mold.",
+        "ta": "8–9% அல்லது அதற்குக் குறைவான ஈரப்பதத்தில்."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Mustard (Brassica juncea)",
+      "ta": "கடுகு (Brassica juncea)"
+    },
+    "Duration / காலம்": {
+      "en": "110–135 days",
+      "ta": "110–135 days"
+    },
+    "Season / பருவம்": {
+      "en": "Rabi Season: Mid-October to Mid-November in North & Central India; late sowing increases aphid risk.",
+      "ta": "ரபி: அக்டோபர் மத்தி முதல் நவம்பர் மத்தி வரை; தாமத விதைப்பு அசுவினி பாதிப்பைக் கூட்டும்."
+    },
+    "Seed Rate / விதை": {
+      "en": "4–5 kg/ha (1.6–2 kg/acre).",
+      "ta": "4–5 கிலோ/எக்டர் (1.6–2 கிலோ/ஏக்கர்)."
+    },
+    "Spacing / இடைவெளி": {
+      "en": "30×10–15 cm (or 45×15 cm).",
+      "ta": "30×10–15 செ.மீ."
+    },
+    "Fertilizer / உரம்": {
+      "en": "80:40:40:30 kg N:P2O5:K2O:S/ha (Irrigated) per Soil Health Card.",
+      "ta": "மண் வள அட்டைப்படி 80:40:40:30 கிலோ N:P2O5:K2O:S/எக்டர் பாசனப் பயிருக்கு இடவும்."
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "Expected Yield: 1.6–2.4 t/ha (6.5–9.5 q/acre). Net Profit = (Yield × Selling Price) − Cultivation Cost.",
+      "ta": "எதிர்பார்க்கப்படும் மகசூல்: 1.6–2.4 டன்/எக்டர் (6.5–9.5 குவிண்டால்/ஏக்கர்). நிகர லாபம் = வருமானம் − செலவு."
+    }
+  },
+  "checklist": [
+    {
+      "en": "Soil test & 10–12.5 t/ha FYM",
+      "ta": "மண் பரிசோதனை & தொழுஉரம்"
+    },
+    {
+      "en": "Seed treatment with Trichoderma",
+      "ta": "விதை நேர்த்தி"
+    },
+    {
+      "en": "Sow at 2–3 cm depth",
+      "ta": "2–3 செ.மீ ஆழத்தில் விதைப்பு"
+    },
+    {
+      "en": "Thinning at 12–15 DAS",
+      "ta": "12–15 நாளில் பயிர் கலைத்தல்"
+    },
+    {
+      "en": "Weeding at 15 & 30 DAS",
+      "ta": "15 & 30 நாளில் களை"
+    },
+    {
+      "en": "Apply Sulphur for oil content",
+      "ta": "எண்ணெய் சத்துக்குக் கந்தகம்"
+    },
+    {
+      "en": "Dry to <=8–9% moisture",
+      "ta": "<=8–9% ஈரப்பதத்தில் சேமிப்பு"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - DRMR (Bharatpur)",
+      "title": "Mustard Production Technology",
+      "url": "https://www.drmr.res.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Mustard Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

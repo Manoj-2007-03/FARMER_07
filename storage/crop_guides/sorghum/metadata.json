@@ -1,0 +1,70 @@
+{
+  "cropId": "sorghum",
+  "name": {
+    "en": "Sorghum",
+    "ta": "சோளம்"
+  },
+  "scientificName": "Sorghum bicolor",
+  "botanicalFamily": "Poaceae",
+  "aliases": [
+    "sorghum",
+    "jowar",
+    "cholam",
+    "சோளம்"
+  ],
+  "tanglishAliases": [
+    "cholam",
+    "solam",
+    "jowar",
+    "sorghum"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/sorghum/sorghum_en.pdf",
+      "fileSize": 1499142,
+      "pages": 9,
+      "sha256": "16124e3633d42d0387342d745e5cb5ce5dcb75d23bb6ee747b0ec476f438c12b",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/sorghum/sorghum_ta.pdf",
+      "fileSize": 1539448,
+      "pages": 9,
+      "sha256": "392b7adbed1c7759b670130d03bbb10d9b129d48d012b4a8b1007bc1de582dfd",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": true,
+  "references": [
+    {
+      "source": "ICAR - IIMR (Indian Institute of Millets Research)",
+      "title": "Sorghum Production Technology",
+      "url": "https://www.millets.res.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Sorghum Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

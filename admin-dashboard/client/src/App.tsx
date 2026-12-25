@@ -7,6 +7,7 @@ import { ToastContainer, ToastItem } from "./components/Toast";
 import { AuthProvider, useAuth } from "./context/AuthContext";
 import { AnalyticsPage } from "./pages/AnalyticsPage";
 import { ComplaintsPage } from "./pages/ComplaintsPage";
+import { CropGuidesPage } from "./pages/CropGuidesPage";
 import { LoginPage } from "./pages/LoginPage";
 import { MapPage } from "./pages/MapPage";
 import { NotificationsPage } from "./pages/NotificationsPage";
@@ -96,6 +97,7 @@ function DashboardShell() {
       {activeNav === "map" && <MapPage onOpenComplaint={setOpenComplaintId} />}
       {activeNav === "officers" && <OfficersPage />}
       {activeNav === "analytics" && <AnalyticsPage />}
+      {activeNav === "crop_guides" && <CropGuidesPage />}
       {activeNav === "notifications" && (
         <NotificationsPage
           notifications={notifications}

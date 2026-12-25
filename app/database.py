@@ -175,6 +175,49 @@ def init_db() -> None:
                 created_at TEXT NOT NULL
             );
 
+            CREATE TABLE IF NOT EXISTS crop_guides (
+                crop_id TEXT PRIMARY KEY,
+                name_en TEXT NOT NULL,
+                name_ta TEXT NOT NULL,
+                scientific_name TEXT NOT NULL,
+                botanical_family TEXT,
+                aliases_json TEXT NOT NULL,
+                tanglish_aliases_json TEXT NOT NULL,
+                en_pdf_path TEXT NOT NULL,
+                en_file_size INTEGER NOT NULL DEFAULT 0,
+                en_pages INTEGER NOT NULL DEFAULT 0,
+                en_sha256 TEXT,
+                en_media_id TEXT,
+                en_media_updated_at TEXT,
+                ta_pdf_path TEXT NOT NULL,
+                ta_file_size INTEGER NOT NULL DEFAULT 0,
+                ta_pages INTEGER NOT NULL DEFAULT 0,
+                ta_sha256 TEXT,
+                ta_media_id TEXT,
+                ta_media_updated_at TEXT,
+                version TEXT NOT NULL DEFAULT '1.0',
+                references_json TEXT NOT NULL DEFAULT '[]',
+                validation_status TEXT NOT NULL DEFAULT 'validated',
+                review_status TEXT NOT NULL DEFAULT 'pending_expert_review',
+                published INTEGER NOT NULL DEFAULT 1,
+                last_reviewed_at TEXT,
+                approved_at TEXT,
+                created_at TEXT NOT NULL,
+                updated_at TEXT NOT NULL
+            );
+
+            CREATE TABLE IF NOT EXISTS crop_guide_deliveries (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                farmer_phone TEXT NOT NULL,
+                crop_id TEXT NOT NULL,
+                language TEXT NOT NULL,
+                message_id TEXT,
+                query_text TEXT,
+                delivery_status TEXT NOT NULL,
+                error_reason TEXT,
+                created_at TEXT NOT NULL
+            );
+
             CREATE INDEX IF NOT EXISTS idx_interaction_logs_phone_id
                 ON interaction_logs(farmer_phone, id DESC);
             CREATE INDEX IF NOT EXISTS idx_complaints_tracking_id
@@ -187,6 +230,8 @@ def init_db() -> None:
                 ON mandis(official_name);
             CREATE INDEX IF NOT EXISTS idx_mandi_history_lookup
                 ON mandi_price_history(commodity, state, district, arrival_date);
+            CREATE INDEX IF NOT EXISTS idx_crop_guide_deliveries_crop
+                ON crop_guide_deliveries(crop_id, created_at DESC);
             """
         )
         # Backward-compatible migration if farmer_language_state already existed without last_bot_msg_id

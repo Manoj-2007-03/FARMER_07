@@ -1,0 +1,69 @@
+{
+  "cropId": "turmeric",
+  "name": {
+    "en": "Turmeric",
+    "ta": "மஞ்சள்"
+  },
+  "scientificName": "Curcuma longa",
+  "botanicalFamily": "Zingiberaceae",
+  "aliases": [
+    "turmeric",
+    "haldi",
+    "manjal",
+    "மஞ்சள்"
+  ],
+  "tanglishAliases": [
+    "manjal",
+    "turmeric",
+    "haldi"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/turmeric/turmeric_en.pdf",
+      "fileSize": 1418615,
+      "pages": 9,
+      "sha256": "905c9ae864f2a5b91719e012fccff387b9f07118ef8e3f5aae316abfe981631f",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/turmeric/turmeric_ta.pdf",
+      "fileSize": 1463036,
+      "pages": 10,
+      "sha256": "2a6a02e1290e12daae92816a283f0b21740d362c57647b2351d93ee5b912c96c",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - IISR (Kozhikode)",
+      "title": "Turmeric Production & Curing Technology",
+      "url": "https://spices.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Turmeric Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

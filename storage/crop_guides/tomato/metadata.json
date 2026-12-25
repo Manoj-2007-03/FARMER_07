@@ -1,0 +1,80 @@
+{
+  "cropId": "tomato",
+  "name": {
+    "en": "Tomato",
+    "ta": "தக்காளி"
+  },
+  "scientificName": "Solanum lycopersicum",
+  "botanicalFamily": "Solanaceae",
+  "aliases": [
+    "tomato",
+    "tomoto",
+    "tometo",
+    "thakkali",
+    "thakali",
+    "தக்காளி",
+    "தக்காலி"
+  ],
+  "tanglishAliases": [
+    "thakkali",
+    "thakali",
+    "thakkali pazham",
+    "nattu thakkali",
+    "hybrid thakkali"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/tomato/tomato_en.pdf",
+      "fileSize": 1651889,
+      "pages": 12,
+      "sha256": "a4695e2fd25e83c1a503b4f1cf1fc78a0d6008d4185e1ee5d6621a351d2b2588",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/tomato/tomato_ta.pdf",
+      "fileSize": 1711506,
+      "pages": 13,
+      "sha256": "d600bc7bf8c3416944addcc109738735126d1c949c6c2fcef31fc5f674a6f77e",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": true,
+  "references": [
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Horticulture - Vegetables: Tomato Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_tomato.html",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "ICAR-IIHR (Indian Institute of Horticultural Research)",
+      "title": "Tomato Cultivation & Resistant Hybrids (Arka Rakshak)",
+      "url": "https://www.iihr.res.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "Directorate of Plant Protection, Quarantine & Storage (CIB&RC)",
+      "title": "Registered Insecticides & Fungicides for Tomato in India",
+      "url": "https://ppqs.gov.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 3,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 7
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

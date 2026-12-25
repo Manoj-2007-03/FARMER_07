@@ -1,0 +1,15 @@
+{
+  "cropId": "tomato",
+  "images": {
+    "cover": {
+      "local_path": "images/tomato_cover.jpg",
+      "title": "File:Solanum lycopersicum 'Green Zebra' (tomato), view 2 (SaatPilot).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_'Green_Zebra'_(tomato),_view_2_(SaatPilot).jpg",
+      "license": "CC BY 4.0",
+      "author": "Steffen Bauer SaatPilot",
+      "size_bytes": 109458,
+      "verified_real_photo": true
+    }
+  },
+  "collectedAt": "2026-12-25"
+}

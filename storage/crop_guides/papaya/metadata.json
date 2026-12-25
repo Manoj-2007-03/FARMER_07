@@ -1,0 +1,69 @@
+{
+  "cropId": "papaya",
+  "name": {
+    "en": "Papaya",
+    "ta": "பப்பாளி"
+  },
+  "scientificName": "Carica papaya",
+  "botanicalFamily": "Caricaceae",
+  "aliases": [
+    "papaya",
+    "papeeta",
+    "pappali",
+    "பப்பாளி"
+  ],
+  "tanglishAliases": [
+    "pappali",
+    "papaya",
+    "papeeta"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/papaya/papaya_en.pdf",
+      "fileSize": 1421222,
+      "pages": 9,
+      "sha256": "6061c8464184076b7634f55b6e243a48f558cdbbc7a23bf1528b5716d812a16c",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/papaya/papaya_ta.pdf",
+      "fileSize": 1479981,
+      "pages": 9,
+      "sha256": "f86aee3d65f57b3fdc2c53032f96bc9ea6a759bef755670116ec3ae4ce84a8c9",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - IIHR (Bengaluru)",
+      "title": "Papaya Cultivation & PRSV Management",
+      "url": "https://www.iihr.res.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Papaya Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

@@ -1,0 +1,1234 @@
+{
+  "crop_id": "cotton",
+  "name_en": "Cotton",
+  "name_ta": "பருத்தி",
+  "scientific_name": "Gossypium hirsutum",
+  "botanical_family": "Malvaceae",
+  "category": {
+    "en": "Fibre & Commercial Crops",
+    "ta": "நார் & வணிகப் பயிர்கள்"
+  },
+  "regional_names": {
+    "en": "Paruthi (Tamil), Kapas (Hindi), Pratti (Telugu), Hatti (Kannada)",
+    "ta": "Paruthi (Tamil), Kapas (Hindi), Pratti (Telugu), Hatti (Kannada)"
+  },
+  "aliases": [
+    "cotton",
+    "paruthi",
+    "kapas",
+    "பருத்தி"
+  ],
+  "tanglish_aliases": [
+    "paruthi",
+    "cotton",
+    "kapas"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Sowing (DAS) in the main field.",
+    "ta": "நாள் 1 என்பது பிரதான வயலில் விதை விதைக்கும் நாளைக் குறிக்கும்."
+  },
+  "introduction": {
+    "en": "Cotton (Gossypium hirsutum) is India's leading natural fibre ('White Gold') and oilseed crop.\n- Major States: Gujarat, Maharashtra, Telangana, Rajasthan, Karnataka, Tamil Nadu.\n- Major TN Districts: Perambalur, Ariyalur, Virudhunagar, Salem, Dharmapuri, Coimbatore.\n- Duration: 150–170 days; Annual.",
+    "ta": "பருத்தி ('வெள்ளைத் தங்கம்') இந்தியாவின் மிக முக்கிய நார் மற்றும் எண்ணெய் வித்துப் பயிராகும்.\n- தமிழ்நாட்டின் முக்கிய மாவட்டங்கள்: பெரம்பலூர், அரியலூர், விருதுநகர், சேலம், தர்மபுரி, கோவை.\n- பயிர் காலம்: 150–170 நாட்கள்."
+  },
+  "climate": {
+    "en": "- Warm climate 25–35°C; 500–900 mm rainfall; dry sunny weather during boll opening.",
+    "ta": "- வெப்ப மண்டலப் பயிர் (25–35°C); 500–900 மி.மீ மழை; காய் வெடிக்கும்போது வறண்ட வெயில் அவசியம்."
+  },
+  "soil": {
+    "en": "- Deep black cotton soils (Vertisols) and well-drained red/alluvial loams; pH 6.0–8.0.",
+    "ta": "- கரிசல் மண் மற்றும் நல்ல வடிகால் செம்மண்; pH 6.0–8.0."
+  },
+  "varieties": [
+    {
+      "name": "CO 17",
+      "type": {
+        "en": "High-Density Variety",
+        "ta": "அதிக அடர்த்தி ரகம்"
+      },
+      "duration_days": "135–140d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Winter & Summer Irrigated",
+        "ta": "குளிர்கால & கோடைப் பாசனம்"
+      },
+      "yield_potential": {
+        "en": "2.5–3.0 t/ha kapas",
+        "ta": "2.5–3.0 டன்/எக்"
+      },
+      "features": {
+        "en": "Compact plant, synchronized boll bursting.",
+        "ta": "குத்து ரகம், ஒரே நேரத்தில் காய் வெடிக்கும்."
+      }
+    },
+    {
+      "name": "MCU 5 VT",
+      "type": {
+        "en": "Extra-Long Staple",
+        "ta": "நீண்ட இழை ரகம்"
+      },
+      "duration_days": "165d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Winter Irrigated (Aug–Sep)",
+        "ta": "ஆவணிப் பட்டம்"
+      },
+      "yield_potential": {
+        "en": "2.0–2.5 t/ha",
+        "ta": "2.0–2.5 டன்/எக்"
+      },
+      "features": {
+        "en": "Verticillium wilt tolerant, superior fibre.",
+        "ta": "வாடல் நோய் தாங்கும்."
+      }
+    },
+    {
+      "name": "Suraj / Bt Hybrids",
+      "type": {
+        "en": "Long Staple / Bt",
+        "ta": "நீண்ட இழை / Bt"
+      },
+      "duration_days": "155–165d",
+      "regions": {
+        "en": "Central & South India",
+        "ta": "மத்திய & தென்னிந்தியா"
+      },
+      "season": {
+        "en": "Kharif",
+        "ta": "கரீப்"
+      },
+      "yield_potential": {
+        "en": "2.5–3.5 t/ha",
+        "ta": "2.5–3.5 டன்/எக்"
+      },
+      "features": {
+        "en": "Always plant 20% refugia (non-Bt) around Bt cotton.",
+        "ta": "Bt பருத்தியில் 20% சாதாரண ரகப் பாதுகாப்பு வரிசை அவசியம்."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "TN: Winter Irrigated (Aug–Sep), Rainfed (Sep–Oct), Summer Irrigated (Feb–Mar). Central/North India: Kharif (May–Jul).",
+    "ta": "தமிழ்நாடு: ஆவணி (ஆக–செப்), புரட்டாசி மானாவாரி (செப்–அக்), மாசிப் பாசனம் (பிப்–மார்)."
+  },
+  "land_preparation": {
+    "en": "1. Deep summer ploughing to expose pupae + 12.5 t/ha FYM.\n2. Form ridges and furrows at 75–90 cm (varieties) or 90–120 cm (hybrids).",
+    "ta": "1. கோடை ஆழ உழவு + 12.5 டன்/எக் தொழுஉரம்.\n2. 75–120 செ.மீ இடைவெளியில் பார்கள் அமைக்கவும்."
+  },
+  "seed_selection": {
+    "en": "- Seed Rate: Varieties 15–20 kg/ha (acid-delinted 7.5 kg/ha); Hybrids 2.0–2.5 kg/ha (0.8–1.0 kg/acre).\n- Treat with Trichoderma viride (4 g/kg) + Azospirillum.",
+    "ta": "- விதை அளவு: ரகம் 7.5–15 கிலோ/எக்; வீரிய ஒட்டு 2.0–2.5 கிலோ/எக்.\n- டிரைக்கோடெர்மா + அசோஸ்பைரில்லம் விதை நேர்த்தி."
+  },
+  "nursery_management": {
+    "en": "Direct-sown field crop; no nursery required. Prepare fine seedbed and treat seeds before dibbling.",
+    "ta": "நேரடி விதைப்புப் பயிர்; நாற்றங்கால் தேவையில்லை. விதை நேர்த்தி செய்து பார்களில் ஊன்றவும்."
+  },
+  "sowing_transplanting": {
+    "en": "Dibble 1–2 seeds/hill at 75×30 cm (varieties) or 90–120×60 cm (hybrids) at 3–4 cm depth; thin to 1 plant/hill at 15 DAS.",
+    "ta": "75×30 செ.மீ (ரகம்) அல்லது 90–120×60 செ.மீ (ஒட்டு) இடைவெளியில் 3–4 செ.மீ ஆழத்தில் ஊன்றவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Day 1 – 20 DAS",
+      "stage": {
+        "en": "Emergence & Thinning",
+        "ta": "முளைப்பு & கலைத்தல்"
+      },
+      "expected_condition": {
+        "en": "Cotyledons & 2 true leaves",
+        "ta": "வித்திலை & 2 இலைப் பருவம்"
+      },
+      "activities": {
+        "en": "Gap fill (7–10 DAS), thin to 1 plant/hill (15 DAS).",
+        "ta": "7–10 நாளில் இடைநடவு, 15ம் நாளில் பயிர் கலைத்தல்."
+      },
+      "irrigation": {
+        "en": "Life irrigation at 3–4 DAS",
+        "ta": "3–4 நாளில் உயிர்த் தண்ணீர்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal P, K + 25–50% N",
+        "ta": "அடியுரம்"
+      },
+      "weed_mgmt": {
+        "en": "1st hoeing/weeding at 15–20 DAS",
+        "ta": "15–20 நாளில் களை"
+      },
+      "pest_monitoring": {
+        "en": "Yellow sticky traps for Whitefly/Jassids",
+        "ta": "மஞ்சள் ஒட்டுப்பொறி"
+      },
+      "disease_monitoring": {
+        "en": "Watch seedling root rot",
+        "ta": "வேர் அழுகல் கண்காணிப்பு"
+      },
+      "precautions": {
+        "en": "Do not waterlog",
+        "ta": "நீர் தேங்கக் கூடாது"
+      },
+      "expected_outcome": {
+        "en": "Uniform healthy stand",
+        "ta": "சீரான பயிர்"
+      }
+    },
+    {
+      "day_range": "Days 21 – 50 DAS",
+      "stage": {
+        "en": "Vegetative & Square Formation",
+        "ta": "வளர்ச்சி & சதுப்புப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Sympodial branches & squares",
+        "ta": "பூ மொட்டுகள் உருவாதல்"
+      },
+      "activities": {
+        "en": "2nd weeding (35 DAS), earthing-up (45 DAS), 1st top-dress.",
+        "ta": "35ம் நாளில் களை, 45ம் நாளில் மண் அணைப்பு + மேலுரம்."
+      },
+      "irrigation": {
+        "en": "Irrigate at 10–15 day intervals",
+        "ta": "10–15 நாளுக்கு ஒருமுறை பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Top dress N + K at 45 DAS",
+        "ta": "45ம் நாளில் N + K மேலுரம்"
+      },
+      "weed_mgmt": {
+        "en": "Critical weed-free period (15–45 DAS)",
+        "ta": "களை இல்லா முக்கியக் காலம்"
+      },
+      "pest_monitoring": {
+        "en": "Scout Jassids, Thrips, Aphids (ETL check)",
+        "ta": "தத்துப்பூச்சி, இலைப்பேன் கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch Alternaria leaf spot",
+        "ta": "இலைப்புள்ளி கண்காணிப்பு"
+      },
+      "precautions": {
+        "en": "Avoid pyrethroids early",
+        "ta": "ஆரம்பத்தில் செயற்கை மருந்து வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Good square retention",
+        "ta": "அதிக மொட்டுப் பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Days 51 – 95 DAS",
+      "stage": {
+        "en": "Flowering & Boll Formation",
+        "ta": "பூக்கும் & சினைப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "White/pink flowers & young bolls",
+        "ta": "பூக்கள் & இளம் காய்கள்"
+      },
+      "activities": {
+        "en": "Install Pink Bollworm pheromone traps (8–12/ha) at 45–50 DAS.",
+        "ta": "இளஞ்சிவப்பு காய்ப்புழு இனக்கவர்ச்சிப் பொறி (8–12/எக்)."
+      },
+      "irrigation": {
+        "en": "CRITICAL: No moisture stress during flowering & boll set",
+        "ta": "பூக்கும் & காய் பிடிக்கும் பருவத்தில் நீர் அவசியம்"
+      },
+      "nutrient_mgmt": {
+        "en": "2% DAP + 1% KCl or 2% MgSO4 foliar if reddening",
+        "ta": "இலை சிவந்தால் 2% MgSO4 தெளிப்பு"
+      },
+      "weed_mgmt": {
+        "en": "Clean inter-rows",
+        "ta": "களை நீக்கம்"
+      },
+      "pest_monitoring": {
+        "en": "Check rosette flowers (PBW) & Spotted Bollworm",
+        "ta": "ரோஜாப் பூ (PBW) கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch Bacterial Blight & Grey Mildew",
+        "ta": "பாக்டீரியா கருகல் & சாம்பல் நோய்"
+      },
+      "precautions": {
+        "en": "Apply Planofix (NAA) only per TNAU label if square drop",
+        "ta": "TNAU பரிந்துரைப்படி மட்டுமே தெளிக்கவும்"
+      },
+      "expected_outcome": {
+        "en": "High boll retention",
+        "ta": "அதிக காய் பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Days 96 – 130 DAS",
+      "stage": {
+        "en": "Boll Development & Topping",
+        "ta": "காய் வளர்ச்சி & நுனி கிள்ளுதல்"
+      },
+      "expected_condition": {
+        "en": "Green bolls enlarging",
+        "ta": "காய்கள் பெருத்தல்"
+      },
+      "activities": {
+        "en": "Topping (nipping terminal bud) at 90–100 DAS in vigorous hybrids.",
+        "ta": "90–100 நாளில் நுனி கிள்ளுதல்."
+      },
+      "irrigation": {
+        "en": "Irrigate at boll development",
+        "ta": "காய் வளர்ச்சிக்குப் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Final K foliar if needed",
+        "ta": "தேவைப்பட்டால் பொட்டாஷ் தெளிப்பு"
+      },
+      "weed_mgmt": {
+        "en": "Sanitation",
+        "ta": "வயல் சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Monitor Pink Bollworm & Mealybug",
+        "ta": "இளஞ்சிவப்பு காய்ப்புழு & மாவுப்பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Watch Boll Rot in rain",
+        "ta": "மழையில் காய் அழுகல்"
+      },
+      "precautions": {
+        "en": "Follow PHI for any spray",
+        "ta": "PHI காத்திருப்பு காலம்"
+      },
+      "expected_outcome": {
+        "en": "Plump healthy bolls",
+        "ta": "நல்ல பெரிய காய்கள்"
+      }
+    },
+    {
+      "day_range": "Days 131 – 170 DAS",
+      "stage": {
+        "en": "Boll Bursting & Picking",
+        "ta": "காய் வெடிப்பு & பஞ்சு எடுத்தல்"
+      },
+      "expected_condition": {
+        "en": "Fluffy white open bolls",
+        "ta": "வெண்மையான பஞ்சு வெடித்தல்"
+      },
+      "activities": {
+        "en": "Pick clean dry kapas in 3–4 pickings in morning after dew dries.",
+        "ta": "பனி காய்ந்த பின் 3–4 முறை சுத்தமான பஞ்சு எடுத்தல்."
+      },
+      "irrigation": {
+        "en": "Stop irrigation once 50% bolls burst",
+        "ta": "50% காய் வெடித்த பின் பாசனம் நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "Keep dry leaves off lint",
+        "ta": "சருகு பஞ்சில் கலக்காமல் பார்த்தல்"
+      },
+      "pest_monitoring": {
+        "en": "Watch Red Cotton Bug (stains lint)",
+        "ta": "சிவப்புப் பூச்சி கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Avoid picking wet/stained bolls with clean kapas",
+        "ta": "நல்ல பஞ்சுடன் கறை பஞ்சைக் கலக்க வேண்டாம்"
+      },
+      "precautions": {
+        "en": "Terminate crop by 170–180d to break PBW cycle!",
+        "ta": "PBW தடுக்க 180 நாளில் பயிரை முடிக்கவும்!"
+      },
+      "expected_outcome": {
+        "en": "Clean bright white kapas",
+        "ta": "சுத்தமான தரமான பஞ்சு"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Drying, Grading & Stalk Disposal",
+        "ta": "காய வைத்தல் & தட்டை அழிப்பு"
+      },
+      "expected_condition": {
+        "en": "Dry graded kapas",
+        "ta": "உலர் தரம் பிரித்த பஞ்சு"
+      },
+      "activities": {
+        "en": "Sun-dry kapas, grade stained vs clean, shred stalks immediately.",
+        "ta": "பஞ்சைக் காய வைத்துத் தரம் பிரித்து, உடனே தட்டைகளை அழிக்கவும்."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "pest_monitoring": {
+        "en": "Destroy unopened bolls (PBW pupae)",
+        "ta": "வெடிக்காத காய்களை அழிக்கவும்"
+      },
+      "disease_monitoring": {
+        "en": "Store kapas in dry cloth/jute bags (NOT plastic)",
+        "ta": "பிளாஸ்டிக் பையில் கட்ட வேண்டாம்"
+      },
+      "precautions": {
+        "en": "Never extend cotton >6 months (prevents PBW)",
+        "ta": "பயிரை 6 மாதத்திற்கு மேல் நீட்டிக்காதீர்கள்"
+      },
+      "expected_outcome": {
+        "en": "Premium lint price & clean next season",
+        "ta": "அதிக விலை & அடுத்த பருவப் பாதுகாப்பு"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Critical at flowering and boll development; avoid waterlogging. Stop irrigation when 50% bolls open.",
+    "ta": "பூக்கும் மற்றும் காய் வளர்ச்சிப் பருவத்தில் நீர் அவசியம்; 50% காய் வெடித்த பின் பாசனம் நிறுத்தவும்."
+  },
+  "fertilizer_notes": {
+    "en": "TNAU irrigated varieties: 80:40:40 kg/ha; Hybrids: 120:60:60 kg/ha N:P2O5:K2O.",
+    "ta": "TNAU: ரகங்கள் 80:40:40 கிலோ/எக்; வீரிய ஒட்டு 120:60:60 கிலோ/எக்."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Basal",
+        "ta": "அடியுரம்"
+      },
+      "nutrient": {
+        "en": "50% N + 100% P + 50% K",
+        "ta": "50% N + 100% P + 50% K"
+      },
+      "quantity": {
+        "en": "40:40:20 (Var) | 60:60:30 kg/ha (Hyb)",
+        "ta": "40:40:20 | 60:60:30 கிலோ/எக்"
+      },
+      "method": {
+        "en": "Ridge placement",
+        "ta": "பார்களில் இடுதல்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "45 DAS (Square/Flowering)",
+        "ta": "45ம் நாள்"
+      },
+      "nutrient": {
+        "en": "50% N + 50% K",
+        "ta": "50% N + 50% K"
+      },
+      "quantity": {
+        "en": "40:0:20 (Var) | 60:0:30 kg/ha (Hyb)",
+        "ta": "40:0:20 | 60:0:30 கிலோ/எக்"
+      },
+      "method": {
+        "en": "Band + earthing up",
+        "ta": "மண் அணைத்தல்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Keep weed-free first 45 days; hand weeding at 20 & 40 DAS + earthing up at 45 DAS.",
+    "ta": "முதல் 45 நாட்கள் களை இல்லாமல் வைக்கவும்; 20 & 40ம் நாளில் களை + 45ம் நாளில் மண் அணைத்தல்."
+  },
+  "pests": [
+    {
+      "name_en": "Pink Bollworm (PBW)",
+      "name_ta": "இளஞ்சிவப்புக் காய்ப்புழு",
+      "scientific_name": "Pectinophora gossypiella",
+      "affected_parts": {
+        "en": "Flowers & bolls",
+        "ta": "பூ & காய்கள்"
+      },
+      "symptoms": {
+        "en": "Rosette flowers; burrowed seeds inside bolls with stained lint.",
+        "ta": "ரோஜாப் பூக்கள்; காய்க்குள் விதை & பஞ்சு சேதம்."
+      },
+      "favourable_conditions": {
+        "en": "Extended crop >180d, ratoon cotton",
+        "ta": "பயிரை நீட்டித்தல்"
+      },
+      "risk_stage": {
+        "en": "60–170 DAS",
+        "ta": "60–170 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Pheromone traps (8–12/ha); 20% refugia; terminate crop by 170d.",
+        "ta": "இனக்கவர்ச்சிப் பொறி; 170 நாளில் பயிர் முடிவு."
+      },
+      "management": {
+        "en": "NSKE 5% at egg stage; consult AO if >10% rosette flowers.",
+        "ta": "5% NSKE; 10% மேல் எனில் AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Cotton Jassids (Leafhopper)",
+      "name_ta": "தத்துப்பூச்சி",
+      "scientific_name": "Amrasca biguttula biguttula",
+      "affected_parts": {
+        "en": "Leaves",
+        "ta": "இலைகள்"
+      },
+      "symptoms": {
+        "en": "Downward leaf curling & yellowing/reddening margins ('Hopper burn').",
+        "ta": "இலைகள் கீழ்நோக்கிச் சுருண்டு ஓரங்கள் சிவத்தல்."
+      },
+      "favourable_conditions": {
+        "en": "Warm humid weather",
+        "ta": "வெப்ப ஈரப்பதம்"
+      },
+      "risk_stage": {
+        "en": "20–70 DAS",
+        "ta": "20–70 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Hairy-leaf varieties; okra trap crop avoid.",
+        "ta": "வளமான இலை ரகங்கள்."
+      },
+      "management": {
+        "en": "Neem oil 3% or AO-recommended systemic if >2 nymphs/leaf.",
+        "ta": "வேப்ப எண்ணெய் 3% / AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Whitefly",
+      "name_ta": "வெள்ளை ஈ",
+      "scientific_name": "Bemisia tabaci",
+      "affected_parts": {
+        "en": "Leaf underside",
+        "ta": "இலை அடிப்பகுதி"
+      },
+      "symptoms": {
+        "en": "Honeydew, black sooty mold, Cotton Leaf Curl Virus (North India).",
+        "ta": "கரும்பூஞ்சாணம் & இலைச்சுருட்டு."
+      },
+      "favourable_conditions": {
+        "en": "Hot dry spells & excess N",
+        "ta": "வறட்சி & அதிக யூரியா"
+      },
+      "risk_stage": {
+        "en": "30–100 DAS",
+        "ta": "30–100 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Yellow sticky traps; avoid synthetic pyrethroids.",
+        "ta": "மஞ்சள் ஒட்டுப்பொறி; பைரித்ராய்டு தவிர்ப்பு."
+      },
+      "management": {
+        "en": "NSKE 5% / Neem oil 3%.",
+        "ta": "5% NSKE / வேப்ப எண்ணெய் 3%."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Bacterial Blight (Black Arm)",
+      "name_ta": "பாக்டீரியா இலைக்கருகல்",
+      "causal_organism": "Xanthomonas citri pv. malvacearum",
+      "disease_type": {
+        "en": "Bacterial",
+        "ta": "பாக்டீரியா நோய்"
+      },
+      "symptoms": {
+        "en": "Angular water-soaked leaf spots; black stem lesions.",
+        "ta": "கோண வடிவ நீர் கோர்த்த புள்ளிகள்; தண்டில் கருப்பு."
+      },
+      "favourable_conditions": {
+        "en": "Wind-driven rain",
+        "ta": "காற்றுடன் மழை"
+      },
+      "prevention": {
+        "en": "Acid-delinted certified seed + Pseudomonas.",
+        "ta": "சான்று விதை + சூடோமோனாஸ்."
+      },
+      "management": {
+        "en": "Consult AO/KVK.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Alternaria Leaf Spot",
+      "name_ta": "ஆல்டர்நேரியா இலைப்புள்ளி",
+      "causal_organism": "Alternaria macrospora",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Concentric brown spots & premature leaf drop.",
+        "ta": "வட்ட வளையப் பழுப்புப் புள்ளிகள்."
+      },
+      "favourable_conditions": {
+        "en": "High RH",
+        "ta": "அதிக ஈரப்பதம்"
+      },
+      "prevention": {
+        "en": "Balanced K.",
+        "ta": "சமச்சீர் பொட்டாஷ்."
+      },
+      "management": {
+        "en": "Consult AO if severe.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Verticillium / Fusarium Wilt",
+      "name_ta": "வாடல் நோய்",
+      "causal_organism": "Verticillium dahliae / Fusarium oxysporum",
+      "disease_type": {
+        "en": "Fungal (Soil-borne)",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Yellowing, wilting & brown vascular ring inside stem.",
+        "ta": "செடி வாடி தண்டுக்குள் பழுப்பு வளையம்."
+      },
+      "favourable_conditions": {
+        "en": "Cool wet soil",
+        "ta": "குளிர்ந்த ஈர மண்"
+      },
+      "prevention": {
+        "en": "Wilt-tolerant varieties (MCU 5 VT), crop rotation, Trichoderma.",
+        "ta": "எதிர்ப்பு ரகம், பயிர் சுழற்சி."
+      },
+      "management": {
+        "en": "Drench Trichoderma around healthy nearby plants.",
+        "ta": "டிரைக்கோடெர்மா ஊற்றுதல்."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Cotton.",
+        "ta": "பருத்தி பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Open drains in heavy rain to prevent boll rot and wilting; spray 2% MgSO4 + 1% Urea if leaf reddening appears after cool nights.",
+    "ta": "கனமழையில் வடிகால் திறக்கவும்; இலை சிவந்தால் 2% MgSO4 + 1% யூரியா தெளிக்கவும்."
+  },
+  "organic_cultivation": {
+    "en": "12.5 t/ha FYM + Azospirillum + intercrop black gram/cowpea + pheromone traps + Neem/Bt IPM.",
+    "ta": "12.5 டன் தொழுஉரம் + உளுந்து ஊடுபயிர் + இனக்கவர்ச்சிப் பொறி + வேப்பம் IPM."
+  },
+  "intercultural_operations": {
+    "en": "Thinning (15 DAS), Earthing up (45 DAS), Topping (90–100 DAS).",
+    "ta": "15ம் நாளில் பயிர் கலைத்தல், 45ம் நாளில் மண் அணைப்பு, 90–100 நாளில் நுனி கிள்ளுதல்."
+  },
+  "harvesting": {
+    "en": "Pick clean dry kapas in 3–4 pickings after morning dew dries; separate stained bolls.",
+    "ta": "பனி காய்ந்த பின் 3–4 முறை சுத்தமான பஞ்சு எடுக்கவும்; கறை பஞ்சைத் தனியே வைக்கவும்."
+  },
+  "post_harvest": {
+    "en": "Dry kapas in shade/sun, pack in cotton/jute bags (avoid polythene bags to prevent contamination), store dry.",
+    "ta": "நிழலில் காய வைத்துப் பருத்தி/சணல் பைகளில் அடைக்கவும் (பிளாஸ்டிக் பை தவிர்க்கவும்)."
+  },
+  "yield_economics": {
+    "en": "2.0–3.5 t/ha seed cotton (8–14 q/acre). Net Profit = (Yield × Mandi Rate) − Cost.",
+    "ta": "2.0–3.5 டன்/எக்டர் (8–14 குவிண்டால்/ஏக்கர்)."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Extending cotton crop beyond 180 days",
+        "ta": "180 நாளுக்கு மேல் பயிரை நீட்டித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Hoping for extra late pickings",
+        "ta": "கூடுதல் எடுப்பு ஆசை"
+      },
+      "crop_impact": {
+        "en": "Massive Pink Bollworm carryover to next season",
+        "ta": "இளஞ்சிவப்புக் காய்ப்புழு பெருக்கம்"
+      },
+      "prevention": {
+        "en": "Terminate crop by 170–180d",
+        "ta": "180 நாளில் பயிர் முடிவு"
+      },
+      "correct_practice": {
+        "en": "Uproot & shred stalks promptly",
+        "ta": "உடனே தட்டை அழித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Using plastic bags to pack cotton",
+        "ta": "பிளாஸ்டிக் பையில் பஞ்சு அடைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Easy availability",
+        "ta": "எளிதாகக் கிடைப்பதால்"
+      },
+      "crop_impact": {
+        "en": "Polypropylene contamination lowers mill price",
+        "ta": "நூல் தரம் கெட்டு விலை குறையும்"
+      },
+      "prevention": {
+        "en": "Use cotton/jute cloth bags",
+        "ta": "துணி/சணல் பை பயன்பாடு"
+      },
+      "correct_practice": {
+        "en": "Pack kapas in clean cotton cloth bags",
+        "ta": "சுத்தமான துணிப் பையில் அடைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Cotton?",
+        "ta": "பருத்தி விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "TN: Aug–Sep (Winter), Feb–Mar (Summer). Central/North: May–Jul (Kharif).",
+        "ta": "தமிழ்நாடு: ஆக–செப், பிப்–மார். மற்ற மாநிலம்: மே–ஜூலை."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Cotton seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு பருத்தி விதை தேவை?"
+      },
+      "answer": {
+        "en": "Varieties: 3–6 kg/acre; Hybrids: 0.8–1.0 kg/acre.",
+        "ta": "ரகம்: 3–6 கிலோ/ஏக்கர்; ஒட்டு: 0.8–1.0 கிலோ/ஏக்கர்."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Cotton?",
+        "ta": "பருத்தி பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Every 10–15 days; critical at flowering and boll formation; stop at 50% boll burst.",
+        "ta": "10–15 நாளுக்கு ஒருமுறை; பூ & காய் பருவம் முக்கியம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Cotton?",
+        "ta": "பருத்தி பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "50% N + 100% P + 50% K basal; remaining N+K at 45 DAS.",
+        "ta": "அடியுரம் + 45ம் நாளில் மேலுரம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Cotton?",
+        "ta": "பருத்தி பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Cotton leaves turning yellow?",
+        "ta": "பருத்தி இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Cotton?",
+        "ta": "பருத்தி பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Pheromone traps (8–12/ha), yellow sticky traps, timely termination at 170d, and neem IPM.",
+        "ta": "இனக்கவர்ச்சிப் பொறி, மஞ்சள் ஒட்டுப்பொறி & 170 நாளில் பயிர் முடிவு."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Cotton?",
+        "ta": "பருத்தி அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "When bolls burst fully and cotton is dry (135–170 DAS).",
+        "ta": "காய்கள் நன்கு வெடித்து உலர்ந்ததும் (135–170 நாட்கள்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Cotton be stored?",
+        "ta": "அறுவடை செய்த பருத்தி தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Store dry kapas in clean cotton/jute bags in dry godown (never plastic).",
+        "ta": "உலர்ந்த துணி/சணல் பையில் சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Cotton?",
+        "ta": "பருத்தி பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "2.0–3.5 t/ha (8–14 quintals/acre).",
+        "ta": "2.0–3.5 டன்/எக்டர் (8–14 குவிண்டால்/ஏக்கர்)."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do cotton leaves turn red?",
+        "ta": "பருத்தி இலைகள் ஏன் சிவப்பாகின்றன?"
+      },
+      "answer": {
+        "en": "Magnesium deficiency, cold nights, or jassid attack. Spray 2% MgSO4 + 1% Urea per TNAU.",
+        "ta": "மெக்னீசியம் குறைபாடு அல்லது தத்துப்பூச்சி. 2% MgSO4 + 1% யூரியா தெளிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How to manage Pink Bollworm?",
+        "ta": "இளஞ்சிவப்புக் காய்ப்புழுவை எப்படிக் கட்டுப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Install 8–12 pheromone traps/ha at 45 DAS, plant 20% refugia, and terminate crop by 170–180 days.",
+        "ta": "45ம் நாளில் இனக்கவர்ச்சிப் பொறி வைத்து 180 நாளில் பயிரை முடிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is topping in cotton?",
+        "ta": "பருத்தியில் நுனி கிள்ளுதல் என்றால் என்ன?"
+      },
+      "answer": {
+        "en": "Nipping the main shoot tip at 90–100 DAS redirects energy to bolls and reduces pest shelter.",
+        "ta": "90–100 நாளில் நுனி கிள்ளுவதால் காய் எடை கூடும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why not pack cotton in plastic fertilizer sacks?",
+        "ta": "உரச் சாக்கில் பஞ்சு அடைக்கக் கூடாது ஏன்?"
+      },
+      "answer": {
+        "en": "Plastic fibers contaminate lint during ginning and reduce market value.",
+        "ta": "பிளாஸ்டிக் நார் கலந்து பஞ்சின் தரம் கெடும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Can pulses be intercropped in cotton?",
+        "ta": "பருத்தியில் ஊடுபயிர் இடலாமா?"
+      },
+      "answer": {
+        "en": "Yes, 1–2 rows of black gram or green gram between wide cotton rows.",
+        "ta": "ஆம், உளுந்து அல்லது பாசிப்பயறு ஊடுபயிர் இடலாம்."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Cotton (Gossypium hirsutum)",
+      "ta": "பருத்தி"
+    },
+    "Duration / காலம்": {
+      "en": "150–170 days",
+      "ta": "150–170 நாட்கள்"
+    },
+    "Seed Rate / விதை": {
+      "en": "7.5–15 kg/ha (Var) | 2–2.5 kg/ha (Hyb)",
+      "ta": "7.5–15 கி/எக் | 2–2.5 கி/எக்"
+    },
+    "Spacing / இடைவெளி": {
+      "en": "75×30 cm (Var) | 90–120×60 cm (Hyb)",
+      "ta": "75×30 | 90–120×60 செ.மீ"
+    },
+    "Fertilizer / உரம்": {
+      "en": "80:40:40 (Var) | 120:60:60 (Hyb)",
+      "ta": "80:40:40 | 120:60:60 கிலோ/எக்"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "2.0–3.5 t/ha kapas",
+      "ta": "2.0–3.5 டன்/எக்"
+    }
+  },
+  "checklist": [
+    {
+      "en": "Deep summer ploughing + 12.5 t/ha FYM",
+      "ta": "கோடை உழவு + தொழுஉரம்"
+    },
+    {
+      "en": "Seed treatment with Trichoderma",
+      "ta": "டிரைக்கோடெர்மா விதை நேர்த்தி"
+    },
+    {
+      "en": "Thinning at 15 DAS",
+      "ta": "15ம் நாளில் பயிர் கலைத்தல்"
+    },
+    {
+      "en": "Top dress + earthing up at 45 DAS",
+      "ta": "45ம் நாளில் மேலுரம் & மண் அணைப்பு"
+    },
+    {
+      "en": "Pheromone traps for PBW at 45 DAS",
+      "ta": "PBW இனக்கவர்ச்சிப் பொறி"
+    },
+    {
+      "en": "Pick dry kapas in cotton/jute bags",
+      "ta": "துணி/சணல் பையில் பஞ்சு சேகரிப்பு"
+    },
+    {
+      "en": "Terminate crop by 170–180 DAS",
+      "ta": "180 நாளில் பயிர் முடிவு"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - CICR (Nagpur)",
+      "title": "Cotton Production & Pink Bollworm IPM",
+      "url": "https://cicr.org.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Cotton Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

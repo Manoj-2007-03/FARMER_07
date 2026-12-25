@@ -1,0 +1,73 @@
+{
+  "cropId": "mango",
+  "name": {
+    "en": "Mango",
+    "ta": "மாம்பழம்"
+  },
+  "scientificName": "Mangifera indica",
+  "botanicalFamily": "Anacardiaceae",
+  "aliases": [
+    "mango",
+    "aam",
+    "maambazham",
+    "mambalam",
+    "maa",
+    "மாம்பழம்",
+    "மா"
+  ],
+  "tanglishAliases": [
+    "maambazham",
+    "mambalam",
+    "mango",
+    "aam"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/mango/mango_en.pdf",
+      "fileSize": 1555275,
+      "pages": 9,
+      "sha256": "e0300d7d007ff3c7db6f552d17d3aa60e81c1e2920b28046e87c9b549262ad4d",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/mango/mango_ta.pdf",
+      "fileSize": 1592562,
+      "pages": 10,
+      "sha256": "44111ca47971ddff89f2f1754419f916bdf8cf8e227d397771a81a3ae93c37a1",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": true,
+  "references": [
+    {
+      "source": "ICAR - CISH (Lucknow)",
+      "title": "Mango Cultivation & Canopy Management",
+      "url": "https://cish.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Mango Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

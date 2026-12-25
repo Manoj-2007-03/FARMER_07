@@ -1,0 +1,69 @@
+{
+  "cropId": "pearl_millet",
+  "name": {
+    "en": "Pearl Millet",
+    "ta": "கம்பு"
+  },
+  "scientificName": "Pennisetum glaucum",
+  "botanicalFamily": "Poaceae",
+  "aliases": [
+    "pearl millet",
+    "bajra",
+    "kambu",
+    "கம்பு"
+  ],
+  "tanglishAliases": [
+    "kambu",
+    "bajra",
+    "pearl millet"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/pearl_millet/pearl_millet_en.pdf",
+      "fileSize": 1423541,
+      "pages": 9,
+      "sha256": "cf9b851d5650fb51c2532517b29a6369b4361210612cc6aa8d54d00a470f4b0c",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/pearl_millet/pearl_millet_ta.pdf",
+      "fileSize": 1480783,
+      "pages": 9,
+      "sha256": "d38faf4c660d0f34914f9377c9ef1f12f62652207cb61ab9bcfab2f1180791b8",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - AICRP on Pearl Millet",
+      "title": "Pearl Millet Production Technology",
+      "url": "https://www.millets.res.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Pearl Millet Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

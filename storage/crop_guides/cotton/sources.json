@@ -1,0 +1,15 @@
+{
+  "cropId": "cotton",
+  "images": {
+    "cover": {
+      "local_path": "images/cotton_cover.jpg",
+      "title": "File:Cotton boll.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cotton_boll.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "ChriKo",
+      "size_bytes": 48467,
+      "verified_real_photo": true
+    }
+  },
+  "collectedAt": "2026-12-25"
+}

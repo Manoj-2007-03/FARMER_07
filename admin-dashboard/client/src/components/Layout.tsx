@@ -34,6 +34,7 @@ export type NavKey =
   | "map"
   | "officers"
   | "analytics"
+  | "crop_guides"
   | "notifications"
   | "settings";
 
@@ -65,6 +66,7 @@ const NAV_GROUPS: { title: string; items: NavItem[] }[] = [
       { key: "map", label: "Geographic Complaint Map", icon: MapPin },
       { key: "officers", label: "Agriculture Officers", icon: Users },
       { key: "analytics", label: "Reports & Analytics", icon: BarChart3 },
+      { key: "crop_guides", label: "Crop Guides (SCCGS)", icon: Sprout },
     ],
   },
   {

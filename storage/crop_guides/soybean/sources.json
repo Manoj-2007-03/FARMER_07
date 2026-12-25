@@ -1,0 +1,24 @@
+{
+  "cropId": "soybean",
+  "images": {
+    "cover": {
+      "local_path": "images/soybean_cover.jpg",
+      "title": "File:Closeup of Soybean Pods (10060092536).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Closeup_of_Soybean_Pods_(10060092536).jpg",
+      "license": "CC BY 2.0",
+      "author": "United Soybean Board",
+      "size_bytes": 48267,
+      "verified_real_photo": true
+    },
+    "detail": {
+      "local_path": "images/soybean_detail.jpg",
+      "title": "File:Soybean Field with Healthy Soil (9316804120).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Soybean_Field_with_Healthy_Soil_(9316804120).jpg",
+      "license": "Public domain",
+      "author": "USDA NRCS South Dakota",
+      "size_bytes": 96579,
+      "verified_real_photo": true
+    }
+  },
+  "collectedAt": "2026-12-25"
+}

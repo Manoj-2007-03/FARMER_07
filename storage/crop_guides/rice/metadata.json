@@ -1,0 +1,75 @@
+{
+  "cropId": "rice",
+  "name": {
+    "en": "Rice",
+    "ta": "நெல்"
+  },
+  "scientificName": "Oryza sativa",
+  "botanicalFamily": "Poaceae",
+  "aliases": [
+    "rice",
+    "paddy",
+    "nel",
+    "nellu",
+    "arisi",
+    "நெல்",
+    "அரிசி",
+    "நெல்லு"
+  ],
+  "tanglishAliases": [
+    "nel",
+    "nellu",
+    "nellu saagupadi",
+    "paddy",
+    "arisi"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/rice/rice_en.pdf",
+      "fileSize": 1539055,
+      "pages": 10,
+      "sha256": "63ec11f57b5e27eb8c67bc77ac420190a95633dab43c2593cd09ee4aa7cd22d7",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/rice/rice_ta.pdf",
+      "fileSize": 1600300,
+      "pages": 10,
+      "sha256": "ce0074cceca7f50c92689ca732152872e3aa6d0bc4965c8de4e9a6bc6a241127",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": true,
+  "references": [
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Crop Production Guide - Rice (Oryza sativa)",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_cropproduction_cereal_rice.html",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "ICAR - National Rice Research Institute (NRRI)",
+      "title": "Rice Cultivation & IPM Packages",
+      "url": "https://icar-nrri.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

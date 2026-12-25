@@ -1,0 +1,72 @@
+{
+  "cropId": "sesame",
+  "name": {
+    "en": "Sesame",
+    "ta": "எள்"
+  },
+  "scientificName": "Sesamum indicum",
+  "botanicalFamily": "Pedaliaceae",
+  "aliases": [
+    "sesame",
+    "til",
+    "ellu",
+    "gingelly",
+    "எள்",
+    "எள்ளு"
+  ],
+  "tanglishAliases": [
+    "ellu",
+    "sesame",
+    "til",
+    "gingelly"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/sesame/sesame_en.pdf",
+      "fileSize": 1427701,
+      "pages": 9,
+      "sha256": "37c6a7f58aa286d8bd1d27664cf1a8e6cd6916a3b01c6b061d2cb542c5901f0a",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/sesame/sesame_ta.pdf",
+      "fileSize": 1468311,
+      "pages": 9,
+      "sha256": "7727b64543d203b6297e8cd5eca1b9841a8132a55c0c4ad52c4501606d5ed48a",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - IIOR / TNAU",
+      "title": "Sesame Production Technology",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Sesame Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

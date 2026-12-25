@@ -236,6 +236,26 @@ async def send_whatsapp_audio(to_phone: str, media_id: str, is_voice_note: bool 
     return res
 
 
+async def send_whatsapp_document(
+    to_phone: str,
+    media_id: str,
+    filename: str,
+    caption: str = "",
+) -> dict:
+    """Send a pre-generated PDF document via Meta WhatsApp Cloud API using an uploaded media ID."""
+    doc_obj: dict = {"id": media_id, "filename": filename[:240]}
+    if caption:
+        doc_obj["caption"] = caption[:1024]
+    payload = {
+        "messaging_product": "whatsapp",
+        "recipient_type": "individual",
+        "to": to_phone,
+        "type": "document",
+        "document": doc_obj,
+    }
+    return await _post_whatsapp_message(payload)
+
+
 async def download_whatsapp_media(media_id: str) -> tuple[bytes, str]:
     """Download an incoming image or voice note from Meta WhatsApp Cloud API."""
     settings = get_settings()

@@ -1,0 +1,15 @@
+{
+  "cropId": "chilli",
+  "images": {
+    "cover": {
+      "local_path": "images/chilli_cover.jpg",
+      "title": "File:Aji pepper.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Aji_pepper.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Dr. Chinchu C.",
+      "size_bytes": 51174,
+      "verified_real_photo": true
+    }
+  },
+  "collectedAt": "2026-12-25"
+}

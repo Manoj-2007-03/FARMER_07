@@ -1,0 +1,75 @@
+{
+  "cropId": "okra",
+  "name": {
+    "en": "Okra",
+    "ta": "வெண்டைக்காய்"
+  },
+  "scientificName": "Abelmoschus esculentus",
+  "botanicalFamily": "Malvaceae",
+  "aliases": [
+    "okra",
+    "bhindi",
+    "ladyfinger",
+    "ladies finger",
+    "vendaikkai",
+    "vendai",
+    "வெண்டைக்காய்",
+    "வெண்டை"
+  ],
+  "tanglishAliases": [
+    "vendaikkai",
+    "vendai",
+    "bhindi",
+    "okra",
+    "ladyfinger"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/okra/okra_en.pdf",
+      "fileSize": 1425423,
+      "pages": 9,
+      "sha256": "9130bff8b8370374fa3e1b0a12307363b574ce9c6864ec53cad8548bdc5a62a5",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/okra/okra_ta.pdf",
+      "fileSize": 1476394,
+      "pages": 9,
+      "sha256": "f43477d8453a7a9e0834f08349710871ea67dbeb9c9f3e391b92e8b1d71b5456",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - IIVR / IIHR",
+      "title": "Okra Production Technology",
+      "url": "https://iivr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Vegetables - Okra Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

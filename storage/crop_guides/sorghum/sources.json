@@ -1,0 +1,15 @@
+{
+  "cropId": "sorghum",
+  "images": {
+    "detail": {
+      "local_path": "images/sorghum_detail.jpg",
+      "title": "File:StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_252421_Harvesting_a_sorghum_crop_near_Ipswich_ca._1900.jpg",
+      "license": "Public domain",
+      "author": "Wikimedia Commons Contributor",
+      "size_bytes": 57777,
+      "verified_real_photo": true
+    }
+  },
+  "collectedAt": "2026-12-25"
+}

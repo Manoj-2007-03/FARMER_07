@@ -1,0 +1,72 @@
+{
+  "cropId": "coconut",
+  "name": {
+    "en": "Coconut",
+    "ta": "தேங்காய்"
+  },
+  "scientificName": "Cocos nucifera",
+  "botanicalFamily": "Arecaceae",
+  "aliases": [
+    "coconut",
+    "nariyal",
+    "thengai",
+    "thennai",
+    "தேங்காய்",
+    "தென்னை"
+  ],
+  "tanglishAliases": [
+    "thengai",
+    "thennai",
+    "coconut",
+    "nariyal"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/coconut/coconut_en.pdf",
+      "fileSize": 1417576,
+      "pages": 9,
+      "sha256": "b51f30833fc00f57390b0671ec739f445dadd8de6df2895f03695af3277933df",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/coconut/coconut_ta.pdf",
+      "fileSize": 1473236,
+      "pages": 9,
+      "sha256": "3f4142f905ba4b848ac2bb144ee1576a4b81cf4a82b0978860ffca513b385ff6",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - CPCRI (Kasaragod)",
+      "title": "Coconut Production & IPM Technology",
+      "url": "https://cpcri.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "Coconut Development Board / TNAU",
+      "title": "Coconut Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

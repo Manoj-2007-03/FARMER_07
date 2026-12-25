@@ -1,0 +1,69 @@
+{
+  "cropId": "sunflower",
+  "name": {
+    "en": "Sunflower",
+    "ta": "சூரியகாந்தி"
+  },
+  "scientificName": "Helianthus annuus",
+  "botanicalFamily": "Asteraceae",
+  "aliases": [
+    "sunflower",
+    "sooriyakanthi",
+    "surajmukhi",
+    "சூரியகாந்தி"
+  ],
+  "tanglishAliases": [
+    "sooriyakanthi",
+    "suriyakanthi",
+    "sunflower"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/sunflower/sunflower_en.pdf",
+      "fileSize": 1434128,
+      "pages": 9,
+      "sha256": "c5e3ae704d5dbb200eb3c9146d467894a778e67b9013f759251bf237a6f0cdf1",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/sunflower/sunflower_ta.pdf",
+      "fileSize": 1477253,
+      "pages": 9,
+      "sha256": "335e0f69aa574e521b597f8f48251daf9b397cc8e61eccf3231c2fa08ed206f7",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - IIOR (Hyderabad)",
+      "title": "Sunflower Production Technology",
+      "url": "https://icar-iior.org.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Sunflower Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

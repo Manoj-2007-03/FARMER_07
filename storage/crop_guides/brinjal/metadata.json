@@ -1,0 +1,74 @@
+{
+  "cropId": "brinjal",
+  "name": {
+    "en": "Brinjal",
+    "ta": "கத்தரிக்காய்"
+  },
+  "scientificName": "Solanum melongena",
+  "botanicalFamily": "Solanaceae",
+  "aliases": [
+    "brinjal",
+    "eggplant",
+    "aubergine",
+    "kathirikai",
+    "kathari",
+    "baingan",
+    "கத்தரிக்காய்",
+    "கத்தரி"
+  ],
+  "tanglishAliases": [
+    "kathirikai",
+    "kathari",
+    "brinjal",
+    "baingan"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/brinjal/brinjal_en.pdf",
+      "fileSize": 1408887,
+      "pages": 9,
+      "sha256": "d62f29f37c88fa7b1acf19fc67b8124ac1c6837a0e29c0cab8d20d3ab7d3e709",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/brinjal/brinjal_ta.pdf",
+      "fileSize": 1480419,
+      "pages": 9,
+      "sha256": "dce2434245967437d15da4b1bf054f74ac6964f3b755d4f9f1b9ef1b2901ecd6",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - IIVR (Varanasi)",
+      "title": "Brinjal Production Technology",
+      "url": "https://iivr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Vegetables - Brinjal Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

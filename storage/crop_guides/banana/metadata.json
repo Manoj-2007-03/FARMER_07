@@ -1,0 +1,74 @@
+{
+  "cropId": "banana",
+  "name": {
+    "en": "Banana",
+    "ta": "வாழை"
+  },
+  "scientificName": "Musa spp.",
+  "botanicalFamily": "Musaceae",
+  "aliases": [
+    "banana",
+    "kela",
+    "vaazhai",
+    "vazhai",
+    "vaalai",
+    "வாழை",
+    "வாழைப்பழம்"
+  ],
+  "tanglishAliases": [
+    "vaazhai",
+    "vazhai",
+    "vaalai",
+    "banana",
+    "kela"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/banana/banana_en.pdf",
+      "fileSize": 1421492,
+      "pages": 9,
+      "sha256": "30f75f0fc7f7dc08e0c310e1bc5b1910480a9733709dd6c852e7cb8244aa2640",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/banana/banana_ta.pdf",
+      "fileSize": 1467120,
+      "pages": 9,
+      "sha256": "e68892b98a99938bb9bc54a6560785c5db82b6355759a671441c4e16fa636c7a",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - NRCB (Trichy)",
+      "title": "Banana Production & Tissue Culture Technology",
+      "url": "https://nrcb.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Banana Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

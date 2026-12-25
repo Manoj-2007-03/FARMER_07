@@ -1,0 +1,73 @@
+{
+  "cropId": "green_gram",
+  "name": {
+    "en": "Green Gram",
+    "ta": "பாசிப்பயறு"
+  },
+  "scientificName": "Vigna radiata",
+  "botanicalFamily": "Fabaceae",
+  "aliases": [
+    "green gram",
+    "moong",
+    "mung bean",
+    "pasipayaru",
+    "pachaipayaru",
+    "பாசிப்பயறு",
+    "பச்சைப்பயறு"
+  ],
+  "tanglishAliases": [
+    "pasipayaru",
+    "pachaipayaru",
+    "moong",
+    "green gram"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/green_gram/green_gram_en.pdf",
+      "fileSize": 1410081,
+      "pages": 9,
+      "sha256": "b4cbf1dbb9d9e203e3ddcf51fbd6e4ad5da9c7127b748acf1f50189e5417c2b6",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/green_gram/green_gram_ta.pdf",
+      "fileSize": 1473081,
+      "pages": 9,
+      "sha256": "8ec25cb4ca552b99bfb2c335e6accecc61cbc04214882b74630503e385463c14",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Green Gram Production Technology",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Green Gram Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

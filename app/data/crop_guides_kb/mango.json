@@ -1,0 +1,1234 @@
+{
+  "crop_id": "mango",
+  "name_en": "Mango",
+  "name_ta": "மாம்பழம்",
+  "scientific_name": "Mangifera indica",
+  "botanical_family": "Anacardiaceae",
+  "category": {
+    "en": "Perennial Fruit / Plantation Crops",
+    "ta": "பல்லாண்டுப் பழம் / தோட்டப் பயிர்கள்"
+  },
+  "regional_names": {
+    "en": "Maambazham / Maa (Tamil), Aam (Hindi), Mamidi (Telugu), Mavu (Kannada)",
+    "ta": "Maambazham / Maa (Tamil), Aam (Hindi), Mamidi (Telugu), Mavu (Kannada)"
+  },
+  "aliases": [
+    "mango",
+    "aam",
+    "maambazham",
+    "mambalam",
+    "maa",
+    "மாம்பழம்",
+    "மா"
+  ],
+  "tanglish_aliases": [
+    "maambazham",
+    "mambalam",
+    "mango",
+    "aam"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": true,
+  "day1_definition": {
+    "en": "Year 1 refers to the Year of Planting grafted/certified planting material in the permanent orchard.",
+    "ta": "ஆண்டு 1 என்பது தோட்டத்தில் ஒட்டுக் கன்று / தரமான கன்று நடவு செய்யும் ஆண்டைக் குறிக்கும் (பல்லாண்டுப் பயிர்)."
+  },
+  "introduction": {
+    "en": "Mango ('King of Fruits') is India's premier perennial fruit crop.\n- Major States: UP, AP, Karnataka, Bihar, Gujarat, Tamil Nadu.\n- TN: Krishnagiri, Dharmapuri, Vellore, Dindigul, Theni, Salem.\n- Perennial tree; productive life 35–45+ years.",
+    "ta": "மாம்பழம் ('பழங்களின் அரசன்') இந்தியாவின் முதன்மையான பல்லாண்டுப் பழப் பயிராகும்.\n- தமிழ்நாடு: கிருஷ்ணகிரி, தர்மபுரி, வேலூர், திண்டுக்கல், தேனி, சேலம்."
+  },
+  "climate": {
+    "en": "- Tropical/subtropical 24–30°C; dry weather during flowering (Dec–Feb) is vital for fruit set.",
+    "ta": "- 24–30°C; பூக்கும் பருவத்தில் (டிச–பிப்) வறண்ட வானிலை பழப் பிடிப்புக்கு மிக அவசியம்."
+  },
+  "soil": {
+    "en": "- Deep (>1.5 m), well-drained loamy/red laterite soil; pH 5.5–7.5; avoid waterlogged & calcareous soils.",
+    "ta": "- 1.5 மீ ஆழமுள்ள நல்ல வடிகால் செம்மண் / இருமண் நிலம்; pH 5.5–7.5."
+  },
+  "varieties": [
+    {
+      "name": "Alphonso / Imam Pasand",
+      "type": {
+        "en": "Premium Export / Table",
+        "ta": "ஏற்றுமதி / உயர்தரப் பழம்"
+      },
+      "duration_days": "Perennial",
+      "regions": {
+        "en": "MH, KA, TN",
+        "ta": "மகாராஷ்டிரா, கர்நாடகா, தமிழ்நாடு"
+      },
+      "season": {
+        "en": "May–Jun harvest",
+        "ta": "மே–ஜூன் அறுவடை"
+      },
+      "yield_potential": {
+        "en": "8–10 t/ha",
+        "ta": "8–10 டன்/எக்"
+      },
+      "features": {
+        "en": "Rich aroma & sweetness.",
+        "ta": "உயர்ந்த சுவை & நறுமணம்."
+      }
+    },
+    {
+      "name": "Banganapalli (Beneshan)",
+      "type": {
+        "en": "Commercial Table",
+        "ta": "வணிக ரகம்"
+      },
+      "duration_days": "Perennial",
+      "regions": {
+        "en": "AP, Telangana, TN",
+        "ta": "ஆந்திரா, தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Apr–Jun",
+        "ta": "ஏப்–ஜூன்"
+      },
+      "yield_potential": {
+        "en": "12–15 t/ha",
+        "ta": "12–15 டன்/எக்"
+      },
+      "features": {
+        "en": "Fibreless large golden fruit.",
+        "ta": "நாரில்லாத பெரிய பழம்."
+      }
+    },
+    {
+      "name": "Totapuri (Bangalora) / Amrapali",
+      "type": {
+        "en": "Processing / High Density",
+        "ta": "பதப்படுத்தல் / அடர் நடவு"
+      },
+      "duration_days": "Perennial",
+      "regions": {
+        "en": "Krishnagiri (TN) & Pan-India",
+        "ta": "கிருஷ்ணகிரி & இந்தியா"
+      },
+      "season": {
+        "en": "May–Jul",
+        "ta": "மே–ஜூலை"
+      },
+      "yield_potential": {
+        "en": "15–20 t/ha",
+        "ta": "15–20 டன்/எக்"
+      },
+      "features": {
+        "en": "Regular bearer; Amrapali suits 2.5×2.5 m HDP.",
+        "ta": "தொடர் காய்ப்பு; அம்ரபாலி அடர் நடவுக்கு ஏற்றது."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "Planting Season: Monsoon (Jul–Dec) in TN & South India.",
+    "ta": "நடவுப் பருவம்: ஜூலை–டிசம்பர் பருவமழைக் காலம்."
+  },
+  "land_preparation": {
+    "en": "Dig 1×1×1 m pits at 10×10 m (conventional) or 5×5 m (HDP); expose to sun 2 weeks, fill with topsoil + 25 kg FYM + 1 kg SSP.",
+    "ta": "1×1×1 மீ குழிகள் தோண்டி 25 கிலோ தொழுஉரம் + 1 கிலோ SSP இட்டு நிரப்பவும்."
+  },
+  "seed_selection": {
+    "en": "Procure 1-year-old certified veneer/softwood grafted plants from TNAU/IIHR/Govt nurseries (rootstock intact, graft union >15 cm above soil).",
+    "ta": "அரசு/TNAU/IIHR நாற்றங்காலில் இருந்து 1 வயது ஒட்டுக் கன்றுகள் (ஒட்டுப் பகுதி 15 செ.மீ மேல்) வாங்கவும்."
+  },
+  "nursery_management": {
+    "en": "Keep grafts in shade for 1 week after transport; remove rootstock sprouts below graft union regularly.",
+    "ta": "ஒட்டுப் பகுதிக்குக் கீழ் வளரும் முளைகளைத் தொடர்ந்து நீக்கவும்."
+  },
+  "sowing_transplanting": {
+    "en": "Plant in center of pit with graft union well above ground; stake and water immediately.",
+    "ta": "ஒட்டுப் பகுதி மண்ணுக்கு மேல் இருக்குமாறு நட்டு குச்சி ஊன்றிப் பாசனம் செய்யவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Year 1 (Establishment)",
+      "stage": {
+        "en": "Planting & Training",
+        "ta": "நடவு & கவாத்துப் பயிற்சி"
+      },
+      "expected_condition": {
+        "en": "Strong central stem",
+        "ta": "வலுவான மையத் தண்டு"
+      },
+      "activities": {
+        "en": "Plant grafts, remove rootstock shoots, train single stem up to 75 cm then 3–4 scaffold branches.",
+        "ta": "நடவு, ஒட்டுக்குக் கீழ் கிளை நீக்கம், 75 செ.மீ உயரத்தில் 3–4 கிளை அமைத்தல்."
+      },
+      "irrigation": {
+        "en": "Every 4–7 days / drip",
+        "ta": "4–7 நாளில் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "100:50:100 g NPK/tree + 10 kg FYM",
+        "ta": "100:50:100 கிராம் NPK/மரம்"
+      },
+      "weed_mgmt": {
+        "en": "Basin weeding + mulch",
+        "ta": "பாத்தி களை + மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Watch shoot borer & termites",
+        "ta": "குருத்துப் புழு & கறையான்"
+      },
+      "disease_monitoring": {
+        "en": "Protect graft union",
+        "ta": "ஒட்டுப் பகுதி பாதுகாப்பு"
+      },
+      "precautions": {
+        "en": "Never bury graft union",
+        "ta": "ஒட்டுப் பகுதி புதையக் கூடாது"
+      },
+      "expected_outcome": {
+        "en": "Balanced tree frame",
+        "ta": "சீரான மரக் கட்டமைப்பு"
+      }
+    },
+    {
+      "day_range": "Years 2 – 3 (Juvenile)",
+      "stage": {
+        "en": "Canopy Building & Intercropping",
+        "ta": "கிளை வளர்ச்சி & ஊடுபயிர்"
+      },
+      "expected_condition": {
+        "en": "Expanding dome canopy",
+        "ta": "அகன்ற கிளைப் பரப்பு"
+      },
+      "activities": {
+        "en": "Grow short legumes/vegetables in interspaces; light pruning of crossing branches.",
+        "ta": "ஊடுபயிராகப் பயறு/காய்கறி; குறுக்குக் கிளை கவாத்து."
+      },
+      "irrigation": {
+        "en": "Every 7–10 days in dry season",
+        "ta": "வறட்சியில் 7–10 நாளுக்கு ஒருமுறை"
+      },
+      "nutrient_mgmt": {
+        "en": "Increase NPK progressively (200–300 g/yr)",
+        "ta": "வயதுக்கு ஏற்ப உரம் கூட்டல்"
+      },
+      "weed_mgmt": {
+        "en": "Plough interspaces",
+        "ta": "இடை உழவு"
+      },
+      "pest_monitoring": {
+        "en": "Watch leaf webber & hopper",
+        "ta": "இலை வலைப்பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Watch anthracnose",
+        "ta": "ஆந்த்ராக்னோஸ்"
+      },
+      "precautions": {
+        "en": "Remove early flower panicles in Year 1–2",
+        "ta": "1–2ம் ஆண்டுப் பூக்களை நீக்கவும்"
+      },
+      "expected_outcome": {
+        "en": "Vigorous young orchard",
+        "ta": "வலுவான இளம் தோப்பு"
+      }
+    },
+    {
+      "day_range": "Year 4+ (Pre-Flowering: Sep–Nov)",
+      "stage": {
+        "en": "Post-Harvest Pruning & Stress",
+        "ta": "கவாத்து & ஓய்வு நிலை"
+      },
+      "expected_condition": {
+        "en": "Mature dormant shoots",
+        "ta": "முதிர்ந்த கிளைகள்"
+      },
+      "activities": {
+        "en": "Prune dead/diseased center twigs after harvest; withhold water Oct–Nov to induce flowering.",
+        "ta": "கவாத்து; பூக்கத் தூண்ட அக்–நவ நீர் நிறுத்தம்."
+      },
+      "irrigation": {
+        "en": "Withhold water Oct–Nov",
+        "ta": "அக்–நவ நீர் நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Apply full FYM + NPK after harvest (Jul–Aug)",
+        "ta": "அறுவடைக்குப் பின் ஜூலை–ஆக உரம்"
+      },
+      "weed_mgmt": {
+        "en": "Shallow plough",
+        "ta": "மேலோட்ட உழவு"
+      },
+      "pest_monitoring": {
+        "en": "Install fruit fly traps before next season",
+        "ta": "பழ ஈ பொறி"
+      },
+      "disease_monitoring": {
+        "en": "Remove malformed panicles",
+        "ta": "பூங்கொத்து சிதைவு நீக்கம்"
+      },
+      "precautions": {
+        "en": "Avoid N in Oct–Nov",
+        "ta": "அக்–நவ யூரியா வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Uniform floral induction",
+        "ta": "சீரான பூத் தோற்றம்"
+      }
+    },
+    {
+      "day_range": "Year 4+ (Flowering: Dec–Feb)",
+      "stage": {
+        "en": "Panicle Emergence & Pollination",
+        "ta": "பூக்கும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Full panicles & pollinators",
+        "ta": "பூங்கொத்துகள் & மகரந்தம்"
+      },
+      "activities": {
+        "en": "Protect panicles from Mango Hopper & Powdery Mildew; conserve bees.",
+        "ta": "தத்துப்பூச்சி & சாம்பல் நோயிலிருந்து பாதுகாப்பு."
+      },
+      "irrigation": {
+        "en": "No irrigation until fruit set (pea stage)",
+        "ta": "மிளகு அளவு காய் பிடிக்கும் வரை பாசனம் வேண்டாம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Boron 0.2% foliar if needed",
+        "ta": "தேவைப்பட்டால் போரான்"
+      },
+      "weed_mgmt": {
+        "en": "Clean basin",
+        "ta": "பாத்திச் சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "CRITICAL: Mango Hopper & Thrips",
+        "ta": "மிக முக்கியம்: மாம்பழத் தத்துப்பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "CRITICAL: Powdery Mildew on panicles",
+        "ta": "சாம்பல் நோய் கண்காணிப்பு"
+      },
+      "precautions": {
+        "en": "Do not spray at midday bloom",
+        "ta": "மதியம் பூவில் தெளிக்க வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Good fruit set",
+        "ta": "நல்ல பிஞ்சு பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Year 4+ (Fruiting: Mar–Jun)",
+      "stage": {
+        "en": "Fruit Development & Harvest",
+        "ta": "காய் வளர்ச்சி & அறுவடை"
+      },
+      "expected_condition": {
+        "en": "Maturing fruits (Tapka)",
+        "ta": "முதிர்ந்த காய்கள்"
+      },
+      "activities": {
+        "en": "Irrigate at pea-to-marble stage (10–14d); harvest with 1 cm stalk.",
+        "ta": "பிஞ்சுப் பருவப் பாசனம்; 1 செ.மீ காம்புடன் அறுவடை."
+      },
+      "irrigation": {
+        "en": "Irrigate every 10–14d; stop 15d before harvest",
+        "ta": "10–14 நாளில் பாசனம்; 15 நாள் முன் நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "2% KNO3 spray reduces fruit drop",
+        "ta": "உதிர்வைத் தடுக்க 2% KNO3"
+      },
+      "weed_mgmt": {
+        "en": "Keep clean",
+        "ta": "சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "CRITICAL: Methyl eugenol Fruit Fly traps (10–16/ha)!",
+        "ta": "பழ ஈ மெத்தில் யூஜினால் பொறி!"
+      },
+      "disease_monitoring": {
+        "en": "Watch Anthracnose",
+        "ta": "ஆந்த்ராக்னோஸ்"
+      },
+      "precautions": {
+        "en": "Never pull fruits without stalk (sap burn!)",
+        "ta": "காம்பின்றிப் பறிக்காதீர்கள்!"
+      },
+      "expected_outcome": {
+        "en": "8–18 t/ha quality mangoes",
+        "ta": "8–18 டன்/எக் மகசூல்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Desapping, Grading & Safe Ripening",
+        "ta": "பால் வடித்தல் & பழுக்க வைத்தல்"
+      },
+      "expected_condition": {
+        "en": "Clean exportable fruits",
+        "ta": "சுத்தமான பழங்கள்"
+      },
+      "activities": {
+        "en": "Invert fruits 2–3 hrs to drain sap, hot-water treat (52°C, 5 min) against anthracnose, pack in CFB boxes; ripen with ethylene (NOT carbide!).",
+        "ta": "பால் வடித்து 52°C வெந்நீர் நேர்த்தி செய்து அட்டைப் பெட்டியில் அடுக்கவும் (கார்பைடு தவிர்க்கவும்!)."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "pest_monitoring": {
+        "en": "Clean packhouse",
+        "ta": "சுத்தம்"
+      },
+      "disease_monitoring": {
+        "en": "Hot water dip prevents stem-end rot",
+        "ta": "வெந்நீர் நேர்த்தி அழுகலைத் தடுக்கும்"
+      },
+      "precautions": {
+        "en": "Never use Calcium Carbide",
+        "ta": "கார்பைடு கல் பயன்படுத்தாதீர்கள்"
+      },
+      "expected_outcome": {
+        "en": "Spotless sweet mangoes",
+        "ta": "தரமான மாம்பழம்"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Young trees: every 4–7d. Bearing trees: withhold water Oct–Nov for flowering; irrigate every 10–14d from fruit set (pea stage) to 15d before harvest.",
+    "ta": "இளம் மரம்: 4–7 நாளில். காய்க்கும் மரம்: அக்–நவ நீர் நிறுத்தம்; பிஞ்சு பிடித்தபின் 10–14 நாளுக்கு ஒருமுறை பாசனம்."
+  },
+  "fertilizer_notes": {
+    "en": "Bearing tree (Year 10+): 50 kg FYM + 1.0:1.0:1.0 kg N:P2O5:K2O per tree/year applied in July–August in 1.5–2 m drip circle.",
+    "ta": "காய்க்கும் மரம் (10+ ஆண்டு): 50 கிலோ தொழுஉரம் + 1.0:1.0:1.0 கிலோ N:P2O5:K2O/மரம்/ஆண்டு (ஜூலை–ஆகஸ்ட்)."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Year 1–3",
+        "ta": "1–3ம் ஆண்டு"
+      },
+      "nutrient": {
+        "en": "FYM + NPK (progressive)",
+        "ta": "தொழுஉரம் + NPK"
+      },
+      "quantity": {
+        "en": "10–25 kg FYM + 100–300 g NPK/tree",
+        "ta": "10–25 கிலோ தொழுஉரம் + 100–300 கி NPK"
+      },
+      "method": {
+        "en": "Ring trench around canopy drip line",
+        "ta": "மர நிழல் விளிம்பில் வட்டக் குழி"
+      },
+      "source": "ICAR-CISH / TNAU"
+    },
+    {
+      "stage": {
+        "en": "Year 10+ (Bearing)",
+        "ta": "10+ ஆண்டு மரம்"
+      },
+      "nutrient": {
+        "en": "FYM + N:P2O5:K2O",
+        "ta": "தொழுஉரம் + NPK"
+      },
+      "quantity": {
+        "en": "50 kg FYM + 1.0:1.0:1.0 kg/tree/yr",
+        "ta": "50 கிலோ தொழுஉரம் + 1:1:1 கிலோ/மரம்"
+      },
+      "method": {
+        "en": "Apply in July–Aug + irrigate",
+        "ta": "ஜூலை–ஆகஸ்டில் இட்டுப் பாசனம்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Plough interspaces twice a year; keep tree basins weed-free and mulched.",
+    "ta": "ஆண்டுக்கு இருமுறை இடை உழவு; மரப் பாத்திகளை மூடாக்கிடவும்."
+  },
+  "pests": [
+    {
+      "name_en": "Mango Hopper",
+      "name_ta": "மாம்பழத் தத்துப்பூச்சி",
+      "scientific_name": "Idioscopus nitidulus",
+      "affected_parts": {
+        "en": "Panicles & shoots",
+        "ta": "பூங்கொத்து & துளிர்"
+      },
+      "symptoms": {
+        "en": "Drying of flowers, sticky honeydew & black sooty mold.",
+        "ta": "பூக்கள் காய்ந்து கருப்புப் பூஞ்சாணம்."
+      },
+      "favourable_conditions": {
+        "en": "Cloudy warm Jan–Feb",
+        "ta": "ஜன–பிப் மேகமூட்டம்"
+      },
+      "risk_stage": {
+        "en": "Panicle emergence",
+        "ta": "பூக்கும் பருவம்"
+      },
+      "prevention": {
+        "en": "Prune dense canopy for sunlight.",
+        "ta": "கவாத்து மூலம் சூரிய ஒளி."
+      },
+      "management": {
+        "en": "Neem oil 3% / Azadirachtin; consult AO at bud-burst if heavy.",
+        "ta": "வேப்ப எண்ணெய் 3% / AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Oriental Fruit Fly",
+      "name_ta": "பழ ஈ",
+      "scientific_name": "Bactrocera dorsalis",
+      "affected_parts": {
+        "en": "Maturing fruits",
+        "ta": "முதிர்ந்த பழம்"
+      },
+      "symptoms": {
+        "en": "Maggots inside fruit pulp & rotting.",
+        "ta": "பழத்திற்குள் புழு & அழுகல்."
+      },
+      "favourable_conditions": {
+        "en": "Ripening season",
+        "ta": "பழம் முதிர்ச்சி"
+      },
+      "risk_stage": {
+        "en": "Apr–Jun",
+        "ta": "ஏப்–ஜூன்"
+      },
+      "prevention": {
+        "en": "Methyl eugenol pheromone traps (10–16/ha) from marble stage!",
+        "ta": "மெத்தில் யூஜினால் பொறி (10–16/எக்)!"
+      },
+      "management": {
+        "en": "Collect & bury fallen fruits deep.",
+        "ta": "உதிர்ந்த பழங்களை ஆழப் புதைக்கவும்."
+      }
+    },
+    {
+      "name_en": "Mango Nut Weevil / Stem Borer",
+      "name_ta": "தண்டு துளைப்பான்",
+      "scientific_name": "Batocera rufomaculata",
+      "affected_parts": {
+        "en": "Trunk & branches",
+        "ta": "மரத் தண்டு"
+      },
+      "symptoms": {
+        "en": "Frass & bark tunnels.",
+        "ta": "மரத்தில் துளை & மரத்தூள்."
+      },
+      "favourable_conditions": {
+        "en": "Neglected orchards",
+        "ta": "பராமரிப்பற்ற தோப்பு"
+      },
+      "risk_stage": {
+        "en": "Year-round",
+        "ta": "ஆண்டு முழுவதும்"
+      },
+      "prevention": {
+        "en": "Clean trunk; hook out grubs.",
+        "ta": "கம்பியால் புழுவை எடுத்தல்."
+      },
+      "management": {
+        "en": "Swab/plug hole per AO.",
+        "ta": "AO ஆலோசனை."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Powdery Mildew",
+      "name_ta": "சாம்பல் நோய்",
+      "causal_organism": "Oidium mangiferae",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "White powdery growth on panicles & young fruits causing drop.",
+        "ta": "பூங்கொத்தில் வெள்ளைப் பொடி & பிஞ்சு உதிர்தல்."
+      },
+      "favourable_conditions": {
+        "en": "Cool nights & morning dew",
+        "ta": "குளிர் இரவு & பனி"
+      },
+      "prevention": {
+        "en": "Canopy pruning.",
+        "ta": "கவாத்து."
+      },
+      "management": {
+        "en": "Wettable sulphur (2 g/L) per AO at panicle emergence.",
+        "ta": "AO ஆலோசனைப்படி கந்தகம் தெளிப்பு."
+      }
+    },
+    {
+      "name_en": "Anthracnose",
+      "name_ta": "ஆந்த்ராக்னோஸ்",
+      "causal_organism": "Colletotrichum gloeosporioides",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Black sunken spots on leaves, flowers & ripe fruits.",
+        "ta": "பழம் & பூவில் கருப்புப் புள்ளி."
+      },
+      "favourable_conditions": {
+        "en": "Rain/high RH",
+        "ta": "மழை ஈரப்பதம்"
+      },
+      "prevention": {
+        "en": "Prune dead twigs.",
+        "ta": "காய்ந்த கிளை நீக்கம்."
+      },
+      "management": {
+        "en": "Hot water dip (52°C, 5 min) post-harvest; AO spray if needed.",
+        "ta": "அறுவடைக்குப் பின் 52°C வெந்நீர் நேர்த்தி."
+      }
+    },
+    {
+      "name_en": "Mango Malformation",
+      "name_ta": "பூங்கொத்து சிதைவு",
+      "causal_organism": "Fusarium mangiferae",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Compact, stunted, sterile panicles.",
+        "ta": "பூங்கொத்து குட்டையாகி மலடாதல்."
+      },
+      "favourable_conditions": {
+        "en": "Cool winter",
+        "ta": "குளிர்"
+      },
+      "prevention": {
+        "en": "Disease-free grafts.",
+        "ta": "சுத்தமான ஒட்டுக் கன்று."
+      },
+      "management": {
+        "en": "Prune & burn malformed panicles with 15 cm twig.",
+        "ta": "சிதைந்த பூங்கொத்தை வெட்டி எரிக்கவும்."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Mango.",
+        "ta": "மாம்பழம் பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Prune overcrowded branches after harvest to reduce cyclone wind-throw and improve flowering.",
+    "ta": "அறுவடைக்குப் பின் கவாத்து செய்வது புயலில் மரம் சாயாமல் காக்கும்."
+  },
+  "organic_cultivation": {
+    "en": "50 kg FYM + green manuring + Methyl eugenol fruit fly traps + Wettable sulphur.",
+    "ta": "50 கிலோ தொழுஉரம் + பசுந்தாள் உரம் + பழ ஈ பொறி + கந்தகம்."
+  },
+  "intercultural_operations": {
+    "en": "Rootstock shoot removal, canopy training, post-harvest pruning, fruit fly trapping.",
+    "ta": "ஒட்டுக்குக் கீழ் முளை நீக்கம், கவாத்து, பழ ஈ பொறி."
+  },
+  "harvesting": {
+    "en": "Harvest at physiological maturity (shoulders rise above stem end, tapka stage) using long-pole harvester with net & 1 cm stalk.",
+    "ta": "தோள்பட்டை உயர்ந்து முதிர்ந்ததும் 1 செ.மீ காம்புடன் வலைக் கொக்கி மூலம் அறுவடை."
+  },
+  "post_harvest": {
+    "en": "Desap inverted 2–3 hrs, 52°C hot water dip (5 min), pack in CFB boxes; ripen with ethylene.",
+    "ta": "பால் வடித்து, 52°C வெந்நீரில் நனைத்து அட்டைப் பெட்டியில் அடுக்கவும்."
+  },
+  "yield_economics": {
+    "en": "Mature orchard: 8–18 t/ha (depending on variety & alternate bearing). Net Profit = (Yield × Price) − Cost.",
+    "ta": "முதிர்ந்த தோப்பு: 8–18 டன்/எக்டர். நிகர லாபம் = வருமானம் − செலவு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Irrigating during Oct–Nov pre-flowering",
+        "ta": "அக்–நவ மாதத்தில் நீர் பாய்ச்சுதல்"
+      },
+      "why_it_happens": {
+        "en": "Thinking trees need water",
+        "ta": "தொடர் பாசனம்"
+      },
+      "crop_impact": {
+        "en": "Triggers vegetative flush instead of flowers",
+        "ta": "பூக்காமல் புதிய இலை மட்டும் தள்ளும்"
+      },
+      "prevention": {
+        "en": "Withhold water Oct–Nov",
+        "ta": "அக்–நவ நீர் நிறுத்தம்"
+      },
+      "correct_practice": {
+        "en": "Resume irrigation only after pea-stage fruit set",
+        "ta": "பிஞ்சு பிடித்த பிறகே பாசனம்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Delayed harvesting after full maturity",
+        "ta": "முதிர்ந்த பின் அறுவடையைத் தாமதித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Waiting for labor/harvester",
+        "ta": "ஆள்/இயந்திரம் தாமதம்"
+      },
+      "crop_impact": {
+        "en": "Grain shattering, bird loss & rain damage",
+        "ta": "மணி உதிர்தல் & மழைச் சேதம்"
+      },
+      "prevention": {
+        "en": "Book harvester early",
+        "ta": "முன்கூட்டியே ஏற்பாடு"
+      },
+      "correct_practice": {
+        "en": "Harvest promptly at physiological maturity",
+        "ta": "முதிர்ந்தவுடன் உடனே அறுவடை"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Mango?",
+        "ta": "மாம்பழம் விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Plant grafts during Jul–Dec monsoon.",
+        "ta": "ஜூலை–டிசம்பர் பருவமழைக் காலத்தில் நடவு."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Mango seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு மாம்பழம் விதை தேவை?"
+      },
+      "answer": {
+        "en": "100 trees/ha (10×10 m) or 400 trees/ha (5×5 m HDP).",
+        "ta": "100 மரம்/எக் (10×10 மீ) அல்லது 400 மரம்/எக் (அடர் நடவு)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Mango?",
+        "ta": "மாம்பழம் பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Withhold Oct–Nov; irrigate every 10–14d from pea-stage fruit set to 15d before harvest.",
+        "ta": "அக்–நவ நிறுத்தம்; பிஞ்சு பிடித்தபின் 10–14 நாளில் பாசனம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Mango?",
+        "ta": "மாம்பழம் பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "Apply 50 kg FYM + 1:1:1 kg NPK/tree in Jul–Aug after harvest.",
+        "ta": "அறுவடைக்குப் பின் ஜூலை–ஆகஸ்டில் 50 கிலோ தொழுஉரம் + 1:1:1 கிலோ NPK."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Mango?",
+        "ta": "மாம்பழம் பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Mango leaves turning yellow?",
+        "ta": "மாம்பழம் இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Mango?",
+        "ta": "மாம்பழம் பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Prune canopy, install Methyl eugenol fruit fly traps (10–16/ha), and manage hopper at bud-burst.",
+        "ta": "கவாத்து, மெத்தில் யூஜினால் பழ ஈ பொறி & தத்துப்பூச்சி மேலாண்மை."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Mango?",
+        "ta": "மாம்பழம் அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "Apr–Jul when shoulders rise and first ripe fruit drops (tapka).",
+        "ta": "ஏப்–ஜூலை தோள்பட்டை உயர்ந்து முதிர்ந்ததும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Mango be stored?",
+        "ta": "அறுவடை செய்த மாம்பழம் தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Desap 2–3 hrs, 52°C hot water dip, CFB boxes, ethylene ripening (no carbide!).",
+        "ta": "பால் வடித்து 52°C வெந்நீர் நேர்த்தி, அட்டைப் பெட்டி (கார்பைடு வேண்டாம்)."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Mango?",
+        "ta": "மாம்பழம் பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "8–18 t/ha in mature orchards.",
+        "ta": "முதிர்ந்த தோப்பில் 8–18 டன்/எக்டர்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do mango trees not flower some years?",
+        "ta": "மா மரம் சில ஆண்டுகளில் பூக்காதது ஏன்?"
+      },
+      "answer": {
+        "en": "Alternate bearing habit, excess Oct–Nov irrigation/nitrogen, or lack of post-harvest pruning.",
+        "ta": "ஒன்றுவிட்ட ஆண்டுக் காய்ப்பு, அக்–நவ நீர்/யூரியா அல்லது கவாத்து இன்மை."
+      }
+    },
+    {
+      "question": {
+        "en": "How to control Fruit Fly in mango?",
+        "ta": "மாம்பழத்தில் பழ ஈயை எப்படிக் கட்டுப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Hang Methyl eugenol traps (10–16/ha) from marble stage and bury fallen fruits.",
+        "ta": "மெத்தில் யூஜினால் பொறி (10–16/எக்) அமைத்து உதிர்ந்த பழங்களைப் புதைக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why harvest mango with 1 cm stalk?",
+        "ta": "1 செ.மீ காம்புடன் பறிப்பது ஏன்?"
+      },
+      "answer": {
+        "en": "Prevents acidic latex sap from burning the fruit skin and reduces stem-end rot.",
+        "ta": "பால் பழத்தோலை எரிப்பதைத் தடுக்கவும் அழுகலைத் தவிர்க்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How to prevent Mango Hopper & Powdery Mildew?",
+        "ta": "தத்துப்பூச்சி & சாம்பல் நோயை எப்படிக் தடுப்பது?"
+      },
+      "answer": {
+        "en": "Prune dense center branches for sunlight and consult AO at panicle emergence.",
+        "ta": "கவாத்து மூலம் சூரிய ஒளி & பூங்கொத்துப் பருவத்தில் AO ஆலோசனை."
+      }
+    },
+    {
+      "question": {
+        "en": "Can vegetables be grown in a young mango orchard?",
+        "ta": "இளம் மாந்தோப்பில் ஊடுபயிர் இடலாமா?"
+      },
+      "answer": {
+        "en": "Yes, pulses, groundnut, or vegetables for the first 4–5 years.",
+        "ta": "ஆம், முதல் 4–5 ஆண்டுகளுக்குப் பயறு/காய்கறி இடலாம்."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Mango (Mangifera indica)",
+      "ta": "மாம்பழம்"
+    },
+    "Type / வகை": {
+      "en": "Perennial Orchard (Bears Yr 4–5+)",
+      "ta": "பல்லாண்டுப் பயிர்"
+    },
+    "Spacing / இடைவெளி": {
+      "en": "10×10 m (100/ha) | 5×5 m HDP",
+      "ta": "10×10 மீ | 5×5 மீ அடர் நடவு"
+    },
+    "Fertilizer (Yr 10+)": {
+      "en": "50 kg FYM + 1:1:1 kg NPK/tree/yr",
+      "ta": "50 கி தொழுஉரம் + 1:1:1 கி NPK/மரம்"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "8–18 t/ha",
+      "ta": "8–18 டன்/எக்டர்"
+    }
+  },
+  "checklist": [
+    {
+      "en": "1×1×1 m pits with FYM + SSP",
+      "ta": "1×1×1 மீ குழி + தொழுஉரம்"
+    },
+    {
+      "en": "Certified 1-yr grafted plants",
+      "ta": "சான்று ஒட்டுக் கன்று"
+    },
+    {
+      "en": "Remove rootstock shoots regularly",
+      "ta": "ஒட்டுக்குக் கீழ் முளை நீக்கம்"
+    },
+    {
+      "en": "Withhold water Oct–Nov before flowering",
+      "ta": "அக்–நவ நீர் நிறுத்தம்"
+    },
+    {
+      "en": "Methyl eugenol fruit fly traps (10–16/ha)",
+      "ta": "மெத்தில் யூஜினால் பழ ஈ பொறி"
+    },
+    {
+      "en": "Harvest with 1 cm stalk & desap",
+      "ta": "1 செ.மீ காம்புடன் அறுவடை"
+    },
+    {
+      "en": "Never use Calcium Carbide",
+      "ta": "கார்பைடு கல் தவிர்க்கவும்"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - CISH (Lucknow)",
+      "title": "Mango Cultivation & Canopy Management",
+      "url": "https://cish.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Mango Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

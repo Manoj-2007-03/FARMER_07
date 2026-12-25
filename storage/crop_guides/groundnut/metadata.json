@@ -1,0 +1,74 @@
+{
+  "cropId": "groundnut",
+  "name": {
+    "en": "Groundnut",
+    "ta": "நிலக்கடலை"
+  },
+  "scientificName": "Arachis hypogaea",
+  "botanicalFamily": "Fabaceae",
+  "aliases": [
+    "groundnut",
+    "peanut",
+    "nilakadalai",
+    "verkadalai",
+    "kadalai",
+    "நிலக்கடலை",
+    "வேர்க்கடலை"
+  ],
+  "tanglishAliases": [
+    "nilakadalai",
+    "verkadalai",
+    "kadalai",
+    "groundnut",
+    "peanut"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/groundnut/groundnut_en.pdf",
+      "fileSize": 1427671,
+      "pages": 9,
+      "sha256": "90fd62ad303a43a01d71ca482c3c5a4df7684f28207967b279e747ea6ed49771",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/groundnut/groundnut_ta.pdf",
+      "fileSize": 1469711,
+      "pages": 10,
+      "sha256": "8d683eadbecdbb1e6ae75aad99fc856f92393fd6024c396c5a13fca83b758094",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - DGR (Junagadh)",
+      "title": "Groundnut Production Technology",
+      "url": "https://dgr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Groundnut Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

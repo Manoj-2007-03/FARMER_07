@@ -1,0 +1,72 @@
+{
+  "cropId": "potato",
+  "name": {
+    "en": "Potato",
+    "ta": "உருளைக்கிழங்கு"
+  },
+  "scientificName": "Solanum tuberosum",
+  "botanicalFamily": "Solanaceae",
+  "aliases": [
+    "potato",
+    "aloo",
+    "urulaikizhangu",
+    "urla",
+    "உருளைக்கிழங்கு",
+    "உருளை"
+  ],
+  "tanglishAliases": [
+    "urulaikizhangu",
+    "urla",
+    "aloo",
+    "potato"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/potato/potato_en.pdf",
+      "fileSize": 1423368,
+      "pages": 9,
+      "sha256": "f6aa8bb8b7b0e6b16367d311bf3e03c59176b49ccc6245db68dc130cd1f2d8e0",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/potato/potato_ta.pdf",
+      "fileSize": 1466343,
+      "pages": 9,
+      "sha256": "4812ec66ac02c6274dc778e12caa0e6f7b2d9e3dd3838c500866a4891c5c99ef",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - CPRI (Shimla)",
+      "title": "Potato Production Technology",
+      "url": "https://cpri.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Vegetables - Potato Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

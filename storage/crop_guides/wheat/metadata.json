@@ -1,0 +1,70 @@
+{
+  "cropId": "wheat",
+  "name": {
+    "en": "Wheat",
+    "ta": "கோதுமை"
+  },
+  "scientificName": "Triticum aestivum",
+  "botanicalFamily": "Poaceae",
+  "aliases": [
+    "wheat",
+    "kothumai",
+    "godhumai",
+    "gehun",
+    "கோதுமை"
+  ],
+  "tanglishAliases": [
+    "kothumai",
+    "godhumai",
+    "wheat"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/wheat/wheat_en.pdf",
+      "fileSize": 1424918,
+      "pages": 9,
+      "sha256": "5c1adee5c2e092204b60d8cb52c0a72b4ded31c83c080c7ebd50b677b5eb00c0",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/wheat/wheat_ta.pdf",
+      "fileSize": 1473375,
+      "pages": 10,
+      "sha256": "a3af45233d1890d2518b5c3949ea733a2430c5a51cb40317816c6a1afee77a4a",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - IIWBR (Karnal)",
+      "title": "Wheat Production Technology",
+      "url": "https://iiwbr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Hill Wheat Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

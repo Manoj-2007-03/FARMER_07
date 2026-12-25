@@ -1,0 +1,70 @@
+{
+  "cropId": "soybean",
+  "name": {
+    "en": "Soybean",
+    "ta": "சோயாபீன்"
+  },
+  "scientificName": "Glycine max",
+  "botanicalFamily": "Fabaceae",
+  "aliases": [
+    "soybean",
+    "soya",
+    "soyabean",
+    "சோயாபீன்",
+    "சோயா"
+  ],
+  "tanglishAliases": [
+    "soybean",
+    "soya",
+    "soyabean"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/soybean/soybean_en.pdf",
+      "fileSize": 1609874,
+      "pages": 9,
+      "sha256": "0820c3d653ddd776a1a2e28bf1ccff59bd3c0a6ecf80bbaa802ce7dfef4a6167",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/soybean/soybean_ta.pdf",
+      "fileSize": 1661859,
+      "pages": 9,
+      "sha256": "5b694879f017dfa66e7811c8a16faf5402995b81a1cd0f5763a5b702fcc3c605",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": true,
+  "references": [
+    {
+      "source": "ICAR - IISR (Indore)",
+      "title": "Soybean Production Technology",
+      "url": "https://iisrindore.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Soybean Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

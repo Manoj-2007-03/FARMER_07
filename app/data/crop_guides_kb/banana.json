@@ -1,0 +1,1235 @@
+{
+  "crop_id": "banana",
+  "name_en": "Banana",
+  "name_ta": "வாழை",
+  "scientific_name": "Musa spp.",
+  "botanical_family": "Musaceae",
+  "category": {
+    "en": "Fruits",
+    "ta": "பழப் பயிர்கள்"
+  },
+  "regional_names": {
+    "en": "Vaazhai (Tamil), Kela (Hindi), Arati (Telugu), Balehannu (Kannada)",
+    "ta": "Vaazhai (Tamil), Kela (Hindi), Arati (Telugu), Balehannu (Kannada)"
+  },
+  "aliases": [
+    "banana",
+    "kela",
+    "vaazhai",
+    "vazhai",
+    "vaalai",
+    "வாழை",
+    "வாழைப்பழம்"
+  ],
+  "tanglish_aliases": [
+    "vaazhai",
+    "vazhai",
+    "vaalai",
+    "banana",
+    "kela"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Planting tissue-culture plants or sword suckers in the main field.",
+    "ta": "நாள் 1 என்பது திசு வளர்ப்புக் கன்று அல்லது வாள் கன்று நடவு செய்யும் நாளைக் குறிக்கும்."
+  },
+  "introduction": {
+    "en": "Banana (Musa spp.) is India's largest fruit crop by production and Tamil Nadu's flagship horticultural crop.\n- Major States: AP, Maharashtra, Gujarat, Tamil Nadu, Karnataka, UP.\n- TN: Trichy, Theni, Erode, Coimbatore, Thoothukudi, Kanyakumari.\n- Duration: 11–13 months (plant crop) + ratoon.",
+    "ta": "வாழை தமிழ்நாட்டின் மிக முக்கியப் பழப் பயிராகும்.\n- தமிழ்நாடு: திருச்சி, தேனி, ஈரோடு, கோவை, தூத்துக்குடி, கன்னியாகுமரி.\n- பயிர் காலம்: 11–13 மாதங்கள் + மறுதாம்பு."
+  },
+  "climate": {
+    "en": "- Warm humid tropical climate (20–35°C); 1,500–2,000 mm water; windbreaks essential.",
+    "ta": "- வெப்ப ஈரப்பதப் பயிர் (20–35°C); காற்றுத் தடுப்பு மரங்கள் அவசியம்."
+  },
+  "soil": {
+    "en": "- Deep, rich, well-drained alluvial or clay loam; pH 6.0–7.5; zero waterlogging.",
+    "ta": "- ஆழமான நல்ல வடிகால் வண்டல்/களிமண் இருமண் நிலம்; pH 6.0–7.5."
+  },
+  "varieties": [
+    {
+      "name": "Grand Naine (G9)",
+      "type": {
+        "en": "Tissue Culture Export",
+        "ta": "திசு வளர்ப்பு ஏற்றுமதி"
+      },
+      "duration_days": "11–12 mo",
+      "regions": {
+        "en": "Pan-India & TN",
+        "ta": "இந்தியா & தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Year-round",
+        "ta": "ஆண்டு முழுவதும்"
+      },
+      "yield_potential": {
+        "en": "60–80 t/ha",
+        "ta": "60–80 டன்/எக்"
+      },
+      "features": {
+        "en": "Heavy 25–30 kg bunches, dwarf stature.",
+        "ta": "25–30 கிலோ தார், குட்டை ரகம்."
+      }
+    },
+    {
+      "name": "Poovan / Rasthali",
+      "type": {
+        "en": "Traditional Dessert",
+        "ta": "பாரம்பரியப் பழம்"
+      },
+      "duration_days": "12–13 mo",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Feb–Apr, Aug–Sep",
+        "ta": "பிப்–ஏப், ஆக–செப்"
+      },
+      "yield_potential": {
+        "en": "35–45 t/ha",
+        "ta": "35–45 டன்/எக்"
+      },
+      "features": {
+        "en": "Aromatic sweet table banana.",
+        "ta": "நறுமணமிக்க இனிப்புப் பழம்."
+      }
+    },
+    {
+      "name": "Nendran",
+      "type": {
+        "en": "Culinary / Chips",
+        "ta": "சமையல் / சிப்ஸ்"
+      },
+      "duration_days": "11–12 mo",
+      "regions": {
+        "en": "Kerala & TN (Kanyakumari/Coimbatore)",
+        "ta": "கேரளா & தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Sep–Oct",
+        "ta": "செப்–அக்"
+      },
+      "yield_potential": {
+        "en": "30–40 t/ha",
+        "ta": "30–40 டன்/எக்"
+      },
+      "features": {
+        "en": "Ideal for banana chips.",
+        "ta": "சிப்ஸ் தயாரிக்கச் சிறந்தது."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "TN: Wetlands (Feb–Apr), Garden lands (Jan–Feb & Nov–Dec), Rainfed hills (Apr–May).",
+    "ta": "தமிழ்நாடு: நன்செய் (பிப்–ஏப்), தோட்டக்கால் (ஜன–பிப் & நவ–டிச)."
+  },
+  "land_preparation": {
+    "en": "1. Plough + dig 45×45×45 cm pits at 1.8×1.8 m or 2.1×1.5 m; fill with topsoil + 10 kg FYM + 250 g neem cake.",
+    "ta": "1. 45×45×45 செ.மீ குழிகள் தோண்டி 10 கிலோ தொழுஉரம் + 250 கிராம் வேப்பம் புண்ணாக்கு இட்டு நிரப்பவும்."
+  },
+  "seed_selection": {
+    "en": "Virus-free Tissue Culture (TC) plants (5–6 leaves) OR 1.5–2.0 kg sword suckers (pared & dipped in Pseudomonas/Carbendazim against nematodes/wilt).",
+    "ta": "வைரஸ் இல்லாத திசு வளர்ப்புக் கன்றுகள் அல்லது 1.5–2 கிலோ வாள் கன்றுகள் (நூற்புழு நேர்த்தி அவசியம்)."
+  },
+  "nursery_management": {
+    "en": "Harden TC plants in 50% shade net for 2–3 weeks before field planting.",
+    "ta": "திசு வளர்ப்புக் கன்றுகளை நடவுக்கு முன் 2–3 வாரம் 50% நிழல் வலையில் கடினப்படுத்தவும்."
+  },
+  "sowing_transplanting": {
+    "en": "Plant at 1.8×1.8 m (~3,000 plants/ha) or 1.8×1.5 m (G9); keep collar at ground level.",
+    "ta": "1.8×1.8 மீ இடைவெளியில் (~3,000 கன்றுகள்/எக்டர்) தரை மட்டத்திற்கு நடவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Months 1 – 2",
+      "stage": {
+        "en": "Establishment",
+        "ta": "வேர் பிடிப்பு"
+      },
+      "expected_condition": {
+        "en": "New unfurling leaves",
+        "ta": "புதிய குருத்து இலைகள்"
+      },
+      "activities": {
+        "en": "Plant TC/suckers; gap fill at 20d; install drip.",
+        "ta": "கன்று நடவு; 20ம் நாளில் இடைநடவு; சொட்டுநீர்."
+      },
+      "irrigation": {
+        "en": "Daily drip (8–12 L/plant) or every 4–5d surface",
+        "ta": "தினசரி சொட்டுநீர் (8–12 லி)"
+      },
+      "nutrient_mgmt": {
+        "en": "Start fertigation at 15 DAP",
+        "ta": "15ம் நாளில் சொட்டுநீர் உரம்"
+      },
+      "weed_mgmt": {
+        "en": "Intercrop cowpea/mulch",
+        "ta": "தட்டைப்பயறு / மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Watch rhizome weevil",
+        "ta": "கிழங்கு கூன்வண்டு"
+      },
+      "disease_monitoring": {
+        "en": "Rogue BBTV virus plants",
+        "ta": "முடிக்கொத்து வைரஸ் நீக்கம்"
+      },
+      "precautions": {
+        "en": "Avoid deep planting TC plants",
+        "ta": "ஆழமாக நட வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Vigorous rooting",
+        "ta": "சிறந்த வேர் பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Months 3 – 5",
+      "stage": {
+        "en": "Vegetative & Desuckering",
+        "ta": "வளர்ச்சி & பக்கக் கன்று நீக்கம்"
+      },
+      "expected_condition": {
+        "en": "12–18 broad leaves",
+        "ta": "12–18 அகன்ற இலைகள்"
+      },
+      "activities": {
+        "en": "Desuckering every 30–45 days; apply soil NPK at 3rd & 5th month.",
+        "ta": "30–45 நாளுக்கு ஒருமுறை பக்கக் கன்று நீக்கம்; 3 & 5ம் மாத உரம்."
+      },
+      "irrigation": {
+        "en": "16–20 L/plant/day via drip",
+        "ta": "16–20 லி/செடி/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "N + K splits (high K builds pseudostem)",
+        "ta": "N + K மேலுரம்"
+      },
+      "weed_mgmt": {
+        "en": "Shallow weeding/mulch",
+        "ta": "மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Pseudostem weevil pheromone/trap",
+        "ta": "தண்டு கூன்வண்டு பொறி"
+      },
+      "disease_monitoring": {
+        "en": "Watch Sigatoka leaf spot & Panama wilt",
+        "ta": "சிகடோகா & பனாமா வாடல்"
+      },
+      "precautions": {
+        "en": "Never let side suckers compete",
+        "ta": "பக்கக் கன்று வளர விடாதீர்கள்"
+      },
+      "expected_outcome": {
+        "en": "Thick healthy pseudostem",
+        "ta": "வலுவான வாழைத் தண்டு"
+      }
+    },
+    {
+      "day_range": "Months 6 – 8",
+      "stage": {
+        "en": "Flower Initiation & Shooting",
+        "ta": "பூக்கும் & குலை தள்ளுதல்"
+      },
+      "expected_condition": {
+        "en": "Inflorescence emerging",
+        "ta": "வாழைப்பூ வெளிவருதல்"
+      },
+      "activities": {
+        "en": "Final soil K top-dress at 7th month; keep 1 follower sucker for ratoon at 7th month.",
+        "ta": "7ம் மாத உரம்; மறுதாம்புக்கு 1 பக்கக் கன்று விடவும்."
+      },
+      "irrigation": {
+        "en": "CRITICAL: 20–25 L/plant/day",
+        "ta": "20–25 லி/செடி/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "High Potash (K) + Boron",
+        "ta": "அதிக பொட்டாஷ் + போரான்"
+      },
+      "weed_mgmt": {
+        "en": "Trash mulch",
+        "ta": "சருகு மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Watch scarring beetle & thrips",
+        "ta": "பழத் தோல் பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Remove dry Sigatoka leaves",
+        "ta": "காய்ந்த இலை நீக்கம்"
+      },
+      "precautions": {
+        "en": "Ensure zero drought at shooting",
+        "ta": "குலை தள்ளும்போது வறட்சி கூடாது"
+      },
+      "expected_outcome": {
+        "en": "Large healthy bunch",
+        "ta": "பெரிய தரமான தார்"
+      }
+    },
+    {
+      "day_range": "Months 9 – 10",
+      "stage": {
+        "en": "Denavelling, Bunch Covering & Propping",
+        "ta": "பூ வெட்டுதல், உறை & முட்டு"
+      },
+      "expected_condition": {
+        "en": "Hands filling out",
+        "ta": "காய்கள் திரளுதல்"
+      },
+      "activities": {
+        "en": "Denavelling (cut male bud after last hand opens), cover bunch with perforated blue polythene bag, prop with bamboo/casuarina poles.",
+        "ta": "ஆண் பூ வெட்டுதல் (Denavelling), நீலப் பை உறை போடுதல், முட்டுக் கொடுத்தல்."
+      },
+      "irrigation": {
+        "en": "Steady moisture",
+        "ta": "சீரான ஈரப்பதம்"
+      },
+      "nutrient_mgmt": {
+        "en": "2% K2SO4 spray on bunch if needed",
+        "ta": "தேவைப்பட்டால் தார் மீது பொட்டாஷ் தெளிப்பு"
+      },
+      "weed_mgmt": {
+        "en": "Sanitation",
+        "ta": "சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Bunch cover blocks thrips/scarring beetle",
+        "ta": "உறை பூச்சியைத் தடுக்கும்"
+      },
+      "disease_monitoring": {
+        "en": "Watch anthracnose",
+        "ta": "ஆந்த்ராக்னோஸ்"
+      },
+      "precautions": {
+        "en": "Mandatory propping against wind",
+        "ta": "காற்றில் சாயாமல் முட்டு அவசியம்"
+      },
+      "expected_outcome": {
+        "en": "Blemish-free export fingers",
+        "ta": "பளபளப்பான காய்கள்"
+      }
+    },
+    {
+      "day_range": "Months 11 – 13",
+      "stage": {
+        "en": "Maturity & Harvesting",
+        "ta": "முதிர்ச்சி & அறுவடை"
+      },
+      "expected_condition": {
+        "en": "Angles of fingers rounded",
+        "ta": "காய் விளிம்புகள் உருண்டையாதல்"
+      },
+      "activities": {
+        "en": "Harvest at 75–80% maturity (distant market) or 90% (local); cut bunch leaving 30 cm peduncle.",
+        "ta": "75–90% முதிர்ச்சியில் தார் வெட்டுதல்."
+      },
+      "irrigation": {
+        "en": "Light irrigation",
+        "ta": "லேசான பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "pest_monitoring": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "disease_monitoring": {
+        "en": "Keep bunches off soil!",
+        "ta": "தார் மண்ணில் படாமல் பிடிக்கவும்!"
+      },
+      "precautions": {
+        "en": "Handle bunches gently on foam pads",
+        "ta": "மெத்தை மீது மெதுவாக வைக்கவும்"
+      },
+      "expected_outcome": {
+        "en": "50–80 t/ha quality bunches",
+        "ta": "50–80 டன்/எக் மகசூல்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Dehanding, Washing & Ripening",
+        "ta": "சீப்பு வெட்டுதல் & பழுக்க வைத்தல்"
+      },
+      "expected_condition": {
+        "en": "Clean graded hands",
+        "ta": "தரம் பிரித்த சீப்புகள்"
+      },
+      "activities": {
+        "en": "Dehand, wash latex in alum/clean water, pack in CFB boxes; ripen with safe ethylene gas (NOT calcium carbide!).",
+        "ta": "சீப்பு வெட்டி கழுவி அட்டைப் பெட்டியில் அடுக்கவும் (கார்பைடு கல் தவிர்க்கவும்!)."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "pest_monitoring": {
+        "en": "Clean packhouse",
+        "ta": "சுத்தமான பேக்கிங்"
+      },
+      "disease_monitoring": {
+        "en": "Crown rot check",
+        "ta": "காம்பு அழுகல் சரிபார்ப்பு"
+      },
+      "precautions": {
+        "en": "Never use banned Calcium Carbide!",
+        "ta": "தடை செய்யப்பட்ட கார்பைடு கல் பயன்படுத்தாதீர்கள்!"
+      },
+      "expected_outcome": {
+        "en": "Safe golden ripe bananas",
+        "ta": "தரமான மஞ்சள் பழங்கள்"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Drip irrigation (8–25 L/plant/day by stage) saves 50% water and boosts yield by 25%. Never allow waterlogging.",
+    "ta": "சொட்டுநீர் பாசனம் (வளர்ச்சிக்கு ஏற்ப 8–25 லி/நாள்) 50% நீர் சேமித்து 25% கூடுதல் மகசூல் தரும்."
+  },
+  "fertilizer_notes": {
+    "en": "TNAU dose: 200:30:300 g N:P2O5:K2O per plant per year (G9/Robusta); split N & K at 3, 5, 7 months or weekly via drip.",
+    "ta": "TNAU பரிந்துரை: செடி ஒன்றுக்கு 200:30:300 கிராம் N:P2O5:K2O/ஆண்டு (3, 5, 7ம் மாதம் பிரித்து இடவும்)."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Pit Basal",
+        "ta": "குழி அடியுரம்"
+      },
+      "nutrient": {
+        "en": "10 kg FYM + 100% P2O5 + Biofertilizers",
+        "ta": "10 கிலோ தொழுஉரம் + 100% P"
+      },
+      "quantity": {
+        "en": "30 g P2O5 + 250 g neem cake/plant",
+        "ta": "30 கிராம் P + 250 கிராம் வேப்பம் புண்ணாக்கு"
+      },
+      "method": {
+        "en": "Mix in pit soil",
+        "ta": "குழி மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR-NRCB"
+    },
+    {
+      "stage": {
+        "en": "3, 5 & 7 Months",
+        "ta": "3, 5 & 7ம் மாதம்"
+      },
+      "nutrient": {
+        "en": "N + K2O in 3 splits (or weekly fertigation)",
+        "ta": "N + K2O 3 பிரிவுகள்"
+      },
+      "quantity": {
+        "en": "200 g N + 300 g K2O total/plant",
+        "ta": "மொத்தம் 200 கி N + 300 கி K/செடி"
+      },
+      "method": {
+        "en": "Ring around plant + irrigate",
+        "ta": "வட்டப் பாத்தியில் இட்டுப் பாசனம்"
+      },
+      "source": "TNAU / ICAR-NRCB"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Mulch with dry banana leaves or grow cowpea intercrop in first 3 months to suppress weeds.",
+    "ta": "முதல் 3 மாதம் தட்டைப்பயறு ஊடுபயிர் அல்லது வாழை சருகு மூடாக்கு களைகளைத் தடுக்கும்."
+  },
+  "pests": [
+    {
+      "name_en": "Banana Pseudostem Weevil",
+      "name_ta": "வாழைத் தண்டு கூன்வண்டு",
+      "scientific_name": "Odoiporus longicollis",
+      "affected_parts": {
+        "en": "Pseudostem",
+        "ta": "வாழைத் தண்டு"
+      },
+      "symptoms": {
+        "en": "Gummy exudation & pinholes on stem; snapping in wind.",
+        "ta": "தண்டில் பிசின் வடிந்து துளை & காற்றில் முறிதல்."
+      },
+      "favourable_conditions": {
+        "en": "Unkept dry leaf sheaths",
+        "ta": "காய்ந்த சருகு நீக்காமை"
+      },
+      "risk_stage": {
+        "en": "5–10 months",
+        "ta": "5–10 மாதங்கள்"
+      },
+      "prevention": {
+        "en": "Remove dry sheaths; longitudinal split pseudostem traps (100/ha).",
+        "ta": "சருகு நீக்கம்; தண்டுப் பொறி."
+      },
+      "management": {
+        "en": "Stem injection / swabbing per ICAR-NRCB/AO guidance.",
+        "ta": "ICAR-NRCB / AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Rhizome Weevil",
+      "name_ta": "கிழங்கு கூன்வண்டு",
+      "scientific_name": "Cosmopolites sordidus",
+      "affected_parts": {
+        "en": "Corm/rhizome",
+        "ta": "கிழங்கு"
+      },
+      "symptoms": {
+        "en": "Tunnels in corm & yellowing.",
+        "ta": "கிழங்கில் துளை."
+      },
+      "favourable_conditions": {
+        "en": "Infected suckers",
+        "ta": "நோயுற்ற கன்று"
+      },
+      "risk_stage": {
+        "en": "1–6 months",
+        "ta": "1–6 மாதங்கள்"
+      },
+      "prevention": {
+        "en": "Use Tissue Culture plants; Cosmolure traps.",
+        "ta": "திசு வளர்ப்புக் கன்று."
+      },
+      "management": {
+        "en": "Trap & destroy.",
+        "ta": "பொறி வைத்து அழித்தல்."
+      }
+    },
+    {
+      "name_en": "Banana Aphid (BBTV Vector)",
+      "name_ta": "வாழை அசுவினி",
+      "scientific_name": "Pentalonia nigronervosa",
+      "affected_parts": {
+        "en": "Leaf base & funnel",
+        "ta": "இலை அடுக்கு"
+      },
+      "symptoms": {
+        "en": "Transmits Bunchy Top Virus (BBTV).",
+        "ta": "முடிக்கொத்து வைரஸ் பரப்புதல்."
+      },
+      "favourable_conditions": {
+        "en": "Humid shade",
+        "ta": "ஈரப்பதம்"
+      },
+      "risk_stage": {
+        "en": "All stages",
+        "ta": "அனைத்து நிலை"
+      },
+      "prevention": {
+        "en": "Clean TC plants.",
+        "ta": "சுத்தமான திசுக் கன்று."
+      },
+      "management": {
+        "en": "Rogue BBTV plants; neem oil.",
+        "ta": "வைரஸ் மரம் நீக்கம்."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Panama Wilt (Fusarium)",
+      "name_ta": "பனாமா வாடல் நோய்",
+      "causal_organism": "Fusarium oxysporum f.sp. cubense",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Yellowing of older leaves from margin; reddish-brown vascular discoloration in corm.",
+        "ta": "பழைய இலை ஓரம் மஞ்சளாகி கிழங்குக்குள் சிவப்பு-பழுப்பு நிறம்."
+      },
+      "favourable_conditions": {
+        "en": "Poor drainage, Rasthali/Poovan",
+        "ta": "நீர் தேக்கம்"
+      },
+      "prevention": {
+        "en": "TC plants, Trichoderma + Pseudomonas soil drench, good drainage.",
+        "ta": "திசுக் கன்று, டிரைக்கோடெர்மா, வடிகால்."
+      },
+      "management": {
+        "en": "Uproot & burn; lime pit; rotate with paddy.",
+        "ta": "அகற்றி எரிக்கவும்; நெல்லுடன் சுழற்சி."
+      }
+    },
+    {
+      "name_en": "Sigatoka Leaf Spot",
+      "name_ta": "சிகடோகா இலைப்புள்ளி",
+      "causal_organism": "Pseudocercospora musicola",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Yellow streaks turning brown-black necrotic spots.",
+        "ta": "மஞ்சள் கோடுகள் பழுப்புப் புள்ளிகளாகுதல்."
+      },
+      "favourable_conditions": {
+        "en": "Monsoon rain & dew",
+        "ta": "மழை & பனி"
+      },
+      "prevention": {
+        "en": "De-leafing severely infected dry leaves; proper spacing.",
+        "ta": "காய்ந்த இலை நீக்கம்."
+      },
+      "management": {
+        "en": "Consult AO for registered spray with mineral oil.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Banana Bunchy Top Virus (BBTV)",
+      "name_ta": "முடிக்கொத்து வைரஸ்",
+      "causal_organism": "Babuvirus (Aphid vector)",
+      "disease_type": {
+        "en": "Viral",
+        "ta": "வைரஸ்"
+      },
+      "symptoms": {
+        "en": "Choked rosette of narrow upright leaves at crown; no bunch.",
+        "ta": "நுனியில் குறுகிய இலைகள் கொத்தாகத் தோன்றுதல்."
+      },
+      "favourable_conditions": {
+        "en": "Infected suckers & aphids",
+        "ta": "நோயுற்ற கன்று"
+      },
+      "prevention": {
+        "en": "Use certified virus-indexed TC plants!",
+        "ta": "சான்று பெற்ற திசு வளர்ப்புக் கன்று!"
+      },
+      "management": {
+        "en": "Uproot & destroy immediately.",
+        "ta": "உடனே பிடுங்கி அழிக்கவும்."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Banana.",
+        "ta": "வாழை பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Mandatory propping with bamboo/casuarina poles at shooting; plant casuarina windbreaks on borders.",
+    "ta": "குலை தள்ளியவுடன் மூங்கில்/சவுக்கு முட்டுக் கொடுப்பது புயலில் சாயாமல் காக்கும்."
+  },
+  "organic_cultivation": {
+    "en": "10 kg FYM + biofertilizers + Trichoderma + leaf mulch + pseudostem traps + Neem.",
+    "ta": "10 கிலோ தொழுஉரம் + உயிர் உரம் + சருகு மூடாக்கு + தண்டுப் பொறி."
+  },
+  "intercultural_operations": {
+    "en": "Desuckering (every 30–45d), Denavelling (after last hand), Bunch covering, Propping.",
+    "ta": "பக்கக் கன்று நீக்கம், ஆண் பூ வெட்டுதல், தார் உறை போடுதல், முட்டுக் கொடுத்தல்."
+  },
+  "harvesting": {
+    "en": "Harvest at 75–90% maturity when finger angles round out (11–13 months).",
+    "ta": "காய் விளிம்புகள் உருண்டையாகி 75–90% முதிர்ச்சியில் தார் வெட்டவும்."
+  },
+  "post_harvest": {
+    "en": "Dehand, wash latex, pack in CFB boxes; ripen with safe ethylene chamber (never Calcium Carbide).",
+    "ta": "சீப்பு வெட்டிப் பால் கழுவி அட்டைப் பெட்டியில் அடுக்கவும் (கார்பைடு கல் பயன்படுத்தாதீர்கள்)."
+  },
+  "yield_economics": {
+    "en": "G9: 60–80 t/ha; Traditional: 35–45 t/ha. Net Profit = (Yield × Price) − Cost.",
+    "ta": "G9: 60–80 டன்/எக்டர்; பாரம்பரிய ரகம்: 35–45 டன்/எக்டர். நிகர லாபம் = வருமானம் − செலவு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Skipping bamboo propping",
+        "ta": "வாழைக்கு முட்டுக் கொடுக்காமை"
+      },
+      "why_it_happens": {
+        "en": "Saving pole cost",
+        "ta": "செலவு மிச்சப்படுத்த"
+      },
+      "crop_impact": {
+        "en": "Heavy bunches snap in wind",
+        "ta": "தார் கனத்தில் மரம் சாய்ந்து நஷ்டம்"
+      },
+      "prevention": {
+        "en": "Prop at bunch emergence",
+        "ta": "குலை தள்ளியவுடன் முட்டு"
+      },
+      "correct_practice": {
+        "en": "Double-pole bamboo/casuarina propping",
+        "ta": "இரட்டைக் கம்பு முட்டுக் கொடுத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ripening with Calcium Carbide",
+        "ta": "கார்பைடு கல்லால் பழம் பழுக்க வைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Cheap quick ripening",
+        "ta": "விரைவாகப் பழுக்க"
+      },
+      "crop_impact": {
+        "en": "Toxic, illegal under FSSAI & poor taste",
+        "ta": "உடல்நலக் கேடு & சட்டவிரோதம்"
+      },
+      "prevention": {
+        "en": "Use ethylene chamber",
+        "ta": "எத்திலின் அறை"
+      },
+      "correct_practice": {
+        "en": "Safe ethylene ripening",
+        "ta": "பாதுகாப்பான எத்திலின் பழுப்பு"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Banana?",
+        "ta": "வாழை விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Year-round with irrigation; main TN planting Feb–Apr & Nov–Dec.",
+        "ta": "ஆண்டு முழுவதும்; முக்கியம் பிப்–ஏப் & நவ–டிச."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Banana seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு வாழை விதை தேவை?"
+      },
+      "answer": {
+        "en": "~1,200 TC plants/acre (~3,000/ha at 1.8×1.8 m).",
+        "ta": "ஏக்கருக்கு ~1,200 கன்றுகள் (எக்டருக்கு ~3,000)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Banana?",
+        "ta": "வாழை பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Drip 8–25 L/plant/day by stage; never waterlog.",
+        "ta": "வளர்ச்சிக்கு ஏற்ப சொட்டுநீர் 8–25 லி/நாள்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Banana?",
+        "ta": "வாழை பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "200:30:300 g N:P2O5:K2O/plant split at 3, 5, 7 months or via drip.",
+        "ta": "200:30:300 கிராம்/செடி (3, 5, 7ம் மாதம் பிரித்து)."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Banana?",
+        "ta": "வாழை பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Banana leaves turning yellow?",
+        "ta": "வாழை இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Banana?",
+        "ta": "வாழை பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Tissue culture plants, desuckering, pseudostem traps, and bunch covering.",
+        "ta": "திசுக் கன்று, பக்கக் கன்று நீக்கம் & தண்டுப் பொறி."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Banana?",
+        "ta": "வாழை அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "11–13 months when finger ridges round out.",
+        "ta": "11–13 மாதத்தில் காய் விளிம்பு உருண்டையாகும்போது."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Banana be stored?",
+        "ta": "அறுவடை செய்த வாழை தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Dehand, wash latex, pack in CFB boxes, ripen safely with ethylene.",
+        "ta": "சீப்பு வெட்டி அட்டைப் பெட்டியில் அடுக்கி எத்திலின் மூலம் பழுக்க வைக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Banana?",
+        "ta": "வாழை பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "60–80 t/ha (G9); 35–45 t/ha (Poovan/Rasthali).",
+        "ta": "60–80 டன்/எக் (G9); 35–45 டன்/எக்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why use Tissue Culture banana plants?",
+        "ta": "திசு வளர்ப்பு வாழைக் கன்று ஏன் சிறந்தது?"
+      },
+      "answer": {
+        "en": "Virus-free (no BBTV), uniform growth, synchronized harvest, and 20% higher yield.",
+        "ta": "வைரஸ் இல்லாதது, ஒரே நேரத்தில் வளர்ந்து 20% கூடுதல் மகசூல் தரும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is denavelling in banana?",
+        "ta": "வாழையில் ஆண் பூ வெட்டுதல் (Denavelling) என்றால் என்ன?"
+      },
+      "answer": {
+        "en": "Cutting off the male flower bud 15 cm below the last hand once hands open — increases finger size & weight.",
+        "ta": "கடைசி சீப்பு விரிந்தபின் ஆண் பூவை வெட்டினால் காய்கள் நன்கு பெருக்கும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why cover banana bunches with blue bags?",
+        "ta": "தார்களுக்கு நீலப் பை உறை போடுவது ஏன்?"
+      },
+      "answer": {
+        "en": "Protects from thrips, scarring beetle, sunburn, and dust, giving spotless export-grade fruit.",
+        "ta": "பூச்சி & வெயில் சேதமின்றிப் பளபளப்பான பழம் கிடைக்கும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How many suckers to keep for ratoon?",
+        "ta": "மறுதாம்புக்கு எத்தனை பக்கக் கன்று விட வேண்டும்?"
+      },
+      "answer": {
+        "en": "Remove all suckers until flowering, then keep ONE healthy follower sucker for the ratoon crop.",
+        "ta": "குலை தள்ளும்போது ஒரே ஒரு ஆரோக்கியப் பக்கக் கன்றை மட்டும் விடவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How to manage Panama Wilt?",
+        "ta": "பனாமா வாடல் நோயை எப்படிக் கட்டுப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Use TC plants, apply Trichoderma + Pseudomonas, ensure drainage, and rotate with paddy.",
+        "ta": "திசுக் கன்று, டிரைக்கோடெர்மா, வடிகால் & நெல்லுடன் பயிர் சுழற்சி."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Banana (Musa spp.)",
+      "ta": "வாழை"
+    },
+    "Duration / காலம்": {
+      "en": "11–13 months",
+      "ta": "11–13 மாதங்கள்"
+    },
+    "Planting": {
+      "en": "3,000 TC plants/ha (1.8×1.8 m)",
+      "ta": "3,000 திசுக் கன்று/எக்"
+    },
+    "Fertilizer / உரம்": {
+      "en": "200:30:300 g N:P2O5:K2O/plant",
+      "ta": "200:30:300 கிராம்/செடி"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "60–80 t/ha (G9)",
+      "ta": "60–80 டன்/எக் (G9)"
+    }
+  },
+  "checklist": [
+    {
+      "en": "Virus-free TC plants selected",
+      "ta": "வைரஸ் இல்லாத திசுக் கன்று"
+    },
+    {
+      "en": "45 cm pits with FYM + neem cake",
+      "ta": "குழியில் தொழுஉரம் + வேப்பம் புண்ணாக்கு"
+    },
+    {
+      "en": "Drip irrigation installed",
+      "ta": "சொட்டுநீர் அமைத்தல்"
+    },
+    {
+      "en": "Desuckering every 30–45 days",
+      "ta": "பக்கக் கன்று நீக்கம்"
+    },
+    {
+      "en": "NPK splits at 3, 5, 7 months",
+      "ta": "3, 5, 7ம் மாத உரம்"
+    },
+    {
+      "en": "Denavelling + blue bunch cover",
+      "ta": "ஆண் பூ வெட்டு & உறை"
+    },
+    {
+      "en": "Bamboo propping at shooting",
+      "ta": "முட்டுக் கொடுத்தல்"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - NRCB (Trichy)",
+      "title": "Banana Production & Tissue Culture Technology",
+      "url": "https://nrcb.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Banana Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

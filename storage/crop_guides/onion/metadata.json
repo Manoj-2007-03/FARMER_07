@@ -1,0 +1,73 @@
+{
+  "cropId": "onion",
+  "name": {
+    "en": "Onion",
+    "ta": "வெங்காயம்"
+  },
+  "scientificName": "Allium cepa",
+  "botanicalFamily": "Amaryllidaceae",
+  "aliases": [
+    "onion",
+    "pyaz",
+    "vengayam",
+    "chinna vengayam",
+    "bellary onion",
+    "வெங்காயம்"
+  ],
+  "tanglishAliases": [
+    "vengayam",
+    "chinna vengayam",
+    "bellary",
+    "onion",
+    "pyaz"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/onion/onion_en.pdf",
+      "fileSize": 1482875,
+      "pages": 9,
+      "sha256": "aee133441d93024eb5be4c732c0d83b4564a7a0bf56281c6050a31baf00741d2",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/onion/onion_ta.pdf",
+      "fileSize": 1525193,
+      "pages": 9,
+      "sha256": "36857f54125d066dfab41241788a2d92faeb0d5180367d25ab6f434e07edd59e",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": true,
+  "references": [
+    {
+      "source": "ICAR - DOGR (Pune)",
+      "title": "Onion Production Technology",
+      "url": "https://dogr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Vegetables - Onion Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

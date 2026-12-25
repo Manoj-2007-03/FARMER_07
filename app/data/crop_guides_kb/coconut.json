@@ -1,0 +1,1233 @@
+{
+  "crop_id": "coconut",
+  "name_en": "Coconut",
+  "name_ta": "தேங்காய்",
+  "scientific_name": "Cocos nucifera",
+  "botanical_family": "Arecaceae",
+  "category": {
+    "en": "Perennial Fruit / Plantation Crops",
+    "ta": "பல்லாண்டுப் பழம் / தோட்டப் பயிர்கள்"
+  },
+  "regional_names": {
+    "en": "Thengai / Thennai (Tamil), Nariyal (Hindi), Kobari (Telugu), Tengu (Kannada)",
+    "ta": "Thengai / Thennai (Tamil), Nariyal (Hindi), Kobari (Telugu), Tengu (Kannada)"
+  },
+  "aliases": [
+    "coconut",
+    "nariyal",
+    "thengai",
+    "thennai",
+    "தேங்காய்",
+    "தென்னை"
+  ],
+  "tanglish_aliases": [
+    "thengai",
+    "thennai",
+    "coconut",
+    "nariyal"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": true,
+  "day1_definition": {
+    "en": "Year 1 refers to the Year of Planting grafted/certified planting material in the permanent orchard.",
+    "ta": "ஆண்டு 1 என்பது தோட்டத்தில் ஒட்டுக் கன்று / தரமான கன்று நடவு செய்யும் ஆண்டைக் குறிக்கும் (பல்லாண்டுப் பயிர்)."
+  },
+  "introduction": {
+    "en": "Coconut ('Kalpavriksha') is South India's foundational perennial plantation crop.\n- Major States: Kerala, Tamil Nadu, Karnataka, Andhra Pradesh.\n- TN: Coimbatore (Pollachi), Tiruppur, Thanjavur, Dindigul, Kanyakumari, Vellore.\n- Productive lifespan: 60+ years.",
+    "ta": "தென்னை ('கற்பக விருட்சம்') தமிழ்நாட்டின் மிக முக்கியப் பல்லாண்டுப் பணப்பயிராகும்.\n- தமிழ்நாடு: கோவை (பொள்ளாச்சி), திருப்பூர், தஞ்சாவூர், திண்டுக்கல், கன்னியாகுமரி."
+  },
+  "climate": {
+    "en": "- Warm humid tropical climate (25–32°C); 1,300–2,300 mm rainfall; full sunlight.",
+    "ta": "- வெப்ப ஈரப்பதப் பயிர் (25–32°C); 1,300–2,300 மி.மீ மழை; முழு சூரிய ஒளி."
+  },
+  "soil": {
+    "en": "- Deep (>1.5 m), well-drained sandy loam, red loam, or coastal alluvial; pH 5.5–8.0.",
+    "ta": "- 1.5 மீ ஆழமுள்ள நல்ல வடிகால் மணல், செம்மண் அல்லது வண்டல்; pH 5.5–8.0."
+  },
+  "varieties": [
+    {
+      "name": "West Coast Tall (WCT) / ECT",
+      "type": {
+        "en": "Tall Variety",
+        "ta": "நெட்டை ரகம்"
+      },
+      "duration_days": "Bears Yr 6–7",
+      "regions": {
+        "en": "Kerala, TN, Coastal India",
+        "ta": "கேரளா, தமிழ்நாடு, கடற்கரை"
+      },
+      "season": {
+        "en": "Monsoon planting",
+        "ta": "பருவமழை நடவு"
+      },
+      "yield_potential": {
+        "en": "80–100 nuts/palm/yr",
+        "ta": "80–100 காய்/மரம்/ஆண்டு"
+      },
+      "features": {
+        "en": "Hardy, long-lived, high copra.",
+        "ta": "வலுவான மரம், அதிக கொப்பரை."
+      }
+    },
+    {
+      "name": "Chowghat Orange Dwarf (COD)",
+      "type": {
+        "en": "Dwarf",
+        "ta": "குட்டை ரகம்"
+      },
+      "duration_days": "Bears Yr 3–4",
+      "regions": {
+        "en": "TN & Kerala",
+        "ta": "தமிழ்நாடு & கேரளா"
+      },
+      "season": {
+        "en": "Monsoon",
+        "ta": "பருவமழை"
+      },
+      "yield_potential": {
+        "en": "90–110 nuts/palm/yr",
+        "ta": "90–110 காய்/மரம்"
+      },
+      "features": {
+        "en": "Sweet tender coconut water.",
+        "ta": "இளநீருக்குச் சிறந்தது."
+      }
+    },
+    {
+      "name": "ALR (CN) 2 / VHC 2 (T×D Hybrid)",
+      "type": {
+        "en": "Hybrid",
+        "ta": "வீரிய ஒட்டு"
+      },
+      "duration_days": "Bears Yr 4–5",
+      "regions": {
+        "en": "Tamil Nadu (Pollachi/Veppankulam)",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Jun–Dec",
+        "ta": "ஜூன்–டிச"
+      },
+      "yield_potential": {
+        "en": "120–150 nuts/palm/yr",
+        "ta": "120–150 காய்/மரம்"
+      },
+      "features": {
+        "en": "Early & heavy bearer.",
+        "ta": "விரைவான அதிக மகசூல்."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "Planting: Jun–Jul (SW Monsoon) and Oct–Dec (NE Monsoon).",
+    "ta": "நடவு: ஜூன்–ஜூலை மற்றும் அக்–டிசம்பர் பருவமழை."
+  },
+  "land_preparation": {
+    "en": "Dig 1×1×1 m pits at 7.5×7.5 m (175 palms/ha); fill with topsoil + 25 kg FYM + 1 kg SSP + sand/coir pith.",
+    "ta": "7.5×7.5 மீ இடைவெளியில் (175 மரம்/எக்) 1×1×1 மீ குழி தோண்டி 25 கிலோ தொழுஉரம் + தென்னை நார்க்கழிவு இட்டு நிரப்பவும்."
+  },
+  "seed_selection": {
+    "en": "Select 9–12 month-old vigorous seedlings with 6–8 leaves and thick collar (>10 cm girth) from CPCRI/TNAU certified nurseries.",
+    "ta": "CPCRI/TNAU நாற்றங்காலில் 9–12 மாத வயது, 6–8 இலைகள் மற்றும் தடிமனான கழுத்து கொண்ட தரமான கன்றுகளைத் தேர்வு செய்யவும்."
+  },
+  "nursery_management": {
+    "en": "Raise seedlings in nursery for 9–12 months; reject slow/spindly seedlings.",
+    "ta": "நாற்றங்காலில் 9–12 மாதம் வளர்த்துத் திடமான கன்றுகளை மட்டும் நடவு செய்யவும்."
+  },
+  "sowing_transplanting": {
+    "en": "Plant at 7.5×7.5 m keeping nut just below soil level (never bury collar); shade young palms in Year 1 summer.",
+    "ta": "7.5×7.5 மீ இடைவெளியில் கன்றுக் கழுத்து புதையாமல் நடவு செய்து முதல் கோடையில் நிழல் அமைக்கவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Year 1 (Establishment)",
+      "stage": {
+        "en": "Pit Planting & Shading",
+        "ta": "நடவு & நிழல் பாதுகாப்பு"
+      },
+      "expected_condition": {
+        "en": "New spears emerging",
+        "ta": "புதிய குருத்து"
+      },
+      "activities": {
+        "en": "Plant seedlings, provide summer shade & basin mulching with coconut husks.",
+        "ta": "நடவு, கோடை நிழல், தேங்காய் மட்டை மூடாக்கு."
+      },
+      "irrigation": {
+        "en": "45 L/palm twice a week",
+        "ta": "வாரத்திற்கு இருமுறை 45 லி/மரம்"
+      },
+      "nutrient_mgmt": {
+        "en": "1/3rd adult NPK dose",
+        "ta": "முதிர்ந்த மர அளவில் 1/3 பங்கு"
+      },
+      "weed_mgmt": {
+        "en": "Keep 1.5 m basin clean",
+        "ta": "பாத்தி சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch Rhinoceros beetle & termites",
+        "ta": "காண்டாமிருக வண்டு & கறையான்"
+      },
+      "disease_monitoring": {
+        "en": "Watch bud rot in monsoon",
+        "ta": "மழையில் குருத்தழுகல்"
+      },
+      "precautions": {
+        "en": "Avoid water stagnation in pit",
+        "ta": "குழியில் நீர் தேங்கக் கூடாது"
+      },
+      "expected_outcome": {
+        "en": ">95% palm survival",
+        "ta": "95% மேல் கன்று பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Years 2 – 3 (Juvenile)",
+      "stage": {
+        "en": "Trunk Formation & Intercropping",
+        "ta": "தூர் வளர்ச்சி & ஊடுபயிர்"
+      },
+      "expected_condition": {
+        "en": "Rapid frond expansion",
+        "ta": "ஓலைகள் விரிதல்"
+      },
+      "activities": {
+        "en": "Widen basin to 1.8 m; grow banana/pulses/groundnut in interspaces.",
+        "ta": "பாத்தியை 1.8 மீ அகலப்படுத்தல்; வாழை/பயறு ஊடுபயிர்."
+      },
+      "irrigation": {
+        "en": "Drip 40–60 L/palm/day",
+        "ta": "சொட்டுநீர் 40–60 லி/மரம்/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "2/3rd adult NPK dose + FYM",
+        "ta": "2/3 பங்கு NPK + தொழுஉரம்"
+      },
+      "weed_mgmt": {
+        "en": "Husk burial in trenches",
+        "ta": "மட்டை புதைத்தல்"
+      },
+      "pest_monitoring": {
+        "en": "Rhinoceros beetle hook + Oryctes trap",
+        "ta": "காண்டாமிருக வண்டு பொறி"
+      },
+      "disease_monitoring": {
+        "en": "Watch leaf rot",
+        "ta": "இலை அழுகல்"
+      },
+      "precautions": {
+        "en": "Never injure bole/trunk",
+        "ta": "மரத்தில் காயம் வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Thick trunk base",
+        "ta": "தடிமனான அடிமரம்"
+      }
+    },
+    {
+      "day_range": "Years 4 – 6 (Pre-bearing / First Bearing)",
+      "stage": {
+        "en": "Spathe Emergence",
+        "ta": "பாளை வெளிவருதல்"
+      },
+      "expected_condition": {
+        "en": "First inflorescences",
+        "ta": "முதல் பாளைகள்"
+      },
+      "activities": {
+        "en": "Apply full adult dose + Boron (50 g Borax/palm) + Coconut Tonic.",
+        "ta": "முழு உர அளவு + போராக்ஸ் 50 கிராம் + தென்னை டானிக்."
+      },
+      "irrigation": {
+        "en": "60–80 L/palm/day via drip",
+        "ta": "சொட்டுநீர் 60–80 லி/மரம்/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "Full adult dose (560:320:1200 g NPK)",
+        "ta": "முழு உரம்"
+      },
+      "weed_mgmt": {
+        "en": "Cover crop (Calopogonium/Mimosa)",
+        "ta": "மூடு பயிர்"
+      },
+      "pest_monitoring": {
+        "en": "Watch Red Palm Weevil & Rugose Whitefly",
+        "ta": "சிவப்புக் கூன்வண்டு & வெள்ளை ஈ"
+      },
+      "disease_monitoring": {
+        "en": "Watch Basal Stem Rot (Thanjavur Wilt)",
+        "ta": "தஞ்சாவூர் வாடல் கண்காணிப்பு"
+      },
+      "precautions": {
+        "en": "Avoid deep ploughing near trunk (spreads wilt)",
+        "ta": "மரத்தருகே ஆழ உழவு வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Early steady nut set",
+        "ta": "சீரான காய்ப்பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Year 7+ (Monsoon: Jun–Nov)",
+      "stage": {
+        "en": "Adult Productive Stage – Monsoon",
+        "ta": "முதிர்ந்த பருவம் – மழைக்காலம்"
+      },
+      "expected_condition": {
+        "en": "Continuous bunch bearing",
+        "ta": "தொடர் குலை காய்ப்பு"
+      },
+      "activities": {
+        "en": "Apply 50 kg FYM + 1st split NPK + micronutrients in 1.8 m basin.",
+        "ta": "ஜூன்–ஜூலையில் 50 கிலோ தொழுஉரம் + 1வது NPK."
+      },
+      "irrigation": {
+        "en": "Reduce/pause during heavy rain",
+        "ta": "மழையில் பாசனம் குறைப்பு"
+      },
+      "nutrient_mgmt": {
+        "en": "50% adult NPK + 50 kg FYM + 50 g Borax + 500 g MgSO4",
+        "ta": "50% NPK + தொழுஉரம் + போரான் + MgSO4"
+      },
+      "weed_mgmt": {
+        "en": "Green manure (sunnhemp) in basin",
+        "ta": "பாத்தியில் சணப்பை வளர்த்து மடக்குதல்"
+      },
+      "pest_monitoring": {
+        "en": "Rhinoceros pheromone trap (1/ha); black-headed caterpillar watch",
+        "ta": "வண்டு இனக்கவர்ச்சிப் பொறி"
+      },
+      "disease_monitoring": {
+        "en": "Crown cleaning & bud rot watch",
+        "ta": "குருத்தழுகல் கண்காணிப்பு"
+      },
+      "precautions": {
+        "en": "Ensure drainage in heavy clay",
+        "ta": "களிமண்ணில் வடிகால்"
+      },
+      "expected_outcome": {
+        "en": "Healthy nutrient uptake",
+        "ta": "நல்ல சத்து உறிஞ்சுதல்"
+      }
+    },
+    {
+      "day_range": "Year 7+ (Dry Season: Dec–May)",
+      "stage": {
+        "en": "Adult Productive Stage – Summer",
+        "ta": "முதிர்ந்த பருவம் – கோடை"
+      },
+      "expected_condition": {
+        "en": "Peak nut development",
+        "ta": "காய் வளர்ச்சி"
+      },
+      "activities": {
+        "en": "2nd split NPK (Dec–Jan); maintain drip + husk mulch; harvest every 45–60d.",
+        "ta": "டிச–ஜன 2வது NPK; சொட்டுநீர்; 45–60 நாளில் அறுவடை."
+      },
+      "irrigation": {
+        "en": "CRITICAL: 60–100 L/palm/day (drip) in summer",
+        "ta": "கோடையில் 60–100 லி/மரம்/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "Remaining 50% NPK + TNAU Coconut Tonic root feeding",
+        "ta": "மீதமுள்ள 50% NPK + வேர் மூலம் டானிக்"
+      },
+      "weed_mgmt": {
+        "en": "Mulch with coir pith/fronds",
+        "ta": "தென்னை நார்க்கழிவு மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Watch Eriophyid Mite & Rugose Spiralling Whitefly",
+        "ta": "சிலந்திப் பூச்சி & சுருள் வெள்ளை ஈ"
+      },
+      "disease_monitoring": {
+        "en": "Watch Thanjavur wilt (oozing)",
+        "ta": "தஞ்சாவூர் வாடல்"
+      },
+      "precautions": {
+        "en": "Never let palms suffer summer drought (causes button shedding)",
+        "ta": "வறட்சியில் குரும்பை உதிரும்"
+      },
+      "expected_outcome": {
+        "en": "100–150 nuts/palm/year",
+        "ta": "100–150 காய்/மரம்/ஆண்டு"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Dehusking, Copra & Value Addition",
+        "ta": "உரித்தல், கொப்பரை & மதிப்புக் கூட்டுதல்"
+      },
+      "expected_condition": {
+        "en": "Mature 11–12 month nuts",
+        "ta": "11–12 மாத முற்றிய காய்கள்"
+      },
+      "activities": {
+        "en": "Harvest 11–12 mo nuts (or 7 mo tender coconut); dry copra to <=6% moisture.",
+        "ta": "முற்றிய காய் / 7 மாத இளநீர் அறுவடை; கொப்பரை <=6% ஈரப்பதம்."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "pest_monitoring": {
+        "en": "Store copra in dry bags",
+        "ta": "உலர் பையில் கொப்பரை"
+      },
+      "disease_monitoring": {
+        "en": "Avoid mold on copra",
+        "ta": "பூஞ்சாணம் தவிர்ப்பு"
+      },
+      "precautions": {
+        "en": "Do not drop tender nuts from height",
+        "ta": "இளநீரை உயரத்திலிருந்து போடாதீர்கள்"
+      },
+      "expected_outcome": {
+        "en": "High-oil copra & tender nuts",
+        "ta": "தரமான கொப்பரை & இளநீர்"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Adult palm needs 60–100 L/day via drip in summer; burying coconut husks in trenches around basin conserves monsoon moisture.",
+    "ta": "கோடையில் 60–100 லி/மரம்/நாள் சொட்டுநீர்; பாத்தியில் தேங்காய் மட்டை புதைத்தால் ஈரம் காக்கும்."
+  },
+  "fertilizer_notes": {
+    "en": "TNAU Adult Palm dose: 50 kg FYM + 560 g N : 320 g P2O5 : 1,200 g K2O + 50 g Borax + 500 g MgSO4 per palm/year in 2 splits (Jun–Jul & Dec–Jan).",
+    "ta": "TNAU முதிர்ந்த மரம்: 50 கிலோ தொழுஉரம் + 560:320:1,200 கிராம் N:P2O5:K2O + 50 கி போராக்ஸ் + 500 கி MgSO4/மரம்/ஆண்டு (2 பிரிவுகள்)."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Monsoon (Jun–Jul)",
+        "ta": "மழைக்காலம் (ஜூன்–ஜூலை)"
+      },
+      "nutrient": {
+        "en": "50 kg FYM + 50% NPK + Borax + MgSO4",
+        "ta": "தொழுஉரம் + 50% NPK + போரான் + MgSO4"
+      },
+      "quantity": {
+        "en": "280:160:600 g NPK + 50 g Borax/palm",
+        "ta": "280:160:600 கி NPK/மரம்"
+      },
+      "method": {
+        "en": "1.8 m circular basin + incorporate",
+        "ta": "1.8 மீ வட்டப் பாத்தியில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR-CPCRI"
+    },
+    {
+      "stage": {
+        "en": "Winter (Dec–Jan)",
+        "ta": "குளிர்காலம் (டிச–ஜன)"
+      },
+      "nutrient": {
+        "en": "Remaining 50% NPK",
+        "ta": "மீதமுள்ள 50% NPK"
+      },
+      "quantity": {
+        "en": "280:160:600 g NPK/palm",
+        "ta": "280:160:600 கி NPK/மரம்"
+      },
+      "method": {
+        "en": "Basin + irrigate",
+        "ta": "பாத்தியில் இட்டுப் பாசனம்"
+      },
+      "source": "TNAU / ICAR-CPCRI"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Grow green manure (sunnhemp) in basins and incorporate; coir pith mulching.",
+    "ta": "பாத்திகளில் சணப்பை வளர்த்து மடக்கி உழவும்; நார்க்கழிவு மூடாக்கு."
+  },
+  "pests": [
+    {
+      "name_en": "Rhinoceros Beetle",
+      "name_ta": "காண்டாமிருக வண்டு",
+      "scientific_name": "Oryctes rhinoceros",
+      "affected_parts": {
+        "en": "Crown / unopened fronds",
+        "ta": "குருத்து ஓலை"
+      },
+      "symptoms": {
+        "en": "V-shaped geometric cuts on emerging fronds.",
+        "ta": "விரியும் ஓலைகளில் V-வடிவ வெட்டு."
+      },
+      "favourable_conditions": {
+        "en": "Uncovered FYM/compost pits",
+        "ta": "திறந்த எருக்குழி"
+      },
+      "risk_stage": {
+        "en": "Year-round",
+        "ta": "ஆண்டு முழுவதும்"
+      },
+      "prevention": {
+        "en": "Treat manure pits with Metarhizium; hook beetles; Rhinobug pheromone trap (1/ha).",
+        "ta": "எருக்குழியில் மெட்டாரைசியம்; இனக்கவர்ச்சிப் பொறி."
+      },
+      "management": {
+        "en": "Fill leaf axils with neem cake + sand (1:2).",
+        "ta": "குருத்து இடுக்கில் வேப்பம் புண்ணாக்கு + மணல்."
+      }
+    },
+    {
+      "name_en": "Red Palm Weevil",
+      "name_ta": "சிவப்புக் கூன்வண்டு",
+      "scientific_name": "Rhynchophorus ferrugineus",
+      "affected_parts": {
+        "en": "Trunk & crown",
+        "ta": "மரத் தண்டு & குருத்து"
+      },
+      "symptoms": {
+        "en": "Yellowing inner fronds, chewed fibres & brown ooze from trunk holes; fatal if untreated.",
+        "ta": "மரத்தில் துளை, பழுப்பு திரவம் & குருத்து சாய்தல்."
+      },
+      "favourable_conditions": {
+        "en": "Trunk wounds",
+        "ta": "மரத்தில் காயம்"
+      },
+      "risk_stage": {
+        "en": "3–15 yrs",
+        "ta": "3–15 ஆண்டுகள்"
+      },
+      "prevention": {
+        "en": "Avoid trunk cuts; Ferrolure pheromone traps (1/ha).",
+        "ta": "காயம் தவிர்ப்பு; பெரோலியூர் பொறி."
+      },
+      "management": {
+        "en": "Plug holes & consult AO for root/stem treatment.",
+        "ta": "உடனே AO ஆலோசனை பெறவும்."
+      }
+    },
+    {
+      "name_en": "Rugose Spiralling Whitefly",
+      "name_ta": "சுருள் வெள்ளை ஈ",
+      "scientific_name": "Aleurodicus rugioperculatus",
+      "affected_parts": {
+        "en": "Leaf underside",
+        "ta": "ஓலை அடிப்பகுதி"
+      },
+      "symptoms": {
+        "en": "White spiral egg rings & heavy black sooty mold.",
+        "ta": "வெள்ளைச் சுருள் & கரும்பூஞ்சாணம்."
+      },
+      "favourable_conditions": {
+        "en": "Dry warm weather",
+        "ta": "வறண்ட வெப்பம்"
+      },
+      "risk_stage": {
+        "en": "All ages",
+        "ta": "அனைத்து வயது"
+      },
+      "prevention": {
+        "en": "Conserve Encarsia guadeloupae parasitoid; DO NOT spray chemical pesticides!",
+        "ta": "ரசாயனம் தெளிக்காதீர்கள்; என்கார்சியா ஒட்டுண்ணியைக் காக்கவும்!"
+      },
+      "management": {
+        "en": "Water jet wash + yellow sticky traps + release Encarsia.",
+        "ta": "நீர் பீய்ச்சி அடித்தல் + மஞ்சள் ஒட்டுப்பொறி."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Basal Stem Rot (Thanjavur Wilt)",
+      "name_ta": "தஞ்சாவூர் வாடல் (அடித்தண்டு அழுகல்)",
+      "causal_organism": "Ganoderma lucidum",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Reddish-brown bleeding at trunk base, drooping outer fronds, brackets at base.",
+        "ta": "அடிமரத்தில் சிவப்புப் பிசின் வடிதல் & ஓலைத் தொங்கல்."
+      },
+      "favourable_conditions": {
+        "en": "Summer drought & flood-spreading",
+        "ta": "வறட்சி & வெள்ளம்"
+      },
+      "prevention": {
+        "en": "5 kg neem cake + Trichoderma viride/palm/yr; isolate trench around infected palm.",
+        "ta": "5 கிலோ வேப்பம் புண்ணாக்கு + டிரைக்கோடெர்மா; தனிமைப்படுத்தும் அகழி."
+      },
+      "management": {
+        "en": "Remove dead palms with stump; consult TNAU/AO.",
+        "ta": "மரத்தை வேரோடு அகற்றி AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Bud Rot",
+      "name_ta": "குருத்தழுகல்",
+      "causal_organism": "Phytophthora palmivora",
+      "disease_type": {
+        "en": "Oomycete",
+        "ta": "பூஞ்சாண வகை"
+      },
+      "symptoms": {
+        "en": "Paling & rotting of central spindle leaf with foul smell.",
+        "ta": "நடுக்குருத்து அழுகி துர்நாற்றம்."
+      },
+      "favourable_conditions": {
+        "en": "Monsoon heavy rain",
+        "ta": "கனமழை"
+      },
+      "prevention": {
+        "en": "Crown cleaning before monsoon.",
+        "ta": "மழைக்கு முன் குருத்துச் சுத்தம்."
+      },
+      "management": {
+        "en": "Consult AO immediately at early stage.",
+        "ta": "உடனே AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Stem Bleeding",
+      "name_ta": "தண்டு ஒழுகல்",
+      "causal_organism": "Thielaviopsis paradoxa",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Dark reddish-brown fluid oozing from trunk cracks.",
+        "ta": "தண்டு வெடிப்பில் கரும்பழுப்புத் திரவம்."
+      },
+      "favourable_conditions": {
+        "en": "Water stress / wounds",
+        "ta": "நீர் அழுத்தம்"
+      },
+      "prevention": {
+        "en": "Balanced K + organic matter.",
+        "ta": "பொட்டாஷ் & தொழுஉரம்."
+      },
+      "management": {
+        "en": "Chisel affected tissue & apply Trichoderma paste.",
+        "ta": "பாதிக்கப்பட்ட பகுதியைச் சீவி டிரைக்கோடெர்மா பசை."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Coconut.",
+        "ta": "தேங்காய் பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Bury coconut husks in trenches to buffer drought; avoid chemical sprays for Rugose Whitefly (kills Encarsia).",
+    "ta": "வறட்சியைத் தாங்க மட்டை புதைக்கவும்; சுருள் வெள்ளை ஈக்கு ரசாயனம் தெளிக்காதீர்கள்."
+  },
+  "organic_cultivation": {
+    "en": "50 kg FYM + green manuring + coir pith + Trichoderma + neem cake + Encarsia biocontrol.",
+    "ta": "50 கிலோ தொழுஉரம் + சணப்பை + தென்னை நார்க்கழிவு + டிரைக்கோடெர்மா + என்கார்சியா."
+  },
+  "intercultural_operations": {
+    "en": "Crown cleaning, husk burial, root feeding of Coconut Tonic, intercropping (cocoa/banana/turmeric).",
+    "ta": "குருத்துச் சுத்தம், மட்டை புதைப்பு, டானிக் வேர் ஊட்டம், ஊடுபயிர்."
+  },
+  "harvesting": {
+    "en": "Harvest every 45–60 days (11–12 month nuts for copra/culinary; 7 month nuts for tender coconut).",
+    "ta": "45–60 நாட்களுக்கு ஒருமுறை அறுவடை (இளநீர் 7 மாதம்; தேங்காய் 11–12 மாதம்)."
+  },
+  "post_harvest": {
+    "en": "Dehusk, dry copra in solar/kiln dryer to <=6% moisture, store in dry ventilated bags.",
+    "ta": "உரித்து கொப்பரையை <=6% ஈரப்பதத்திற்குக் காய வைத்துச் சேமிக்கவும்."
+  },
+  "yield_economics": {
+    "en": "Tall: 80–100 nuts/palm/yr; Hybrids: 120–150 nuts/palm/yr (14,000–25,000 nuts/ha/yr).",
+    "ta": "நெட்டை: 80–100 காய்/மரம்; ஒட்டு: 120–150 காய்/மரம்/ஆண்டு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Spraying pesticides for Rugose Whitefly",
+        "ta": "சுருள் வெள்ளை ஈக்கு ரசாயனம் தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Panic over black sooty mold",
+        "ta": "கரும்பூஞ்சாணப் பயம்"
+      },
+      "crop_impact": {
+        "en": "Kills Encarsia natural enemy & worsens outbreak",
+        "ta": "என்கார்சியா ஒட்டுண்ணி அழிந்து பூச்சி பெருகும்"
+      },
+      "prevention": {
+        "en": "Never spray chemicals on tall palms",
+        "ta": "ரசாயனம் தவிர்க்கவும்"
+      },
+      "correct_practice": {
+        "en": "Use water jet, yellow sticky traps & Encarsia",
+        "ta": "நீர் பீய்ச்சி + மஞ்சள் ஒட்டுப்பொறி + என்கார்சியா"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Delayed harvesting after full maturity",
+        "ta": "முதிர்ந்த பின் அறுவடையைத் தாமதித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Waiting for labor/harvester",
+        "ta": "ஆள்/இயந்திரம் தாமதம்"
+      },
+      "crop_impact": {
+        "en": "Grain shattering, bird loss & rain damage",
+        "ta": "மணி உதிர்தல் & மழைச் சேதம்"
+      },
+      "prevention": {
+        "en": "Book harvester early",
+        "ta": "முன்கூட்டியே ஏற்பாடு"
+      },
+      "correct_practice": {
+        "en": "Harvest promptly at physiological maturity",
+        "ta": "முதிர்ந்தவுடன் உடனே அறுவடை"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Coconut?",
+        "ta": "தேங்காய் விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Plant seedlings in Jun–Jul or Oct–Dec monsoon.",
+        "ta": "ஜூன்–ஜூலை அல்லது அக்–டிசம்பர் பருவமழை."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Coconut seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு தேங்காய் விதை தேவை?"
+      },
+      "answer": {
+        "en": "70 palms/acre (175 palms/ha at 7.5×7.5 m).",
+        "ta": "ஏக்கருக்கு 70 மரம் (எக்டருக்கு 175 மரம்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Coconut?",
+        "ta": "தேங்காய் பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Drip 60–100 L/palm/day in summer; pause in heavy rain.",
+        "ta": "கோடையில் 60–100 லி/மரம்/நாள் சொட்டுநீர்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Coconut?",
+        "ta": "தேங்காய் பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "50 kg FYM + 560:320:1200 g NPK + 50 g Borax + 500 g MgSO4/palm/yr in 2 splits.",
+        "ta": "50 கி தொழுஉரம் + 560:320:1200 கி NPK + போரான் + MgSO4 (2 பிரிவு)."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Coconut?",
+        "ta": "தேங்காய் பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Coconut leaves turning yellow?",
+        "ta": "தேங்காய் இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Coconut?",
+        "ta": "தேங்காய் பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Manure pit Metarhizium, pheromone traps (Rhinoceros/RPW), neem cake + sand in axils.",
+        "ta": "எருக்குழியில் மெட்டாரைசியம், இனக்கவர்ச்சிப் பொறி & வேப்பம் புண்ணாக்கு."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Coconut?",
+        "ta": "தேங்காய் அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "Every 45–60 days (7 mo tender coconut; 11–12 mo mature nut).",
+        "ta": "45–60 நாளுக்கு ஒருமுறை (இளநீர் 7 மாதம்; தேங்காய் 12 மாதம்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Coconut be stored?",
+        "ta": "அறுவடை செய்த தேங்காய் தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Dry copra to <=6% moisture; store whole nuts in cool dry shade.",
+        "ta": "கொப்பரையை <=6% ஈரப்பதத்திற்குக் காய வைத்துச் சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Coconut?",
+        "ta": "தேங்காய் பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "80–150 nuts/palm/year depending on variety and care.",
+        "ta": "மரத்திற்கு 80–150 காய்கள்/ஆண்டு."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do immature buttons shed in coconut?",
+        "ta": "தென்னையில் குரும்பை ஏன் உதிர்கிறது?"
+      },
+      "answer": {
+        "en": "Summer drought, Boron/Potash deficiency, or Eriophyid mite. Maintain drip + apply 50 g Borax + 1.2 kg K2O/palm/yr.",
+        "ta": "வறட்சி, போரான்/பொட்டாஷ் குறைபாடு அல்லது சிலந்தி. சொட்டுநீர் + போரான்/பொட்டாஷ் இடவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How to control Rugose Spiralling Whitefly?",
+        "ta": "சுருள் வெள்ளை ஈயை எப்படிக் கட்டுப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Do NOT spray insecticides! Use water jets, yellow sticky traps, and conserve Encarsia parasitoids.",
+        "ta": "ரசாயனம் தெளிக்காதீர்கள்! நீர் பீய்ச்சி அடித்தல் & என்கார்சியா ஒட்டுண்ணி பாதுகாப்பு."
+      }
+    },
+    {
+      "question": {
+        "en": "How to prevent Thanjavur Wilt?",
+        "ta": "தஞ்சாவூர் வாடலை எப்படிக் தடுப்பது?"
+      },
+      "answer": {
+        "en": "Apply 5 kg neem cake + Trichoderma/palm/yr, avoid deep ploughing, and dig isolation trenches around sick palms.",
+        "ta": "5 கிலோ வேப்பம் புண்ணாக்கு + டிரைக்கோடெர்மா; ஆழ உழவு தவிர்க்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What intercrops suit coconut?",
+        "ta": "தென்னையில் என்ன ஊடுபயிர் இடலாம்?"
+      },
+      "answer": {
+        "en": "Banana, cocoa, nutmeg, turmeric, pepper (on trunk), or fodder grass.",
+        "ta": "வாழை, கோக்கோ, மஞ்சள், மிளகு அல்லது தீவனப் புல்."
+      }
+    },
+    {
+      "question": {
+        "en": "How to spot Rhinoceros Beetle?",
+        "ta": "காண்டாமிருக வண்டு தாக்குதலை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "V-shaped cuts on newly opened fronds; hook out beetles and treat manure pits with Metarhizium.",
+        "ta": "விரியும் ஓலையில் V-வடிவ வெட்டு."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Coconut (Cocos nucifera)",
+      "ta": "தேங்காய் / தென்னை"
+    },
+    "Type / வகை": {
+      "en": "Perennial (Bears Yr 4–7+)",
+      "ta": "பல்லாண்டுப் பயிர்"
+    },
+    "Spacing / இடைவெளி": {
+      "en": "7.5×7.5 m (175 palms/ha)",
+      "ta": "7.5×7.5 மீ (175 மரம்/எக்)"
+    },
+    "Fertilizer (Adult)": {
+      "en": "50 kg FYM + 560:320:1200 g NPK/palm/yr",
+      "ta": "50 கி தொழுஉரம் + 560:320:1200 கி NPK/மரம்"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "80–150 nuts/palm/yr",
+      "ta": "80–150 காய்/மரம்/ஆண்டு"
+    }
+  },
+  "checklist": [
+    {
+      "en": "1×1×1 m pits with FYM + coir pith",
+      "ta": "குழியில் தொழுஉரம் + நார்க்கழிவு"
+    },
+    {
+      "en": "9–12 mo certified vigorous seedlings",
+      "ta": "9–12 மாத தரமான கன்று"
+    },
+    {
+      "en": "Summer drip 60–100 L/palm/day",
+      "ta": "கோடையில் 60–100 லி சொட்டுநீர்"
+    },
+    {
+      "en": "2-split NPK + Borax + MgSO4",
+      "ta": "2 பிரிவு NPK + போரான் + MgSO4"
+    },
+    {
+      "en": "Pheromone traps for beetles/weevil",
+      "ta": "வண்டு இனக்கவர்ச்சிப் பொறி"
+    },
+    {
+      "en": "5 kg neem cake + Trichoderma/yr",
+      "ta": "வேப்பம் புண்ணாக்கு + டிரைக்கோடெர்மா"
+    },
+    {
+      "en": "No chemical spray for Rugose Whitefly",
+      "ta": "சுருள் வெள்ளை ஈக்கு ரசாயனம் வேண்டாம்"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - CPCRI (Kasaragod)",
+      "title": "Coconut Production & IPM Technology",
+      "url": "https://cpcri.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "Coconut Development Board / TNAU",
+      "title": "Coconut Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

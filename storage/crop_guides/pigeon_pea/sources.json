@@ -1,0 +1,15 @@
+{
+  "cropId": "pigeon_pea",
+  "images": {
+    "cover": {
+      "local_path": "images/pigeon_pea_cover.jpg",
+      "title": "File:Maturing pigeon pea (Cajanus cajan) seed pods on plant, India (2025-03-11).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Maturing_pigeon_pea_(Cajanus_cajan)_seed_pods_on_plant,_India_(2025-03-11).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Gautam Kumar Maurya",
+      "size_bytes": 131633,
+      "verified_real_photo": true
+    }
+  },
+  "collectedAt": "2026-12-25"
+}

@@ -1,0 +1,15 @@
+{
+  "cropId": "onion",
+  "images": {
+    "cover": {
+      "local_path": "images/onion_cover.jpg",
+      "title": "File:Onion cells without any staining.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Onion_cells_without_any_staining.jpg",
+      "license": "CC BY 2.0",
+      "author": "kaibara87",
+      "size_bytes": 25076,
+      "verified_real_photo": true
+    }
+  },
+  "collectedAt": "2026-12-25"
+}

@@ -1,0 +1,15 @@
+{
+  "cropId": "black_gram",
+  "images": {
+    "cover": {
+      "local_path": "images/black_gram_cover.jpg",
+      "title": "File:Mashah (Sanskrit- माषः) (4663952174).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mashah_(Sanskrit-_माषः)_(4663952174).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Dinesh Valke from Thane, India",
+      "size_bytes": 61693,
+      "verified_real_photo": true
+    }
+  },
+  "collectedAt": "2026-12-25"
+}

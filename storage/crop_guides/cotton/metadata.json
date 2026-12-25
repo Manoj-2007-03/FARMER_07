@@ -1,0 +1,69 @@
+{
+  "cropId": "cotton",
+  "name": {
+    "en": "Cotton",
+    "ta": "பருத்தி"
+  },
+  "scientificName": "Gossypium hirsutum",
+  "botanicalFamily": "Malvaceae",
+  "aliases": [
+    "cotton",
+    "paruthi",
+    "kapas",
+    "பருத்தி"
+  ],
+  "tanglishAliases": [
+    "paruthi",
+    "cotton",
+    "kapas"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/cotton/cotton_en.pdf",
+      "fileSize": 1509010,
+      "pages": 9,
+      "sha256": "bf20176fd7fc36dc2e6e830f4fc01fc24b450a8a5791d9c58ca84e39a21209fa",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/cotton/cotton_ta.pdf",
+      "fileSize": 1544263,
+      "pages": 9,
+      "sha256": "a6356d82bd5db19cd5c8764143adcd3f7679e332969517a38d482be3a89a8d42",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": true,
+  "references": [
+    {
+      "source": "ICAR - CICR (Nagpur)",
+      "title": "Cotton Production & Pink Bollworm IPM",
+      "url": "https://cicr.org.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Cotton Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

@@ -1,0 +1,24 @@
+{
+  "cropId": "mango",
+  "images": {
+    "cover": {
+      "local_path": "images/mango_cover.jpg",
+      "title": "File:Mango fruits on a tree 01.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mango_fruits_on_a_tree_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "daSupremo",
+      "size_bytes": 56103,
+      "verified_real_photo": true
+    },
+    "detail": {
+      "local_path": "images/mango_detail.jpg",
+      "title": "File:Fresh mango fruits.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fresh_mango_fruits.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ainomugisha Brendah",
+      "size_bytes": 36447,
+      "verified_real_photo": true
+    }
+  },
+  "collectedAt": "2026-12-25"
+}

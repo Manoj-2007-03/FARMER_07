@@ -1,0 +1,480 @@
+{
+  "crop_id": "tomato",
+  "name_en": "Tomato",
+  "name_ta": "தக்காளி",
+  "scientific_name": "Solanum lycopersicum",
+  "botanical_family": "Solanaceae",
+  "category": {
+    "en": "Vegetables (Solanaceous Fruit Vegetable)",
+    "ta": "காய்கறிகள் (சொலனேசியே குடும்பப் பழக் காய்கறி)"
+  },
+  "regional_names": {
+    "en": "Thakkali (Tamil), Tamatar (Hindi), Tomato (English), Tamata (Telugu), Chappara Badanekayi (Kannada)",
+    "ta": "தக்காளி (தமிழ்), டமாட்டர் (இந்தி), டொமேட்டோ (ஆங்கிலம்), டமாட்டா (தெலுங்கு)"
+  },
+  "aliases": ["tomato", "tomoto", "tometo", "thakkali", "thakali", "தக்காளி", "தக்காலி"],
+  "tanglish_aliases": ["thakkali", "thakali", "thakkali pazham", "nattu thakkali", "hybrid thakkali"],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Transplanting (DAT) 25–28 day-old healthy seedlings into the main field (Nursery period: 25–28 days prior to Day 1).",
+    "ta": "நாள் 1 என்பது 25–28 நாட்கள் வயதுடைய ஆரோக்கியமான நாற்றுகளைப் பிரதான வயலில் நடவு செய்யும் நாளைக் குறிக்கும் (நாற்றங்கால் காலம்: நடவுக்கு முன் 25–28 நாட்கள்)."
+  },
+  "introduction": {
+    "en": "Tomato (Solanum lycopersicum) is one of India's most important commercial and nutritional vegetable crops. Rich in Vitamin C, lycopene, potassium, and antioxidants, it is consumed fresh and processed into puree, paste, and ketchup.\n- Major Producing States: Madhya Pradesh, Andhra Pradesh, Karnataka, Tamil Nadu, Gujarat, Odisha, Maharashtra.\n- Major TN Districts: Krishnagiri, Dharmapuri, Salem, Dindigul, Coimbatore, Theni, Madurai.\n- Crop Duration: 110–135 days total (25–28 days nursery + 85–110 days main field); Annual herbaceous crop.",
+    "ta": "தக்காளி (Solanum lycopersicum) இந்தியாவின் மிக முக்கியமான வணிக மற்றும் ஊட்டச்சத்து மிக்க காய்கறிப் பயிராகும். வைட்டமின் C, லைகோபீன் (Lycopene), பொட்டாசியம் மற்றும் ஆன்டி-ஆக்ஸிடன்ட்கள் நிறைந்தது.\n- முக்கிய உற்பத்தி மாநிலங்கள்: மத்தியப் பிரதேசம், ஆந்திரப் பிரதேசம், கர்நாடகா, தமிழ்நாடு, குஜராத், ஒடிசா, மகாராஷ்டிரா.\n- தமிழ்நாட்டின் முக்கிய மாவட்டங்கள்: கிருஷ்ணகிரி, தர்மபுரி, சேலம், திண்டுக்கல், கோயம்புத்தூர், தேனி, மதுரை.\n- பயிர் காலம்: மொத்தம் 110–135 நாட்கள் (நாற்றங்கால் 25–28 நாட்கள் + பிரதான வயல் 85–110 நாட்கள்); ஓராண்டுப் பயிர்."
+  },
+  "climate": {
+    "en": "- Ideal Growing Temperature: 20–28°C (day) and 15–20°C (night) for optimal fruit set and lycopene pigment development.\n- Germination Temperature: 20–26°C.\n- Rainfall & Humidity: 600–1,000 mm well-distributed; moderate humidity (60–70%).\n- Sunlight & Altitude: Full sunlight (6–8 hrs/day); grown from sea level up to 1,500 m.\n- Climate Limitations: Temperatures >35°C cause pollen sterility and flower drop; <10°C or frost halts growth; excessive rain/high humidity triggers Early/Late Blight and fruit cracking.",
+    "ta": "- உகந்த வளர்ச்சி வெப்பநிலை: பகலில் 20–28°C மற்றும் இரவில் 15–20°C இருப்பது காய்ப்பிடிப்புக்கும் சிவப்பு நிறம் (Lycopene) உருவாகவும் சிறந்தது.\n- விதை முளைப்பு வெப்பநிலை: 20–26°C.\n- மழையளவு & ஈரப்பதம்: 600–1,000 மி.மீ; மிதமான காற்றின் ஈரப்பதம் (60–70%).\n- சூரிய ஒளி & உயரம்: முழு சூரிய ஒளி (நாளொன்றுக்கு 6–8 மணி நேரம்); கடல் மட்டத்திலிருந்து 1,500 மீ வரை பயிரிடலாம்.\n- தட்பவெப்பப் பாதிப்புகள்: 35°C-க்கு மேல் வெப்பம் சென்றால் மகரந்தம் மலடாகி பூ உதிரும்; 10°C-க்குக் கீழ் அல்லது உறைபனி வளர்ச்சியை நிறுத்தும்; அதிக மழை மற்றும் ஈரப்பதம் இலைக்கருகல் மற்றும் காய் வெடிப்பை ஏற்படுத்தும்."
+  },
+  "soil": {
+    "en": "- Suitable Soils: Well-drained sandy loam, red loam, and medium black soils rich in organic matter.\n- Ideal Soil pH: 6.0 – 7.0 (slightly acidic to neutral).\n- Depth & Drainage: Minimum 30–45 cm well-drained root zone; strictly avoid waterlogging.\n- Soil Testing: Collect representative soil samples (0–15 cm depth) before planting for Soil Health Card NPK & micronutrient analysis.\n- Unsuitable Soils: Heavy stiff clay with poor drainage, saline (EC >2.5 dS/m), or sodic soils. Apply gypsum/organic matter for mild alkalinity per soil test.",
+    "ta": "- ஏற்ற மண் வகைகள்: நல்ல வடிகால் வசதியுள்ள மணல் கலந்த செம்மண், செம்மண் மற்றும் கரிசல் கலந்த இருமண் நிலம்.\n- உகந்த மண் கார-அமில நிலை (pH): 6.0 – 7.0.\n- மண் ஆழம் & வடிகால்: குறைந்தது 30–45 செ.மீ ஆழமும் சிறந்த வடிகால் வசதியும் அவசியம்; நீர் தேங்கக் கூடாது.\n- மண் பரிசோதனை: நடவுக்கு முன் 0–15 செ.மீ ஆழத்திலிருந்து மண் மாதிரி எடுத்து மண் வள அட்டை (Soil Health Card) மூலம் N, P, K மற்றும் நுண்ணூட்டச் சத்துக்களைச் சோதிக்கவும்.\n- தவிர்க்க வேண்டிய மண்: நீர் தேங்கும் களிமண், உவர் மண் (EC >2.5 dS/m) மற்றும் களர் மண். லேசான களர் நிலத்தில் மண் பரிசோதனைப்படி ஜிப்சம் மற்றும் தொழுஉரம் இடவும்."
+  },
+  "varieties": [
+    {
+      "name": "PKM 1",
+      "type": {"en": "Open Pollinated (Determinate)", "ta": "ரகம் (குத்து ரகம்)"},
+      "duration_days": "135 days",
+      "regions": {"en": "Tamil Nadu (Periyakulam & Plains)", "ta": "தமிழ்நாடு (பெரியகுளம் & சமவெளி)"},
+      "season": {"en": "Jun–Jul, Nov–Dec", "ta": "ஜூன்–ஜூலை, நவ–டிச"},
+      "yield_potential": {"en": "30–35 t/ha", "ta": "30–35 டன்/எக்டர்"},
+      "features": {"en": "Flat-round fruits, good transport quality, mutant selection from Annanji.", "ta": "தட்டை-உருண்டை பழங்கள், போக்குவரத்துக்கு ஏற்றது."}
+    },
+    {
+      "name": "CO 3 (Marutham)",
+      "type": {"en": "Open Pollinated (Determinate)", "ta": "ரகம் (குத்து ரகம்)"},
+      "duration_days": "100–105 days",
+      "regions": {"en": "Tamil Nadu (Irrigated plains)", "ta": "தமிழ்நாடு (பாசன சமவெளி)"},
+      "season": {"en": "Year-round (best Jun–Sep, Nov–Feb)", "ta": "ஆண்டு முழுவதும்"},
+      "yield_potential": {"en": "40 t/ha", "ta": "40 டன்/எக்டர்"},
+      "features": {"en": "Cluster bearing, suitable for close spacing.", "ta": "கொத்தாகக் காய்க்கும், நெருக்க நடவுக்கு ஏற்றது."}
+    },
+    {
+      "name": "TNAU Tomato Hybrid CO 3",
+      "type": {"en": "F1 Hybrid", "ta": "F1 வீரிய ஒட்டு"},
+      "duration_days": "135–140 days",
+      "regions": {"en": "Tamil Nadu", "ta": "தமிழ்நாடு"},
+      "season": {"en": "Jun–Jul, Nov–Dec", "ta": "ஜூன்–ஜூலை, நவ–டிச"},
+      "yield_potential": {"en": "90–96 t/ha", "ta": "90–96 டன்/எக்டர்"},
+      "features": {"en": "High yield, firm round fruits, tolerant to ToLCV under good vector control.", "ta": "அதிக மகசூல், உறுதியான பழங்கள்."}
+    },
+    {
+      "name": "Arka Rakshak (IIHR)",
+      "type": {"en": "F1 Hybrid (Triple Disease Resistant)", "ta": "F1 வீரிய ஒட்டு (மும்மடங்கு நோய் எதிர்ப்பு)"},
+      "duration_days": "140 days",
+      "regions": {"en": "Karnataka, TN, AP, Pan-India", "ta": "கர்நாடகா, தமிழ்நாடு, ஆந்திரா, இந்தியா முழுவதும்"},
+      "season": {"en": "Kharif & Rabi", "ta": "கரீப் & ரபி"},
+      "yield_potential": {"en": "75–100 t/ha (with staking)", "ta": "75–100 டன்/எக்டர் (பந்தல்/குச்சி)"},
+      "features": {"en": "Resistant to ToLCV, Bacterial Wilt, and Early Blight; firm deep-red fruits.", "ta": "இலைச்சுருட்டு வைரஸ், பாக்டீரியா வாடல் மற்றும் முன்பருவ இலைக்கருகல் எதிர்ப்புத் திறன்."}
+    },
+    {
+      "name": "Pusa Ruby",
+      "type": {"en": "Open Pollinated", "ta": "ரகம்"},
+      "duration_days": "110–120 days",
+      "regions": {"en": "North & Central India", "ta": "வட & மத்திய இந்தியா"},
+      "season": {"en": "Autumn-Winter & Spring-Summer", "ta": "குளிர்காலம் & கோடை"},
+      "yield_potential": {"en": "30–35 t/ha", "ta": "30–35 டன்/எக்டர்"},
+      "features": {"en": "Early maturing, uniform ripening, good for table & processing.", "ta": "விரைவில் அறுவடை, சீரான பழுப்பு."}
+    }
+  ],
+  "seasons": {
+    "en": "- Tamil Nadu: May–June (Kharif/Adi), November–December (Rabi/Karthigai), and January–February (Summer/Thai) with shade/drip.\n- North India: Autumn-Winter (transplanted Aug–Sep) and Spring-Summer (transplanted Jan–Feb).\n- Risks of Early/Delayed Sowing: Planting in peak summer (>38°C) causes severe blossom drop and whitefly/ToLCV surge; planting in heavy monsoon increases Bacterial Wilt and Late Blight.",
+    "ta": "- தமிழ்நாடு: மே–ஜூன் (ஆடிப் பட்டம்), நவம்பர்–டிசம்பர் (கார்த்திகைப் பட்டம்), மற்றும் ஜனவரி–பிப்ரவரி (தைப் பட்டம் - சொட்டுநீர் பாசனம் சிறந்தது).\n- வட இந்தியா: ஆகஸ்ட்–செப்டம்பர் மற்றும் ஜனவரி–பிப்ரவரி.\n- முன்பிந்தி/தாமத நடவு அபாயங்கள்: கடும் வெயிலில் (>38°C) பூ உதிர்தல் மற்றும் வெள்ளை ஈ (ToLCV) அதிகரிக்கும்; கனமழைக் காலத்தில் வாடல் மற்றும் கருகல் நோய் அதிகரிக்கும்."
+  },
+  "land_preparation": {
+    "en": "1. Remove previous Solanaceous crop residues to break pest/disease cycles.\n2. Plough 2–3 times to fine tilth; incorporate 25 t/ha well-decomposed FYM/compost during last ploughing.\n3. Form ridges and furrows at 60 cm spacing (for varieties) or raised beds (90–120 cm wide) for drip irrigation + plastic/organic mulch.\n4. Provide proper perimeter drainage channels.\n5. Apply basal NPK + biofertilizers (Azospirillum 2 kg/ha + Phosphobacteria 2 kg/ha mixed in 50 kg FYM) before transplanting.",
+    "ta": "1. முந்தைய தக்காளி/கத்தரி/மிளகாய் பயிர் கழிவுகளை முழுமையாக அகற்றவும்.\n2. நிலத்தை 2–3 முறை நன்கு உழவு செய்து, கடைசி உழவில் எக்டருக்கு 25 டன் நன்கு மக்கிய தொழுஉரம் இடவும்.\n3. ரகங்களுக்கு 60 செ.மீ இடைவெளியில் பார்கள் அமைக்கவும்; சொட்டுநீர் பாசனம் எனில் 90–120 செ.மீ அகல மேட்டுப்பாத்திகள் அமைக்கவும்.\n4. வயலைச் சுற்றி மழைநீர் வடிகால் வாய்க்கால்கள் அமைக்கவும்.\n5. நடவுக்கு முன் அடியுரம் மற்றும் உயிர் உரங்கள் (அசோஸ்பைரில்லம் 2 கிலோ + பாஸ்போபாக்டீரியா 2 கிலோ/எக்டர்) இடவும்."
+  },
+  "seed_selection": {
+    "en": "- Certified Seed: Procure from TNAU, IIHR, NSC, or state seed corporations with >=75% germination.\n- Seed Rate: Open-pollinated varieties: 300–400 g/ha (120–160 g/acre). F1 Hybrids: 100–150 g/ha (40–60 g/acre).\n- Seed Treatment: Treat seeds with Trichoderma viride (4 g/kg) or Pseudomonas fluorescens (10 g/kg) 24 hrs before sowing to prevent damping-off. Never mix chemical fungicides with bio-agents simultaneously.",
+    "ta": "- சான்றளிக்கப்பட்ட விதை: TNAU, IIHR அல்லது அரசு விதை மையங்களில் >=75% முளைப்புத்திறன் கொண்ட விதைகளைப் பெறவும்.\n- விதை அளவு: சாதாரண ரகங்கள் 300–400 கிராம்/எக்டர் (120–160 கிராம்/ஏக்கர்). வீரிய ஒட்டு ரகங்கள் 100–150 கிராம்/எக்டர் (40–60 கிராம்/ஏக்கர்).\n- விதை நேர்த்தி: நாற்றழுகல் நோயைத் தடுக்க விதைப்பதற்கு 24 மணி முன் டிரைக்கோடெர்மா விரிடி (4 கிராம்/கிலோ) அல்லது சூடோமோனாஸ் (10 கிராம்/கிலோ) கொண்டு நேர்த்தி செய்யவும்."
+  },
+  "nursery_management": {
+    "en": "- Pro-tray Nursery (Recommended): Use 98-cell pro-trays filled with sterilized coco-peat + vermicompost (3:1) enriched with Trichoderma/Pseudomonas inside an insect-proof 40-mesh nylon net house to prevent whitefly/ToLCV.\n- Raised Bed Nursery: 100 sq.m bed per ha, solarized soil, drenched with copper oxychloride only if damping-off appears.\n- Watering & Hardening: Light rose-can watering daily; withhold water slightly 3–4 days before transplanting (at 25–28 days, 4–5 true leaf stage, 12–15 cm height) for hardening.",
+    "ta": "- குழித்தட்டு நாற்றங்கால் (பரிந்துரைக்கப்பட்டது): 98 குழி கொண்ட தட்டுகளில் கிருமி நீக்கம் செய்யப்பட்ட தென்னை நார்க்கழிவு + மண்புழு உரம் (3:1) நிரப்பி, வெள்ளை ஈ மற்றும் வைரஸ் தாக்குதலைத் தடுக்க 40-மெஷ் பூச்சி வலைப் பந்தலுக்குள் வளர்க்கவும்.\n- மேட்டுப்பாத்தி நாற்றங்கால்: எக்டருக்கு 100 ச.மீ அளவில் தயாரிக்கவும்.\n- நீர் & கடினப்படுத்துதல்: தினமும் பூவாளியால் லேசாக நீர் தெளிக்கவும்; நடவுக்கு 3–4 நாட்களுக்கு முன் நீரைச் சற்று குறைத்து நாற்றுகளைக் கடினப்படுத்தவும் (25–28 நாள், 4–5 உண்மை இலைப் பருவம்)."
+  },
+  "sowing_transplanting": {
+    "en": "- Transplanting Age: 25–28 days old healthy, stocky seedlings.\n- Spacing: Varieties: 60 × 45 cm (~37,000 plants/ha). Hybrids (staked): 90 × 45 cm or 75 × 60 cm (~22,000–24,700 plants/ha).\n- Method: Transplant in late afternoon/evening; dip roots in Pseudomonas fluorescens solution (10 g/L) before planting. Irrigate immediately.\n- Gap Filling: Replace dead seedlings within 5–7 DAT.",
+    "ta": "- நடவுப் பருவம்: 25–28 நாட்கள் வயதுடைய ஆரோக்கியமான நாற்றுகள்.\n- இடைவெளி: சாதாரண ரகங்கள் 60 × 45 செ.மீ (~37,000 செடிகள்/எக்டர்). வீரிய ஒட்டு ரகங்கள் (குச்சி நடவு) 90 × 45 செ.மீ அல்லது 75 × 60 செ.மீ (~22,000–24,700 செடிகள்/எக்டர்).\n- நடவு முறை: மாலை வேளையில் நடவு செய்யவும்; நடவுக்கு முன் வேர்களை சூடோமோனாஸ் (10 கிராம்/லி) கரைசலில் நனைத்து நடவும். உடனே உயிர்த் தண்ணீர் பாய்ச்சவும்.\n- இடைநடவு: நடவு செய்த 5–7 நாட்களுக்குள் காய்ந்த நாற்றுகளை மாற்றவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Pre-planting (-30 to -1 d)",
+      "stage": {"en": "Land & Nursery Prep", "ta": "நிலம் & நாற்றங்கால் தயாரிப்பு"},
+      "expected_condition": {"en": "Fine tilth field; 25–28d seedlings ready", "ta": "பதமான நிலம்; 25–28 நாள் நாற்றுகள் தயார்"},
+      "activities": {"en": "Soil test, deep plough, apply 25 t/ha FYM, form ridges/beds, install drip & mulch.", "ta": "மண் பரிசோதனை, உழவு, 25 டன் தொழுஉரம், பார்கள்/மேட்டுப்பாத்தி, சொட்டுநீர் அமைத்தல்."},
+      "irrigation": {"en": "Pre-wet beds 1 day before transplanting", "ta": "நடவுக்கு 1 நாள் முன் பாத்திகளை நனைக்கவும்"},
+      "nutrient_mgmt": {"en": "Basal P, K + 25–50% N + biofertilizers", "ta": "அடியுரம் P, K + 25–50% N + உயிர் உரங்கள்"},
+      "weed_mgmt": {"en": "Clear perennial weeds before bed formation", "ta": "பலபருவக் களைகளை முழுமையாக அகற்றவும்"},
+      "pest_monitoring": {"en": "Install yellow sticky traps (12/ha) in nursery & field", "ta": "மஞ்சள் ஒட்டுப்பொறி (12/எக்டர்) அமைக்கவும்"},
+      "disease_monitoring": {"en": "Seed & root dip with Trichoderma/Pseudomonas", "ta": "டிரைக்கோடெர்மா / சூடோமோனாஸ் நேர்த்தி"},
+      "precautions": {"en": "Avoid planting after other Solanaceous crops", "ta": "கத்தரி/மிளகாய்க்குப் பின் உடனே நட வேண்டாம்"},
+      "expected_outcome": {"en": "Weed-free, fertile beds ready for Day 1", "ta": "களை இல்லாத வளமான பாத்திகள் தயார்"}
+    },
+    {
+      "day_range": "Day 1 (DAT 1)",
+      "stage": {"en": "Transplanting", "ta": "நாற்று நடவு"},
+      "expected_condition": {"en": "Seedlings upright in moist root zone", "ta": "ஈரப்பதமான மண்ணில் நாற்றுகள் நிமிர்ந்து நிற்றல்"},
+      "activities": {"en": "Transplant in evening at 60×45 cm (OP) or 90×45 cm (Hybrid).", "ta": "மாலை நேரத்தில் உரிய இடைவெளியில் நடவு செய்தல்."},
+      "irrigation": {"en": "Light life irrigation immediately after planting", "ta": "நடவு செய்தவுடன் லேசான உயிர்த் தண்ணீர்"},
+      "nutrient_mgmt": {"en": "Ensure basal nutrients are well incorporated", "ta": "அடியுரம் வேருக்கு அருகில் சீராக இருத்தல்"},
+      "weed_mgmt": {"en": "Check mulch edges if mulched", "ta": "மூடாக்கு விளிம்புகளைச் சரிபார்க்கவும்"},
+      "pest_monitoring": {"en": "Watch for cutworms & leaf miners", "ta": "வெட்டுப்புழு, இலைத்துளைப்பான் கண்காணிப்பு"},
+      "disease_monitoring": {"en": "Avoid stem burial too deep to prevent collar rot", "ta": "தண்டு ஆழமாகப் புதையாமல் நடவும்"},
+      "precautions": {"en": "Never transplant in hot midday sun", "ta": "உச்சி வெயிலில் நடவு செய்யக் கூடாது"},
+      "expected_outcome": {"en": ">95% seedling survival", "ta": "95% மேல் நாற்றுப் பிடிப்பு"}
+    },
+    {
+      "day_range": "Days 3 – 15 DAT",
+      "stage": {"en": "Establishment & Gap Filling", "ta": "வேர் பிடித்தல் & இடைநடவு"},
+      "expected_condition": {"en": "New roots & fresh green leaves emerging", "ta": "புதிய வேர் மற்றும் துளிர் இலைகள்"},
+      "activities": {"en": "Gap filling at 5–7 DAT; check drip emitters.", "ta": "5–7 நாளில் இடைநடவு; சொட்டுநீர் குழாய் சரிபார்ப்பு."},
+      "irrigation": {"en": "Light irrigation every 3–4 days (surface) or daily 30–45 min (drip)", "ta": "3–4 நாட்களுக்கு ஒருமுறை (அ) தினசரி சொட்டுநீர்"},
+      "nutrient_mgmt": {"en": "Humic/organic booster optional; no heavy N yet", "ta": "அதிக யூரியா இப்போதே இட வேண்டாம்"},
+      "weed_mgmt": {"en": "Manual weeding around plant base if needed", "ta": "தேவைப்பட்டால் செடியைச் சுற்றி கைக்களை"},
+      "pest_monitoring": {"en": "Scout for Whitefly & Thrips (vector for ToLCV/TSWV)", "ta": "வெள்ளை ஈ, இலைப்பேன் கண்காணிப்பு"},
+      "disease_monitoring": {"en": "Rogue out any viral/wilted seedlings immediately", "ta": "வைரஸ் அறிகுறி செடிகளை உடனே அகற்றவும்"},
+      "precautions": {"en": "Do not waterlog young root zone", "ta": "வேர்ப் பகுதியில் நீர் தேங்க விடாதீர்கள்"},
+      "expected_outcome": {"en": "Uniform plant stand established", "ta": "சீரான பயிர் எண்ணிக்கை"}
+    },
+    {
+      "day_range": "Days 16 – 35 DAT",
+      "stage": {"en": "Vegetative Growth & Staking", "ta": "வளர்ச்சிப் பருவம் & குச்சி ஊன்றுதல்"},
+      "expected_condition": {"en": "Rapid branching, 30–50 cm height", "ta": "கிளைகள் பிரிதல், 30–50 செ.மீ உயரம்"},
+      "activities": {"en": "Weeding, earthing-up (30 DAT), staking/trellising for hybrids, remove lower side suckers below first fork.", "ta": "களை எடுத்தல், மண் அணைத்தல் (30 நாள்), குச்சி ஊன்றுதல், கீழ்க் கிளை கவாத்து."},
+      "irrigation": {"en": "Every 5–7 days (surface) or 60–80% PE via drip", "ta": "5–7 நாட்களுக்கு ஒருமுறை / சொட்டுநீர்"},
+      "nutrient_mgmt": {"en": "Top dress 1st split N + K (or fertigation schedule); Boron/Zn spray if deficient", "ta": "மேலுரம் N + K (30ம் நாள்); தேவைப்பட்டால் போரான்/துத்தநாகம்"},
+      "weed_mgmt": {"en": "Critical weed-free period (15–45 DAT): 1st & 2nd weeding", "ta": "களை இல்லா முக்கியக் காலம் (15–45 நாட்கள்)"},
+      "pest_monitoring": {"en": "Neem oil 3% / NSKE 5% for sucking pests; pheromone traps for Helicoverpa (5/ha)", "ta": "வேப்ப எண்ணெய் 3%; காய்ப்புழு இனக்கவர்ச்சிப் பொறி"},
+      "disease_monitoring": {"en": "Watch Early Blight on lower leaves", "ta": "கீழ் இலைகளில் முன்பருவக் கருகல் கண்காணிப்பு"},
+      "precautions": {"en": "Keep staking strings loose enough not to girdle stems", "ta": "கயிறு தண்டை அழுத்தாதவாறு கட்டவும்"},
+      "expected_outcome": {"en": "Vigorous canopy & strong main stems", "ta": "வலுவான தண்டு மற்றும் கிளை வளர்ச்சி"}
+    },
+    {
+      "day_range": "Days 36 – 55 DAT",
+      "stage": {"en": "Flowering & Fruit Set", "ta": "பூக்கும் & பிஞ்சுப் பருவம்"},
+      "expected_condition": {"en": "Yellow flower clusters & early fruit set", "ta": "மஞ்சள் பூங்கொத்துகள் & பிஞ்சு பிடித்தல்"},
+      "activities": {"en": "Tie plants to stakes, gentle flower shaking in morning if protected, apply micronutrient foliar spray.", "ta": "செடிகளைக் குச்சியுடன் கட்டுதல், நுண்ணூட்டச் சத்து தெளிப்பு."},
+      "irrigation": {"en": "CRITICAL STAGE: Maintain uniform moisture; avoid drought or flooding", "ta": "மிக முக்கிய நீர்ப்பாசன நிலை: சீரான ஈரப்பதம் அவசியம்"},
+      "nutrient_mgmt": {"en": "2nd split N + K; foliar Calcium/Boron (0.2% Borax) if flowers drop", "ta": "2வது மேலுரம் N + K; பூ உதிர்ந்தால் போரான் தெளிப்பு"},
+      "weed_mgmt": {"en": "Light hand pulling of late weeds", "ta": "மீதமுள்ள களைகளைக் கையால் அகற்றவும்"},
+      "pest_monitoring": {"en": "Check flower buds for Fruit Borer eggs & Pinworm (Tuta absoluta)", "ta": "காய்ப்புழு முட்டை, துளைப்பான் கண்காணிப்பு"},
+      "disease_monitoring": {"en": "Monitor Powdery Mildew & Leaf Curl", "ta": "சாம்பல் நோய் & இலைச்சுருட்டு கண்காணிப்பு"},
+      "precautions": {"en": "Avoid spraying harsh pesticides during peak bee/pollinator hours", "ta": "மகரந்தச் சேர்க்கை நேரத்தில் ரசாயனம் தெளிக்க வேண்டாம்"},
+      "expected_outcome": {"en": "High fruit set per cluster", "ta": "கொத்துகளில் அதிக பிஞ்சு பிடிப்பு"}
+    },
+    {
+      "day_range": "Days 56 – 80 DAT",
+      "stage": {"en": "Fruit Development & Sizing", "ta": "காய் வளர்ச்சிப் பருவம்"},
+      "expected_condition": {"en": "Green fruits expanding rapidly", "ta": "பச்சைக் காய்கள் வேகமாகப் பெருத்தல்"},
+      "activities": {"en": "Support heavy fruit trusses, remove diseased bottom leaves touching soil.", "ta": "கனமான பழக் கொத்துகளுக்கு ஆதரவு, மண்ணைத் தொடும் நோயுற்ற இலை நீக்கம்."},
+      "irrigation": {"en": "Consistent moisture to prevent Blossom End Rot & fruit cracking", "ta": "அடி அழுகல் & காய் வெடிப்பைத் தடுக்க சீரான நீர்"},
+      "nutrient_mgmt": {"en": "Higher Potash (K) & Calcium for fruit firmness and weight", "ta": "பழ உறுதி மற்றும் எடைக்கு பொட்டாஷ் (K) & கால்சியம்"},
+      "weed_mgmt": {"en": "Canopy shades weeds; keep furrows clear", "ta": "பார் வாய்க்கால்களைச் சுத்தமாக வைக்கவும்"},
+      "pest_monitoring": {"en": "Inspect green fruits for borer holes; install bird perches", "ta": "காய்ப்புழு துளைகள் கண்காணிப்பு; பறவை இருக்கை"},
+      "disease_monitoring": {"en": "Watch Late Blight & Bacterial Spot during rain/dew", "ta": "பின்பருவக் கருகல் மற்றும் பாக்டீரியா புள்ளி கண்காணிப்பு"},
+      "precautions": {"en": "Observe Pre-Harvest Interval (PHI) strictly for any spray", "ta": "பூச்சிக்கொல்லி தெளித்தால் PHI காத்திருப்பு காலம் கட்டாயம்"},
+      "expected_outcome": {"en": "Uniform, blemish-free green fruits", "ta": "சீரான, தரமான பச்சைக் காய்கள்"}
+    },
+    {
+      "day_range": "Days 81 – 130 DAT",
+      "stage": {"en": "Maturity & Multiple Harvesting", "ta": "முதிர்ச்சி & தொடர் அறுவடை"},
+      "expected_condition": {"en": "Breaker, pink, and red ripe stages", "ta": "பழுப்பு, இளஞ்சிவப்பு மற்றும் சிவப்பு நிலை"},
+      "activities": {"en": "Pick fruits every 3–4 days in cool morning hours based on market distance.", "ta": "சந்தை தூரத்திற்கு ஏற்ப 3–4 நாட்களுக்கு ஒருமுறை காலை நேரத்தில் அறுவடை."},
+      "irrigation": {"en": "Reduce slightly just before picking to improve TSS & shelf life", "ta": "அறுவடைக்கு முன் நீரைச் சற்று குறைக்கவும்"},
+      "nutrient_mgmt": {"en": "Light K fertigation only for long-duration hybrids", "ta": "நீண்ட கால ரகங்களுக்கு மட்டும் லேசான பொட்டாஷ்"},
+      "weed_mgmt": {"en": "Sanitation: remove rotted fruits from field", "ta": "அழுகிய பழங்களை வயலிலிருந்து அகற்றவும்"},
+      "pest_monitoring": {"en": "Monitor fruit borer & fruit fly", "ta": "காய்ப்புழு மற்றும் பழ ஈ கண்காணிப்பு"},
+      "disease_monitoring": {"en": "Watch Anthracnose & Buckeye rot on lower fruits", "ta": "ஆந்த்ராக்னோஸ் மற்றும் பழ அழுகல் கண்காணிப்பு"},
+      "precautions": {"en": "Do not harvest within pesticide PHI; handle gently in crates", "ta": "PHI காலத்திற்குள் அறுவடை செய்யாதீர்கள்; பிளாஸ்டிக் கிரேட்களில் சேகரிக்கவும்"},
+      "expected_outcome": {"en": "High marketable Grade-A yield", "ta": "அதிகபட்ச ஏ-கிரேடு சந்தை மகசூல்"}
+    }
+  ],
+  "irrigation": {
+    "en": "- First Irrigation: Immediately after transplanting (life irrigation), followed by a light irrigation 3–4 DAT.\n- Frequency: Surface furrow irrigation every 5–7 days in winter, 4–5 days in summer depending on soil. Drip irrigation: daily or alternate days supplying 60–80% Pan Evaporation.\n- Critical Stages: Root establishment (1–10 DAT), Flowering, Fruit set, and Fruit enlargement.\n- Overwatering Symptoms: Yellowing, root rot, Bacterial Wilt flare-up, cracked fruits.\n- Underwatering Symptoms: Blossom drop, small fruits, Blossom End Rot (calcium uptake failure).",
+    "ta": "- முதல் பாசனம்: நடவு செய்தவுடன் உயிர்த் தண்ணீர், தொடர்ந்து 3–4 ஆம் நாளில் லேசான பாசனம்.\n- இடைவெளி: வாய்க்கால் பாசனம் குளிர்காலத்தில் 5–7 நாட்களுக்கும், கோடையில் 4–5 நாட்களுக்கும் ஒருமுறை. சொட்டுநீர்: தினமும் அல்லது ஒருநாள் விட்டு ஒருநாள்.\n- முக்கிய நிலைகள்: வேர் பிடிக்கும் பருவம், பூக்கும் பருவம், பிஞ்சு மற்றும் காய் பெருக்கும் பருவம்.\n- அதிக நீர் அறிகுறி: இலை மஞ்சளாதல், வேர் அழுகல், காய் வெடிப்பு.\n- நீர் பற்றாக்குறை அறிகுறி: பூ உதிர்தல், சிறு காய், பழத்தின் அடிப்பகுதி அழுகல் (Blossom End Rot)."
+  },
+  "fertilizer_notes": {
+    "en": "Always base final quantities on Soil Health Card results. Note the distinction between elemental nutrients (N, P, K) and oxide forms (N, P2O5, K2O). TNAU recommended dose for varieties: 75:100:50 kg N:P2O5:K2O/ha; for F1 Hybrids: 200:250:250 kg N:P2O5:K2O/ha (under fertigation/intensive management).",
+    "ta": "மண் வள அட்டை (Soil Health Card) பரிசோதனைப்படியே இறுதி உர அளவை நிர்ணயிக்கவும். TNAU பரிந்துரைப்படி சாதாரண ரகங்களுக்கு 75:100:50 கிலோ N:P2O5:K2O/எக்டர்; வீரிய ஒட்டு ரகங்களுக்கு 200:250:250 கிலோ N:P2O5:K2O/எக்டர் இட வேண்டும்."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {"en": "Basal (Before Planting)", "ta": "அடியுரம் (நடவுக்கு முன்)"},
+      "nutrient": {"en": "FYM + Biofertilizers + N:P2O5:K2O", "ta": "தொழுஉரம் + உயிர் உரம் + N:P2O5:K2O"},
+      "quantity": {"en": "25 t/ha FYM + 50% N, 100% P2O5, 50% K2O (OP: 37.5:100:25 kg/ha)", "ta": "25 டன்/எக்டர் தொழுஉரம் + 50% N, 100% P2O5, 50% K2O"},
+      "method": {"en": "Incorporate into ridges/beds", "ta": "பார்கள் / பாத்திகளில் மண்ணுடன் கலக்கவும்"},
+      "source": "TNAU Agritech Portal"
+    },
+    {
+      "stage": {"en": "Top Dressing 1 (30 DAT)", "ta": "மேலுரம் 1 (30ம் நாள்)"},
+      "nutrient": {"en": "Nitrogen + Potash (or 19:19:19 fertigation)", "ta": "தழைச்சத்து + சாம்பல்சத்து"},
+      "quantity": {"en": "Remaining 50% N + 50% K2O (OP: 37.5:0:25 kg/ha)", "ta": "மீதமுள்ள 50% N + 50% K2O"},
+      "method": {"en": "Band placement + earthing-up & irrigation", "ta": "செடியைச் சுற்றி இட்டு மண் அணைத்துப் பாசனம்"},
+      "source": "TNAU Agritech Portal"
+    },
+    {
+      "stage": {"en": "Flowering & Fruit Set (40–60 DAT)", "ta": "பூக்கும் & பிஞ்சுப் பருவம்"},
+      "nutrient": {"en": "Boron & Zinc (if deficient)", "ta": "போரான் & துத்தநாகம் (குறைபாடு இருந்தால்)"},
+      "quantity": {"en": "Borax 0.2% + ZnSO4 0.5% foliar spray", "ta": "போராக்ஸ் 0.2% + ஜிங்க் சல்பேட் 0.5% இலை வழி தெளிப்பு"},
+      "method": {"en": "Foliar spray during cool morning/evening", "ta": "காலை அல்லது மாலை வேளையில் தெளிக்கவும்"},
+      "source": "TNAU / IIHR"
+    },
+    {
+      "stage": {"en": "Hybrid Fertigation (10–120 DAT)", "ta": "வீரிய ஒட்டு சொட்டுநீர் உரம்"},
+      "nutrient": {"en": "Water-soluble N:P2O5:K2O", "ta": "நீரில் கரையும் N:P2O5:K2O"},
+      "quantity": {"en": "Total 200:250:250 kg/ha split every 3 days", "ta": "மொத்தம் 200:250:250 கிலோ/எக்டர் 3 நாட்களுக்கு ஒருமுறை பிரித்து"},
+      "method": {"en": "Venturi / fertigation tank", "ta": "சொட்டுநீர் வென்சுரி மூலம்"},
+      "source": "TNAU Precision Farming"
+    }
+  ],
+  "weed_management": {
+    "en": "- Common Weeds: Cyperus rotundus (Nutgrass), Cynodon dactylon, Amaranthus spp., Parthenium.\n- Critical Period: First 15–45 DAT.\n- Integrated Control: Black/silver plastic mulch or paddy-straw mulch suppresses 80%+ weeds; hand weeding at 20 & 40 DAT + earthing-up at 30 DAT. Consult AO before using any pre-emergence herbicide.",
+    "ta": "- முக்கிய களைகள்: கோரைப் புல், அறுகம்புல், கீரை வகைக் களைகள், பார்த்தீனியம்.\n- முக்கியக் காலம்: நடவு செய்த முதல் 15–45 நாட்கள்.\n- ஒருங்கிணைந்த களை மேலாண்மை: கறுப்பு-வெள்ளி பிளாஸ்டிக் மூடாக்கு அல்லது வைக்கோல் மூடாக்கு 80% களைகளைத் தடுக்கும்; 20 மற்றும் 40ஆம் நாளில் கைக்களை மற்றும் 30ஆம் நாளில் மண் அணைத்தல்."
+  },
+  "pests": [
+    {
+      "name_en": "Tomato Fruit Borer",
+      "name_ta": "தக்காளி காய்ப்புழு",
+      "scientific_name": "Helicoverpa armigera",
+      "affected_parts": {"en": "Flowers, green & ripe fruits", "ta": "பூக்கள், பிஞ்சு மற்றும் பழங்கள்"},
+      "symptoms": {"en": "Circular boreholes on fruits with caterpillar head inside and frass outside.", "ta": "பழங்களில் வட்டமான துளைகள், புழு உள்ளே சென்று சேதப்படுத்தும்."},
+      "favourable_conditions": {"en": "Warm dry weather during flowering/fruiting", "ta": "பூக்கும் மற்றும் காய்க்கும் பருவத்தில் வெப்பமான சூழல்"},
+      "risk_stage": {"en": "Flowering to Harvest (35–120 DAT)", "ta": "பூக்கும் பருவம் முதல் அறுவடை வரை"},
+      "prevention": {"en": "Marigold trap crop (1 row per 16 tomato rows); pheromone traps 12/ha; bird perches 20/ha.", "ta": "செண்டுமல்லி ஊடுபயிர் (16 வரிசைக்கு 1 வரிசை); இனக்கவர்ச்சிப் பொறி 12/எக்டர்."},
+      "management": {"en": "Hand-pick bored fruits; spray HaNPV 250 LE/ha or Bacillus thuringiensis (Bt) or NSKE 5%. For severe ETL (>1 larva/plant), consult AO for CIB&RC-approved selective larvicide.", "ta": "சேதமடைந்த பழங்களை அகற்றவும்; HaNPV அல்லது Bt அல்லது வேப்பங்கொட்டைச் சாறு 5% தெளிக்கவும்."}
+    },
+    {
+      "name_en": "Whitefly (ToLCV Vector)",
+      "name_ta": "வெள்ளை ஈ",
+      "scientific_name": "Bemisia tabaci",
+      "affected_parts": {"en": "Underside of young leaves", "ta": "இளம் இலைகளின் அடிப்பகுதி"},
+      "symptoms": {"en": "Sucking sap, yellowing, sooty mold, and transmission of Tomato Leaf Curl Virus (ToLCV).", "ta": "சாறு உறிஞ்சுதல், இலை மஞ்சளாதல் மற்றும் இலைச்சுருட்டு வைரஸ் பரப்புதல்."},
+      "favourable_conditions": {"en": "Hot dry weather", "ta": "வெப்பமான வறண்ட வானிலை"},
+      "risk_stage": {"en": "Nursery to 60 DAT", "ta": "நாற்றங்கால் முதல் 60 நாள் வரை"},
+      "prevention": {"en": "40-mesh net nursery; silver-black reflective mulch; yellow sticky traps 12/ha.", "ta": "40-மெஷ் வலை நாற்றங்கால்; வெள்ளி மூடாக்கு; மஞ்சள் ஒட்டுப்பொறி."},
+      "management": {"en": "Neem oil 3% or fish oil rosin soap; rogue ToLCV plants early; consult AO for registered systemic options if population exceeds threshold.", "ta": "வேப்ப எண்ணெய் 3% தெளிக்கவும்; வைரஸ் தாக்கிய செடிகளை உடனே பிடுங்கி அழிக்கவும்."}
+    },
+    {
+      "name_en": "South American Tomato Pinworm",
+      "name_ta": "தக்காளி இலைத்துளைப்பான் / பின்வோர்ம்",
+      "scientific_name": "Tuta absoluta",
+      "affected_parts": {"en": "Leaves, stems, and fruits", "ta": "இலைகள், தண்டு மற்றும் பழங்கள்"},
+      "symptoms": {"en": "Irregular blotch mines on leaves and pin-sized entry holes near fruit calyx.", "ta": "இலைகளில் அகன்ற வெண்ணிறப் புள்ளி சுரங்கங்கள் மற்றும் பழக் காம்பருகே ஊசித் துளை."},
+      "favourable_conditions": {"en": "Protected & open warm conditions", "ta": "வெப்பமான சூழல் & பசுமைக்குடில்"},
+      "risk_stage": {"en": "Vegetative to Harvest", "ta": "வளர்ச்சி முதல் அறுவடை வரை"},
+      "prevention": {"en": "Tuta pheromone traps + water/light traps (25–40/ha); destroy infested debris.", "ta": "டுட்டா இனக்கவர்ச்சிப் பொறி (25–40/எக்டர்); பாதிக்கப்பட்ட இலைகளை அழித்தல்."},
+      "management": {"en": "Mass trapping + Azadirachtin 10000 ppm / Bt; consult KVK/AO for CIB&RC-approved rotation.", "ta": "பொறிகள் + வேப்பம் சார்ந்த மருந்து + Bt; தீவிர தாக்குதலுக்கு AO ஆலோசனை."}
+    },
+    {
+      "name_en": "Serpentine Leaf Miner",
+      "name_ta": "பாம்புப் புழு (இலைத்துளைப்பான்)",
+      "scientific_name": "Liriomyza trifolii",
+      "affected_parts": {"en": "Leaves", "ta": "இலைகள்"},
+      "symptoms": {"en": "White serpentine (snake-like) tunnels on leaf lamina.", "ta": "இலைகளில் பாம்பு போன்ற வெண்ணிறக் கோடுகள்."},
+      "favourable_conditions": {"en": "Warm dry spells", "ta": "வறண்ட வெப்பநிலை"},
+      "risk_stage": {"en": "Nursery & Vegetative", "ta": "நாற்றங்கால் & ஆரம்ப வளர்ச்சி"},
+      "prevention": {"en": "Remove mined cotyledons/lower leaves; yellow sticky traps.", "ta": "பாதிக்கப்பட்ட கீழ் இலைகளை நீக்குதல்; மஞ்சள் ஒட்டுப்பொறி."},
+      "management": {"en": "NSKE 5% or Neem oil 3% spray; conserve Diglyphus parasitoids.", "ta": "வேப்பங்கொட்டைச் சாறு 5% தெளிக்கவும்."}
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Early Blight",
+      "name_ta": "முன்பருவ இலைக்கருகல் நோய்",
+      "causal_organism": "Alternaria solani",
+      "disease_type": {"en": "Fungal", "ta": "பூஞ்சாண நோய்"},
+      "symptoms": {"en": "Dark brown spots with concentric target-board rings on older lower leaves; yellow halo.", "ta": "பழைய கீழ் இலைகளில் வட்ட வளையங்களுடன் கூடிய பழுப்புப் புள்ளிகள்."},
+      "favourable_conditions": {"en": "Warm humid weather (24–29°C) with dew/rain", "ta": "மிதமான வெப்பம் மற்றும் அதிக ஈரப்பதம்"},
+      "prevention": {"en": "Crop rotation (non-Solanaceous), staking, remove lower leaves touching soil.", "ta": "பயிர் சுழற்சி, குச்சி ஊன்றுதல், கீழ் இலை நீக்கம்."},
+      "management": {"en": "Preventive Trichoderma/Pseudomonas sprays; if severe, consult AO for registered Mancozeb/Azoxystrobin per label.", "ta": "டிரைக்கோடெர்மா/சூடோமோனாஸ் தெளிப்பு; தீவிர நிலையில் AO பரிந்துரைப்படி பூஞ்சாணக் கொல்லி."}
+    },
+    {
+      "name_en": "Late Blight",
+      "name_ta": "பின்பருவ இலைக்கருகல் நோய்",
+      "causal_organism": "Phytophthora infestans",
+      "disease_type": {"en": "Oomycete (Fungal-like)", "ta": "பூஞ்சாண வகை நோய்"},
+      "symptoms": {"en": "Water-soaked dark green/black lesions on leaves & stems; white cottony growth on underside in cool wet weather.", "ta": "இலை & தண்டில் நீர் கோர்த்த கருப்புப் புள்ளிகள்; ஈரப்பதத்தில் அடிப்பகுதியில் வெண் பூஞ்சாணம்."},
+      "favourable_conditions": {"en": "Cool wet weather (15–22°C, RH >90%)", "ta": "குளிர் மற்றும் அதிக மழை/பனி (>90% ஈரப்பதம்)"},
+      "prevention": {"en": "Good drainage, wider spacing, avoid overhead irrigation in evening.", "ta": "நல்ல வடிகால், மாலை நேரத் தெளிப்புப் பாசனம் தவிர்த்தல்."},
+      "management": {"en": "Immediate lab/AO confirmation as it spreads rapidly; apply registered protective/systemic fungicide per KVK guidance.", "ta": "மிக வேகமாகப் பரவும் என்பதால் உடனே AO-வை அணுகிப் பரிந்துரைக்கப்பட்ட மருந்து தெளிக்கவும்."}
+    },
+    {
+      "name_en": "Tomato Leaf Curl Virus (ToLCV)",
+      "name_ta": "தக்காளி இலைச்சுருட்டு வைரஸ்",
+      "causal_organism": "Begomovirus (transmitted by Whitefly)",
+      "disease_type": {"en": "Viral", "ta": "வைரஸ் நோய்"},
+      "symptoms": {"en": "Upward/downward leaf curling, puckering, yellowing margins, severe stunting, poor flowering.", "ta": "இலைகள் மேல்நோக்கிச் சுருண்டு, சுருக்கமாகி, செடி குட்டையாகுதல்."},
+      "favourable_conditions": {"en": "High whitefly population in dry hot weather", "ta": "வெயில் காலத்தில் வெள்ளை ஈ பெருக்கம்"},
+      "prevention": {"en": "Resistant hybrids (Arka Rakshak, etc.), 40-mesh nursery net, yellow sticky traps.", "ta": "எதிர்ப்பு ரகங்கள், வலை நாற்றங்கால், மஞ்சள் ஒட்டுப்பொறி."},
+      "management": {"en": "No chemical cure for virus; rogue and bury infected plants immediately; control whitefly vectors.", "ta": "வைரஸுக்கு மருந்து இல்லை; பாதிக்கப்பட்ட செடியை உடனே பிடுங்கி அழித்து வெள்ளை ஈயைக் கட்டுப்படுத்தவும்."}
+    },
+    {
+      "name_en": "Bacterial Wilt",
+      "name_ta": "பாக்டீரியா வாடல் நோய்",
+      "causal_organism": "Ralstonia solanacearum",
+      "disease_type": {"en": "Bacterial (Soil-borne)", "ta": "பாக்டீரியா நோய்"},
+      "symptoms": {"en": "Sudden green wilting of whole plant without yellowing; milky bacterial ooze when cut stem is placed in clear water.", "ta": "இலை மஞ்சளாகாமல் செடி திடீரென வாடுதல்; வெட்டிய தண்டை நீரில் வைத்தால் பால் போன்ற திரவம் வரும்."},
+      "favourable_conditions": {"en": "High soil moisture & warm temperature (>28°C)", "ta": "அதிக மண் ஈரப்பதம் & வெப்பம்"},
+      "prevention": {"en": "Wilt-resistant hybrids/grafting onto Solanum torvum rootstock; crop rotation with paddy/maize; Trichoderma + Pseudomonas.", "ta": "நோய் எதிர்ப்பு ரகம் / சுண்டைக்காய் ஒட்டு நாற்று; நெல்/மக்காச்சோளத்துடன் பயிர் சுழற்சி."},
+      "management": {"en": "Uproot & destroy wilted plants; avoid flood irrigation carrying bacteria from diseased to healthy rows; confirm via KVK ooze/lab test.", "ta": "பாதிக்கப்பட்ட செடிகளை அகற்றி, வாய்க்கால் நீர் மூலம் நோய் பரவாமல் தடுக்கவும்."}
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {"en": "Nitrogen (N)", "ta": "தழைச்சத்து (N)"},
+      "symptoms": {"en": "Uniform pale green to yellowing starting on older lower leaves; stunted thin stems.", "ta": "கீழ் பழைய இலைகள் சீராக மஞ்சளாதல்; மெலிந்த குட்டை வளர்ச்சி."},
+      "causes": {"en": "Leaching in sandy soil, insufficient basal/top N.", "ta": "மணல் நிலத்தில் சத்து வடிதல், குறைந்த உரம்."},
+      "verification": {"en": "Soil Health Card / leaf colour check (distinguish from wilt).", "ta": "மண் வள அட்டை பரிசோதனை."},
+      "corrective_action": {"en": "Apply recommended split N or 1% urea foliar spray.", "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1% யூரியா தெளிப்பு."}
+    },
+    {
+      "nutrient": {"en": "Phosphorus (P)", "ta": "மணிச்சத்து (P)"},
+      "symptoms": {"en": "Purplish discoloration on underside of older leaves and stems; delayed flowering.", "ta": "பழைய இலைகளின் அடிப்பகுதி ஊதா நிறமாக மாறுதல்; பூப்பது தாமதம்."},
+      "causes": {"en": "Cold soils, acidic/alkaline pH locking P.", "ta": "குளிர் மண், அதிக அமில/கார pH."},
+      "verification": {"en": "Soil test for available P.", "ta": "மண் பரிசோதனை."},
+      "corrective_action": {"en": "Basal SSP/DAP + Phosphobacteria; 2% DAP foliar spray if needed.", "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா; 2% டிஏபி தெளிப்பு."}
+    },
+    {
+      "nutrient": {"en": "Potassium (K)", "ta": "சாம்பல்சத்து (K)"},
+      "symptoms": {"en": "Scorching/browning along margins of older leaves; blotchy fruit ripening.", "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பழம் சீராகப் பழுக்காமல் இருத்தல்."},
+      "causes": {"en": "Light soils, high N without balanced K.", "ta": "மணல் நிலம், பொட்டாஷ் இன்றி யூரியா மட்டும் இடுதல்."},
+      "verification": {"en": "Soil test & tissue check.", "ta": "மண் & இலைப் பரிசோதனை."},
+      "corrective_action": {"en": "Apply MOP/SOP at recommended stage or 1% KNO3 spray.", "ta": "பரிந்துரை அளவு பொட்டாஷ் அல்லது 1% KNO3 தெளிப்பு."}
+    },
+    {
+      "nutrient": {"en": "Calcium (Ca)", "ta": "கால்சியம் (Ca)"},
+      "symptoms": {"en": "Blossom End Rot (dark sunken leathery patch at bottom of fruit).", "ta": "பழத்தின் அடிப்பகுதி கறுத்து உள்ளே அழுகுதல் (Blossom End Rot)."},
+      "causes": {"en": "Erratic watering/drought preventing Ca movement to fruits.", "ta": "சீரற்ற நீர்ப்பாசனம் மற்றும் மண் வறட்சி."},
+      "verification": {"en": "Check fruit bottom + soil moisture history.", "ta": "பழத்தின் அடிப்பகுதி & பாசன ஒழுங்கு சரிபார்ப்பு."},
+      "corrective_action": {"en": "Regular irrigation + foliar Calcium Nitrate (0.5%) during fruit set.", "ta": "சீரான பாசனம் + 0.5% கால்சியம் நைட்ரேட் தெளிப்பு."}
+    },
+    {
+      "nutrient": {"en": "Boron (B)", "ta": "போரான் (B)"},
+      "symptoms": {"en": "Brittle curled young leaves, flower drop, corky/cracked fruit shoulders.", "ta": "நுனி இலைகள் சுருண்டு முறிதல், பூ உதிர்தல், பழ வெடிப்பு."},
+      "causes": {"en": "Calcareous/high pH soils or drought.", "ta": "சுண்ணாம்பு மண் அல்லது வறட்சி."},
+      "verification": {"en": "Soil/leaf micronutrient test.", "ta": "நுண்ணூட்ட மண் பரிசோதனை."},
+      "corrective_action": {"en": "Foliar spray of Borax 0.2% (2 g/L) at flowering.", "ta": "பூக்கும் பருவத்தில் போராக்ஸ் 0.2% (2 கிராம்/லி) தெளிப்பு."}
+    },
+    {
+      "nutrient": {"en": "Zinc (Zn)", "ta": "துத்தநாகம் (Zn)"},
+      "symptoms": {"en": "Little leaf, short internodes, interveinal yellowing on young leaves.", "ta": "சிறிய இலைகள், குறுகிய கணு, நரம்புகளுக்கிடையே மஞ்சளாதல்."},
+      "causes": {"en": "High pH or excessive phosphorus application.", "ta": "அதிக pH அல்லது அதிக பாஸ்பரஸ்."},
+      "verification": {"en": "Soil Zn test (distinguish from viral stunting).", "ta": "மண் பரிசோதனை (வைரஸ் குட்டை நோயிலிருந்து வேறுபடுத்த)."},
+      "corrective_action": {"en": "ZnSO4 0.5% foliar spray or soil application per Soil Health Card.", "ta": "0.5% ஜிங்க் சல்பேட் இலை வழி தெளிப்பு."}
+    }
+  ],
+  "weather_management": {
+    "en": "- Heavy Rain / Waterlogging: Open drainage channels immediately; avoid N application in standing water; drench root zone with Trichoderma/Pseudomonas once water recedes.\n- Extreme Heat (>35°C): Use 35–50% shade net or mulching; irrigate in cool evening; spray Potassium/Boron per AO advice to reduce flower drop.\n- High Wind / Cyclone: Reinforce bamboo/GI staking and tie vines securely; harvest mature breaker fruits before storm.",
+    "ta": "- கனமழை / நீர் தேக்கம்: உடனடியாக வடிகால் வாய்க்கால்களைத் திறந்து நீரை வெளியேற்றவும்; நீர் வடிந்த பின் டிரைக்கோடெர்மா கரைசல் ஊற்றவும்.\n- கடும் வெயில் (>35°C): மூடாக்கு மற்றும் மாலை நேரப் பாசனம்; பூ உதிர்வைக் குறைக்க AO ஆலோசனைப்படி பொட்டாஷ்/போரான் தெளிக்கவும்.\n- பலத்த காற்று / புயல்: குச்சி/பந்தல் கட்டுகளை வலுப்படுத்தவும்; முதிர்ந்த காய்களைப் புயலுக்கு முன் அறுவடை செய்யவும்."
+  },
+  "organic_cultivation": {
+    "en": "- Apply 25 t/ha enriched FYM/compost + 5 t/ha vermicompost + Azospirillum, Phosphobacteria, and Trichoderma viride.\n- Use 40-mesh insect-proof nursery + marigold trap crop + yellow sticky traps + pheromone traps.\n- Control pests with NSKE 5%, Neem oil 3%, Bt, and HaNPV; use Panchagavya (3%) foliar spray for vigor.\n- Note: Label produce as 'Certified Organic' only after completing mandatory NPOP/PGS-India certification.",
+    "ta": "- எக்டருக்கு 25 டன் மக்கிய தொழுஉரம் + 5 டன் மண்புழு உரம் + அசோஸ்பைரில்லம், பாஸ்போபாக்டீரியா மற்றும் டிரைக்கோடெர்மா விரிடி இடவும்.\n- செண்டுமல்லி ஊடுபயிர், மஞ்சள் ஒட்டுப்பொறி, இனக்கவர்ச்சிப் பொறி மற்றும் வேப்பங்கொட்டைச் சாறு 5%, Bt, HaNPV பயன்படுத்தவும்.\n- குறிப்பு: NPOP அல்லது PGS-India சான்றிதழ் பெற்ற பிறகே 'சான்றளிக்கப்பட்ட இயற்கை விளைபொருள்' என விற்பனை செய்ய வேண்டும்."
+  },
+  "intercultural_operations": {
+    "en": "- Gap Filling: 5–7 DAT.\n- Earthing-up: At 30 DAT after top-dressing.\n- Staking / Trellising: Mandatory for indeterminate/semi-determinate hybrids at 25–30 DAT using bamboo poles + twine.\n- Desuckering: Remove side shoots below the first flower cluster to improve aeration and fruit size.",
+    "ta": "- இடைநடவு: 5–7ஆம் நாளில்.\n- மண் அணைத்தல்: 30ஆம் நாளில் மேலுரமிட்ட பின்.\n- குச்சி ஊன்றுதல்: வீரிய ஒட்டு ரகங்களுக்கு 25–30ஆம் நாளில் மூங்கில் குச்சி/கயிறு கட்டி ஆதரவு அளித்தல்.\n- பக்கக் கிளை நீக்கம்: முதல் பூங்கொத்துக்குக் கீழ் உள்ள பக்கக் கிளைகளை நீக்கினால் காற்றோட்டமும் பழ அளவும் அதிகரிக்கும்."
+  },
+  "harvesting": {
+    "en": "- Maturity Indicators: Breaker stage (first pink/yellow tinge at blossom end) for distant markets; Pink-Red stage for local markets.\n- Harvest Age: Starts 65–75 DAT (varieties) or 70–80 DAT (hybrids), continuing in 8–12 pickings every 3–4 days.\n- Method: Hand-pick gently with calyx intact in cool morning hours into ventilated plastic crates.",
+    "ta": "- முதிர்ச்சி அறிகுறி: தொலைதூரச் சந்தைக்குப் பழத்தின் அடிப்பகுதி இளஞ்சிவப்பாக மாறும் நிலை (Breaker stage); உள்ளூர் சந்தைக்குச் சிவப்பு நிலை.\n- அறுவடை காலம்: நடவு செய்த 65–80 நாளில் தொடங்கி, 3–4 நாட்களுக்கு ஒருமுறை 8–12 முறை பறிக்கலாம்.\n- முறை: காலை நேரத்தில் காம்புடன் மெதுவாகப் பறித்து, காற்றோட்டமான பிளாஸ்டிக் கிரேட்களில் அடுக்கவும்."
+  },
+  "post_harvest": {
+    "en": "- Sorting & Grading: Separate damaged/cracked/bored fruits; grade by size and ripeness.\n- Packaging: Use 20–25 kg ventilated plastic crates lined with newspaper (avoid gunny sacks which crush fruits).\n- Storage: Ripe tomatoes keep 4–7 days at ambient shade; 10–13°C at 85–90% RH extends life to 2–3 weeks (avoid <10°C chilling injury).\n- Value Addition: Puree, ketchup, sun-dried tomatoes.",
+    "ta": "- தரம் பிரித்தல்: அடிபட்ட மற்றும் புழு துளைத்த பழங்களை நீக்கி, அளவு மற்றும் பழுப்பு வாரியாகப் பிரிக்கவும்.\n- பேக்கிங்: சாக்குப் பைகளைத் தவிர்த்து, 20–25 கிலோ பிளாஸ்டிக் கிரேட்களில் பேப்பர் விரித்து அடுக்கவும்.\n- சேமிப்பு: நிழலில் 4–7 நாட்கள்; குளிர்பதனக் கிடங்கில் 10–13°C (85–90% ஈரப்பதம்) 2–3 வாரங்கள் வரை சேமிக்கலாம்.\n- மதிப்புக் கூட்டுதல்: தக்காளி பியூரி, சாஸ், கெட்சப், உலர் தக்காளி."
+  },
+  "yield_economics": {
+    "en": "- Expected Yield: Open-pollinated varieties: 25–40 tonnes/ha (10–16 t/acre). F1 Hybrids (drip + staking): 65–95 tonnes/ha (26–38 t/acre).\n- Cost & Profit Formula (Estimates vary by district and labor):\n  Total Revenue = Marketable Yield (kg) × Local Mandi Selling Price (Rs/kg)\n  Net Profit = Total Revenue − Total Cultivation Cost (Nursery + Land Prep + Drip/Mulch + Fertilizers + Staking + Labor + Transport).\n  Break-Even Price (Rs/kg) = Total Cultivation Cost ÷ Marketable Yield (kg).",
+    "ta": "- எதிர்பார்க்கப்படும் மகசூல்: சாதாரண ரகங்கள் 25–40 டன்/எக்டர் (10–16 டன்/ஏக்கர்). வீரிய ஒட்டு ரகங்கள் (சொட்டுநீர் + குச்சி) 65–95 டன்/எக்டர் (26–38 டன்/ஏக்கர்).\n- வருமானம் & லாபக் கணக்கீடு (மாவட்டத்தைப் பொறுத்து செலவு மாறுபடும்):\n  மொத்த வருமானம் = மகசூல் (கிலோ) × உள்ளூர் சந்தை விலை (ரூ/கிலோ)\n  நிகர லாபம் = மொத்த வருமானம் − மொத்த சாகுபடி செலவு."
+  },
+  "mistakes": [
+    {"mistake": {"en": "Transplanting in hot midday", "ta": "உச்சி வெயிலில் நாற்று நடவு"}, "why_it_happens": {"en": "Rushing field labor", "ta": "வேலையை விரைந்து முடித்தல்"}, "crop_impact": {"en": "High seedling mortality & wilting", "ta": "அதிக நாற்று இழப்பு"}, "prevention": {"en": "Schedule planting after 4 PM", "ta": "மாலை 4 மணிக்கு மேல் நடவு"}, "correct_practice": {"en": "Evening transplanting + immediate irrigation", "ta": "மாலை நடவு + உடனே உயிர்த் தண்ணீர்"}},
+    {"mistake": {"en": "Using open-field unprotected nursery", "ta": "வலை இல்லாத திறந்தவெளி நாற்றங்கால்"}, "why_it_happens": {"en": "Skipping pro-tray/net cost", "ta": "செலவைக் குறைக்க நினைத்தல்"}, "crop_impact": {"en": "Early Whitefly & ToLCV infection", "ta": "ஆரம்பத்திலேயே இலைச்சுருட்டு வைரஸ்"}, "prevention": {"en": "Use 40-mesh net house", "ta": "40-மெஷ் பூச்சி வலைப் பந்தல்"}, "correct_practice": {"en": "Pro-tray nursery inside insect-proof net", "ta": "வலைப் பந்தலில் குழித்தட்டு நாற்று"}},
+    {"mistake": {"en": "Excessive Urea application", "ta": "அதிகப்படியான யூரியா இடுதல்"}, "why_it_happens": {"en": "Wanting fast green growth", "ta": "வேகமான வளர்ச்சிக்காக"}, "crop_impact": {"en": "Rank vegetative growth, poor fruit set, high pest/blight", "ta": "காய் குறைந்து பூச்சி-நோய் அதிகரிக்கும்"}, "prevention": {"en": "Follow Soil Health Card NPK", "ta": "மண் வள அட்டைப்படி உரமிடல்"}, "correct_practice": {"en": "Balanced split N + K", "ta": "சமச்சீர் N + K பிரித்து இடுதல்"}},
+    {"mistake": {"en": "Skipping staking for hybrids", "ta": "வீரிய ஒட்டு ரகங்களுக்குக் குச்சி ஊன்றாமை"}, "why_it_happens": {"en": "Saving bamboo/twine cost", "ta": "குச்சி செலவைத் தவிர்த்தல்"}, "crop_impact": {"en": "Fruits touch wet soil and rot", "ta": "பழங்கள் மண்ணில் பட்டு அழுகும்"}, "prevention": {"en": "Budget staking at 25–30 DAT", "ta": "25–30 நாளில் குச்சி ஊன்றல்"}, "correct_practice": {"en": "Bamboo staking + twine tying", "ta": "மூங்கில் குச்சி + கயிறு ஆதரவு"}},
+    {"mistake": {"en": "Irregular watering during fruiting", "ta": "காய் பருவத்தில் சீரற்ற பாசனம்"}, "why_it_happens": {"en": "Skipping irrigation then flooding", "ta": "காய விட்டுப் பின் அதிக நீர் பாய்ச்சல்"}, "crop_impact": {"en": "Blossom End Rot & fruit cracking", "ta": "அடி அழுகல் மற்றும் பழ வெடிப்பு"}, "prevention": {"en": "Maintain uniform soil moisture", "ta": "சீரான ஈரப்பதம் பராமரிப்பு"}, "correct_practice": {"en": "Drip or scheduled light irrigation", "ta": "சொட்டுநீர் / சீரான பாசனம்"}},
+    {"mistake": {"en": "Leaving ToLCV-infected plants in field", "ta": "வைரஸ் தாக்கிய செடியை வயலில் விடுதல்"}, "why_it_happens": {"en": "Hoping plant will recover", "ta": "செடி தேறும் என நினைத்தல்"}, "crop_impact": {"en": "Whiteflies spread virus to entire field", "ta": "வயல் முழுவதும் வைரஸ் பரவும்"}, "prevention": {"en": "Scout weekly from 7 DAT", "ta": "வாரந்தோறும் கண்காணிப்பு"}, "correct_practice": {"en": "Rogue & bury infected plants immediately", "ta": "பாதிக்கப்பட்ட செடியை உடனே அகற்றுதல்"}},
+    {"mistake": {"en": "Planting tomato repeatedly on same plot", "ta": "ஒரே நிலத்தில் தொடர்ந்து தக்காளி நடுதல்"}, "why_it_happens": {"en": "Market demand for tomato", "ta": "தொடர் வருமான ஆசை"}, "crop_impact": {"en": "Severe Bacterial Wilt & Nematode buildup", "ta": "பாக்டீரியா வாடல் & நூற்புழு அதிகரிப்பு"}, "prevention": {"en": "Rotate with non-Solanaceous crops", "ta": "பயிர் சுழற்சி"}, "correct_practice": {"en": "Rotate with paddy, maize, or pulses", "ta": "நெல், மக்காச்சோளம், பயறுடன் சுழற்சி"}},
+    {"mistake": {"en": "Ignoring marigold trap crop", "ta": "செண்டுமல்லி ஊடுபயிர் இடாமை"}, "why_it_happens": {"en": "Unaware of IPM benefit", "ta": "IPM பயன் தெரியாமை"}, "crop_impact": {"en": "Heavy Fruit Borer attack", "ta": "காய்ப்புழு தாக்குதல் அதிகரிப்பு"}, "prevention": {"en": "Plant marigold border/intercrop", "ta": "வரப்பு/ஊடுபயிராக செண்டுமல்லி"}, "correct_practice": {"en": "1 row marigold per 16 rows tomato", "ta": "16 வரிசைக்கு 1 வரிசை செண்டுமல்லி"}},
+    {"mistake": {"en": "Transporting ripe fruits in gunny bags", "ta": "சாக்குப் பையில் பழங்களை அனுப்புதல்"}, "why_it_happens": {"en": "Cheaper than crates", "ta": "குறைந்த செலவுக்காக"}, "crop_impact": {"en": "20–30% crushing & post-harvest loss", "ta": "20–30% பழம் நசுங்கி நஷ்டம்"}, "prevention": {"en": "Use rigid ventilated crates", "ta": "பிளாஸ்டிக் கிரேட்கள் பயன்பாடு"}, "correct_practice": {"en": "20–25 kg plastic crates with paper lining", "ta": "பேப்பர் விரித்த பிளாஸ்டிக் கிரேட்கள்"}},
+    {"mistake": {"en": "Harvesting right after pesticide spray", "ta": "மருந்து தெளித்த உடனே அறுவடை"}, "why_it_happens": {"en": "Urgent market dispatch", "ta": "அவசர விற்பனை"}, "crop_impact": {"en": "Unsafe chemical residue on food", "ta": "நச்சு எச்சம் மற்றும் விற்பனை நிராகரிப்பு"}, "prevention": {"en": "Check label Pre-Harvest Interval", "ta": "PHI காத்திருப்பு காலம் பார்த்தல்"}, "correct_practice": {"en": "Wait full PHI days before picking", "ta": "PHI நாட்கள் முடிந்த பின்னரே அறுவடை"}}
+  ],
+  "faqs": [
+    {"question": {"en": "When is the best time to sow/transplant tomato in Tamil Nadu?", "ta": "தமிழ்நாட்டில் தக்காளி நடவு செய்ய சிறந்த பருவம் எது?"}, "answer": {"en": "May–June (Adi) and November–December (Karthigai) are best; Jan–Feb works well with drip irrigation.", "ta": "மே–ஜூன் (ஆடி) மற்றும் நவம்பர்–டிசம்பர் (கார்த்திகை) சிறந்தவை; தைப் பட்டத்தில் சொட்டுநீர் மூலம் பயிரிடலாம்."}},
+    {"question": {"en": "How much seed is required for one acre?", "ta": "ஒரு ஏக்கருக்கு எவ்வளவு தக்காளி விதை தேவை?"}, "answer": {"en": "120–160 g/acre for open-pollinated varieties; 40–60 g/acre for F1 hybrids.", "ta": "சாதாரண ரகங்களுக்கு 120–160 கிராம்; வீரிய ஒட்டு ரகங்களுக்கு 40–60 கிராம்/ஏக்கர்."}},
+    {"question": {"en": "At what age should tomato seedlings be transplanted?", "ta": "தக்காளி நாற்றுகளை எத்தனை நாளில் நடவு செய்ய வேண்டும்?"}, "answer": {"en": "At 25–28 days after sowing (4–5 true leaves, 12–15 cm height).", "ta": "விதைத்த 25–28 நாட்களில் (4–5 உண்மை இலைப் பருவம்)."}},
+    {"question": {"en": "How frequently should I irrigate tomato?", "ta": "தக்காளிக்கு எத்தனை நாட்களுக்கு ஒருமுறை தண்ணீர் பாய்ச்ச வேண்டும்?"}, "answer": {"en": "Every 4–7 days by surface irrigation depending on weather/soil, or daily/alternate days via drip.", "ta": "வாய்க்கால் பாசனம் 4–7 நாட்களுக்கு ஒருமுறை; சொட்டுநீர் தினமும் அல்லது ஒருநாள் விட்டு ஒருநாள்."}},
+    {"question": {"en": "Why are tomato flowers dropping?", "ta": "தக்காளியில் பூக்கள் ஏன் உதிர்கின்றன?"}, "answer": {"en": "High temperature (>35°C), water stress, Boron deficiency, or thrips/borer damage. Maintain moisture and spray Borax 0.2% if needed.", "ta": "அதிக வெப்பம் (>35°C), நீர் பற்றாக்குறை, போரான் குறைபாடு அல்லது பூச்சித் தாக்குதல் காரணமாக இருக்கலாம்."}},
+    {"question": {"en": "What causes black sunken rot at the bottom of tomato fruits?", "ta": "தக்காளி பழத்தின் அடிப்பகுதி கறுத்து அழுகுவது ஏன்?"}, "answer": {"en": "Blossom End Rot caused by Calcium deficiency due to erratic watering. Maintain uniform moisture and spray 0.5% Calcium Nitrate.", "ta": "சீரற்ற நீர்ப்பாசனத்தால் ஏற்படும் கால்சியம் குறைபாடு (Blossom End Rot). சீரான பாசனம் மற்றும் 0.5% கால்சியம் நைட்ரேட் தெளிக்கவும்."}},
+    {"question": {"en": "How can I prevent Tomato Leaf Curl Virus (ToLCV)?", "ta": "இலைச்சுருட்டு வைரஸ் நோயை எவ்வாறு தடுக்கலாம்?"}, "answer": {"en": "Grow resistant hybrids (e.g., Arka Rakshak), raise seedlings under 40-mesh net, use yellow sticky traps, and rogue infected plants early.", "ta": "எதிர்ப்பு ரகம், 40-மெஷ் வலை நாற்றங்கால், மஞ்சள் ஒட்டுப்பொறி மற்றும் நோயுற்ற செடியை உடனே அகற்றுதல்."}},
+    {"question": {"en": "When should fertilizer be applied?", "ta": "தக்காளிக்கு உரம் எப்போது இட வேண்டும்?"}, "answer": {"en": "Basal before planting (FYM + P, K + 50% N) and top dressing at 30 DAT; or every 3 days via drip fertigation.", "ta": "நடவுக்கு முன் அடியுரம் மற்றும் 30ஆம் நாளில் மேலுரம்; சொட்டுநீர் எனில் 3 நாட்களுக்கு ஒருமுறை."}},
+    {"question": {"en": "Why are lower leaves turning yellow with concentric rings?", "ta": "கீழ் இலைகள் மஞ்சளாகி வட்டப் புள்ளிகள் தோன்றுவது ஏன்?"}, "answer": {"en": "Likely Early Blight (Alternaria solani). Remove affected lower leaves, stake plants, and consult AO for fungicide if needed.", "ta": "இது முன்பருவ இலைக்கருகல் (Early Blight) நோயாக இருக்கலாம். கீழ் இலைகளை நீக்கி AO ஆலோசனை பெறவும்."}},
+    {"question": {"en": "Is drip irrigation suitable for tomato?", "ta": "தக்காளிக்கு சொட்டுநீர் பாசனம் ஏற்றதா?"}, "answer": {"en": "Yes, drip + mulching saves 40–50% water, reduces weeds and foliar diseases, and boosts hybrid yield significantly.", "ta": "ஆம்! 40–50% நீர் சேமிப்பு, குறைந்த களை மற்றும் அதிக மகசூல் தரும்."}},
+    {"question": {"en": "Can tomato be grown during summer?", "ta": "கோடைக் காலத்தில் தக்காளி பயிரிடலாமா?"}, "answer": {"en": "Yes, in mild areas or with drip + mulching + heat-tolerant hybrids, avoiding >38°C peak heat at flowering.", "ta": "ஆம், சொட்டுநீர் + மூடாக்குடன் வெப்பம் தாங்கும் ரகங்களைப் பயிரிடலாம்."}},
+    {"question": {"en": "How can I control Tomato Fruit Borer naturally?", "ta": "தக்காளி காய்ப்புழுவை இயற்கையாகக் கட்டுப்படுத்துவது எப்படி?"}, "answer": {"en": "Plant marigold trap crop, install 12 pheromone traps/ha, and spray HaNPV or Bt or 5% NSKE.", "ta": "செண்டுமல்லி ஊடுபயிர், இனக்கவர்ச்சிப் பொறி (12/எக்டர்) மற்றும் HaNPV / Bt / வேப்பங்கொட்டைச் சாறு 5%."}},
+    {"question": {"en": "When can I harvest tomato?", "ta": "தக்காளியை எப்போது அறுவடை செய்யலாம்?"}, "answer": {"en": "First picking starts 65–80 DAT at breaker/pink stage (distant market) or red stage (local market).", "ta": "நடவு செய்த 65–80 நாளில் பழுப்பு/சிவப்பு நிறம் மாறும்போது அறுவடை தொடங்கலாம்."}},
+    {"question": {"en": "How should harvested tomatoes be packed and stored?", "ta": "அறுவடை செய்த தக்காளியை எவ்வாறு பேக்கிங் மற்றும் சேமிப்பு செய்வது?"}, "answer": {"en": "Pack in 20–25 kg ventilated plastic crates; store at 10–13°C for up to 2–3 weeks (never below 10°C).", "ta": "20–25 கிலோ பிளாஸ்டிக் கிரேட்களில் அடுக்கவும்; 10–13°C குளிர்பதனத்தில் 2–3 வாரங்கள் சேமிக்கலாம்."}},
+    {"question": {"en": "What is the expected yield per acre?", "ta": "ஒரு ஏக்கருக்கு எவ்வளவு மகசூல் கிடைக்கும்?"}, "answer": {"en": "10–16 tonnes/acre for varieties and 26–38 tonnes/acre for staked F1 hybrids under good management.", "ta": "சாதாரண ரகங்கள் 10–16 டன்/ஏக்கர்; வீரிய ஒட்டு ரகங்கள் 26–38 டன்/ஏக்கர்."}}
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {"en": "Tomato (Solanum lycopersicum)", "ta": "தக்காளி (Solanum lycopersicum)"},
+    "Duration / பயிர் காலம்": {"en": "110–135 days (25–28d nursery + 85–110d field)", "ta": "110–135 நாட்கள் (நாற்றங்கால் 25–28 + வயல் 85–110)"},
+    "Season / பருவம்": {"en": "Jun–Jul, Nov–Dec, Jan–Feb (TN)", "ta": "ஜூன்–ஜூலை, நவ–டிச, ஜன–பிப்"},
+    "Soil & pH / மண் & pH": {"en": "Well-drained sandy/red loam; pH 6.0–7.0", "ta": "நல்ல வடிகால் செம்மண்/இருமண்; pH 6.0–7.0"},
+    "Temperature / வெப்பநிலை": {"en": "20–28°C (avoid >35°C at flowering)", "ta": "20–28°C (பூக்கும்போது >35°C தவிர்க்கவும்)"},
+    "Seed Rate / விதை அளவு": {"en": "OP: 300–400 g/ha | Hybrid: 100–150 g/ha", "ta": "ரகம்: 300–400 கி/எக் | ஒட்டு: 100–150 கி/எக்"},
+    "Spacing / இடைவெளி": {"en": "OP: 60×45 cm | Hybrid: 90×45 cm", "ta": "ரகம்: 60×45 செ.மீ | ஒட்டு: 90×45 செ.மீ"},
+    "Irrigation / பாசனம்": {"en": "Critical: Establishment, Flowering, Fruit set", "ta": "முக்கியம்: வேர் பிடிப்பு, பூ, காய் பருவம்"},
+    "Nutrients / உரம் (TNAU)": {"en": "OP: 75:100:50 | Hybrid: 200:250:250 kg N:P2O5:K2O/ha", "ta": "ரகம்: 75:100:50 | ஒட்டு: 200:250:250 கிலோ/எக்"},
+    "Major Pests / பூச்சிகள்": {"en": "Fruit Borer, Whitefly, Pinworm (Tuta)", "ta": "காய்ப்புழு, வெள்ளை ஈ, டுட்டா பின்வோர்ம்"},
+    "Major Diseases / நோய்கள்": {"en": "Early/Late Blight, ToLCV, Bacterial Wilt", "ta": "கருகல், இலைச்சுருட்டு வைரஸ், பாக்டீரியா வாடல்"},
+    "Harvest / அறுவடை": {"en": "65–80 DAT onwards (every 3–4 days)", "ta": "65–80 நாள் முதல் (3–4 நாட்களுக்கு ஒருமுறை)"},
+    "Expected Yield / மகசூல்": {"en": "OP: 25–40 t/ha | Hybrid: 65–95 t/ha", "ta": "ரகம்: 25–40 டன்/எக் | ஒட்டு: 65–95 டன்/எக்"}
+  },
+  "checklist": [
+    {"en": "Soil sample tested (Soil Health Card) before land prep", "ta": "நிலம் தயாரிப்புக்கு முன் மண் பரிசோதனை செய்தல்"},
+    {"en": "Previous Solanaceous crop residues cleared", "ta": "முந்தைய பயிர் கழிவுகளை முழுமையாக அகற்றுதல்"},
+    {"en": "25 t/ha well-decomposed FYM incorporated", "ta": "எக்டருக்கு 25 டன் மக்கிய தொழுஉரம் இடுதல்"},
+    {"en": "Certified variety/hybrid seed procured", "ta": "சான்றளிக்கப்பட்ட விதை வாங்குதல்"},
+    {"en": "Seed treated with Trichoderma/Pseudomonas", "ta": "டிரைக்கோடெர்மா/சூடோமோனாஸ் விதை நேர்த்தி"},
+    {"en": "Pro-tray nursery raised inside 40-mesh insect net", "ta": "40-மெஷ் வலைக்குள் குழித்தட்டு நாற்றங்கால்"},
+    {"en": "Drip & mulch / ridges & drainage channels prepared", "ta": "சொட்டுநீர் & மூடாக்கு / பார்கள் & வடிகால் அமைத்தல்"},
+    {"en": "25–28 day seedlings transplanted in late evening", "ta": "25–28 நாள் நாற்றுகளை மாலையில் நடவு செய்தல்"},
+    {"en": "Gap filling completed within 5–7 DAT", "ta": "5–7 நாளில் இடைநடவு முடித்தல்"},
+    {"en": "Yellow sticky traps & pheromone traps installed", "ta": "மஞ்சள் ஒட்டுப்பொறி & இனக்கவர்ச்சிப் பொறி அமைத்தல்"},
+    {"en": "Weeding & earthing-up done at 20–30 DAT", "ta": "20–30 நாளில் களை எடுத்தல் & மண் அணைத்தல்"},
+    {"en": "Staking/trellising completed for hybrids", "ta": "வீரிய ஒட்டு ரகங்களுக்குக் குச்சி ஊன்றுதல்"},
+    {"en": "Top dressing / fertigation applied on schedule", "ta": "மேலுரம் / சொட்டுநீர் உரம் சரியான நேரத்தில் இடுதல்"},
+    {"en": "Weekly scouting for ToLCV, Borer & Blight", "ta": "வாரந்தோறும் வைரஸ், புழு, கருகல் கண்காணிப்பு"},
+    {"en": "Uniform irrigation maintained during fruiting", "ta": "காய் பருவத்தில் சீரான நீர்ப்பாசனம்"},
+    {"en": "Pre-Harvest Interval (PHI) strictly observed", "ta": "அறுவடைக்கு முந்தைய காத்திருப்பு காலம் (PHI) பின்பற்றுதல்"},
+    {"en": "Morning harvest into ventilated plastic crates", "ta": "காலை அறுவடை & பிளாஸ்டிக் கிரேட்களில் அடுக்குதல்"},
+    {"en": "Graded by size/ripeness before mandi dispatch", "ta": "சந்தைக்கு அனுப்பும் முன் தரம் பிரித்தல்"}
+  ],
+  "references": [
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Horticulture - Vegetables: Tomato Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_tomato.html",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "ICAR-IIHR (Indian Institute of Horticultural Research)",
+      "title": "Tomato Cultivation & Resistant Hybrids (Arka Rakshak)",
+      "url": "https://www.iihr.res.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "Directorate of Plant Protection, Quarantine & Storage (CIB&RC)",
+      "title": "Registered Insecticides & Fungicides for Tomato in India",
+      "url": "https://ppqs.gov.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from TNAU Agritech Portal, ICAR-IIHR, and CIB&RC guidelines; ready for local Agricultural Officer review."
+}

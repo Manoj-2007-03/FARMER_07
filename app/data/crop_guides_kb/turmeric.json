@@ -1,0 +1,1234 @@
+{
+  "crop_id": "turmeric",
+  "name_en": "Turmeric",
+  "name_ta": "மஞ்சள்",
+  "scientific_name": "Curcuma longa",
+  "botanical_family": "Zingiberaceae",
+  "category": {
+    "en": "Spices",
+    "ta": "நறுமணப் பயிர்கள்"
+  },
+  "regional_names": {
+    "en": "Manjal (Tamil), Haldi (Hindi), Pasupu (Telugu), Arishina (Kannada)",
+    "ta": "Manjal (Tamil), Haldi (Hindi), Pasupu (Telugu), Arishina (Kannada)"
+  },
+  "aliases": [
+    "turmeric",
+    "haldi",
+    "manjal",
+    "மஞ்சள்"
+  ],
+  "tanglish_aliases": [
+    "manjal",
+    "turmeric",
+    "haldi"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Planting seed rhizomes in the main field.",
+    "ta": "நாள் 1 என்பது விதை மஞ்சள் கிழங்குகளைப் பிரதான வயலில் நடவு செய்யும் நாளைக் குறிக்கும்."
+  },
+  "introduction": {
+    "en": "Turmeric (Curcuma longa) is India's premier spice ('Golden Spice') with Erode & Salem (TN) as global hubs.\n- Major States: Telangana, Maharashtra, Tamil Nadu, AP, Odisha, Karnataka.\n- TN: Erode (GI tagged), Salem, Dharmapuri, Coimbatore, Namakkal.\n- Duration: 8–9 months (240–270 days); Annual.",
+    "ta": "மஞ்சள் (Curcuma longa) ஈரோடு மற்றும் சேலம் பகுதிகளில் சிறந்து விளங்கும் முக்கிய நறுமணப் பயிராகும்.\n- தமிழ்நாடு: ஈரோடு (புவிசார் குறியீடு), சேலம், தர்மபுரி, கோவை, நாமக்கல்.\n- பயிர் காலம்: 8–9 மாதங்கள்."
+  },
+  "climate": {
+    "en": "- Warm humid climate (20–35°C); 1,500 mm rainfall or assured irrigation.",
+    "ta": "- வெப்ப ஈரப்பதப் பயிர் (20–35°C); 1,500 மி.மீ மழை அல்லது பாசனம்."
+  },
+  "soil": {
+    "en": "- Well-drained friable red loam, clay loam, or alluvial soil; pH 5.5–7.5; zero waterlogging.",
+    "ta": "- நல்ல வடிகால் செம்மண் / இருமண் நிலம்; pH 5.5–7.5; நீர் தேங்கக் கூடாது."
+  },
+  "varieties": [
+    {
+      "name": "Erode Local (GI Tagged)",
+      "type": {
+        "en": "Traditional Commercial",
+        "ta": "புவிசார் குறியீடு ரகம்"
+      },
+      "duration_days": "250–270d",
+      "regions": {
+        "en": "Erode, Salem, Coimbatore (TN)",
+        "ta": "ஈரோடு, சேலம், கோவை"
+      },
+      "season": {
+        "en": "May–Jun (Vaikasi)",
+        "ta": "வைகாசி"
+      },
+      "yield_potential": {
+        "en": "25–30 t/ha fresh",
+        "ta": "25–30 டன்/எக் பச்சை"
+      },
+      "features": {
+        "en": "High curcumin (3.5–4%), bright yellow.",
+        "ta": "அதிக குர்குமின் & பிரகாச மஞ்சள்."
+      }
+    },
+    {
+      "name": "BSR 2",
+      "type": {
+        "en": "TNAU Improved",
+        "ta": "TNAU மேம்படுத்தப்பட்ட ரகம்"
+      },
+      "duration_days": "245d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "May–Jun",
+        "ta": "மே–ஜூன்"
+      },
+      "yield_potential": {
+        "en": "32–35 t/ha fresh",
+        "ta": "32–35 டன்/எக் பச்சை"
+      },
+      "features": {
+        "en": "Scale-insect tolerant, bold rhizomes.",
+        "ta": "செதில் பூச்சி தாங்கும்."
+      }
+    },
+    {
+      "name": "Prathibha (IISR)",
+      "type": {
+        "en": "High Curcumin",
+        "ta": "அதிக குர்குமின்"
+      },
+      "duration_days": "225d",
+      "regions": {
+        "en": "Pan-India",
+        "ta": "இந்தியா முழுவதும்"
+      },
+      "season": {
+        "en": "May–Jun",
+        "ta": "மே–ஜூன்"
+      },
+      "yield_potential": {
+        "en": "35–40 t/ha fresh",
+        "ta": "35–40 டன்/எக் பச்சை"
+      },
+      "features": {
+        "en": ">5% curcumin, high curing %.",
+        "ta": ">5% குர்குமின்."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "May–June (Vaikasi–Ani) is the ideal planting window.",
+    "ta": "மே–ஜூன் (வைகாசி–ஆனி) சிறந்த நடவுப் பருவம்."
+  },
+  "land_preparation": {
+    "en": "1. Deep plough 3–4 times + 25–30 t/ha FYM.\n2. Form ridges & furrows (45–60 cm) or raised beds (120 cm wide) with drip & drainage.",
+    "ta": "1. 3–4 முறை ஆழ உழவு + 25–30 டன்/எக் தொழுஉரம்.\n2. 45–60 செ.மீ பார்கள் அல்லது 120 செ.மீ மேட்டுப்பாத்திகள்."
+  },
+  "seed_selection": {
+    "en": "Disease-free mother/finger rhizomes (25–30 g with 2–3 buds): 2,000–2,500 kg/ha (800–1,000 kg/acre). Treat with Pseudomonas/Trichoderma against rhizome rot.",
+    "ta": "நோயற்ற தாய்/விரலி விதைக் கிழங்கு: 2,000–2,500 கிலோ/எக் (800–1,000 கிலோ/ஏக்கர்). கிழங்கு அழுகல் தடுக்க டிரைக்கோடெர்மா/சூடோமோனாஸ் நேர்த்தி."
+  },
+  "nursery_management": {
+    "en": "Propagated via seed rhizomes (no seed nursery). Store seed rhizomes in cool shaded pits covered with turmeric leaves.",
+    "ta": "விதைக் கிழங்கு மூலம் நடவு (நாற்றங்கால் இல்லை). நிழல் குழியில் மஞ்சள் இலை மூடிச் சேமிக்கவும்."
+  },
+  "sowing_transplanting": {
+    "en": "45×15 cm (ridges) or 30×30 cm (raised beds) at 5–7 cm depth; mulch immediately after planting.",
+    "ta": "45×15 செ.மீ (பார்) அல்லது 30×30 செ.மீ (பாத்தி) இடைவெளியில் 5–7 செ.மீ ஆழத்தில் நட்டு உடனே மூடாக்கு இடவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Day 1 – 30 DAP",
+      "stage": {
+        "en": "Planting, Mulching & Sprouting",
+        "ta": "நடவு, மூடாக்கு & முளைப்பு"
+      },
+      "expected_condition": {
+        "en": "Shoots emerging (15–30d)",
+        "ta": "15–30 நாளில் முளைப்பு"
+      },
+      "activities": {
+        "en": "Plant treated rhizomes, apply green leaf/paddy straw mulch (10–12 t/ha).",
+        "ta": "நடவு செய்து பசுந்தழை/வைக்கோல் மூடாக்கு இடுதல்."
+      },
+      "irrigation": {
+        "en": "Light irrigation every 4–5 days",
+        "ta": "4–5 நாளில் லேசான பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal P + 20% N, K + ZnSO4 25 kg/ha",
+        "ta": "அடியுரம் + துத்தநாகம்"
+      },
+      "weed_mgmt": {
+        "en": "Mulching suppresses 80% weeds",
+        "ta": "மூடாக்கு களைகளைத் தடுக்கும்"
+      },
+      "pest_monitoring": {
+        "en": "Watch rhizome scale",
+        "ta": "செதில் பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Rhizome treatment prevents rot",
+        "ta": "கிழங்கு அழுகல் தடுப்பு"
+      },
+      "precautions": {
+        "en": "Never skip mulching!",
+        "ta": "மூடாக்கு இடத் தவறாதீர்கள்!"
+      },
+      "expected_outcome": {
+        "en": "Uniform sprouting",
+        "ta": "சீரான முளைப்பு"
+      }
+    },
+    {
+      "day_range": "Days 31 – 90 DAP",
+      "stage": {
+        "en": "Vegetative & Tillering",
+        "ta": "வளர்ச்சி & கிளைத்தல்"
+      },
+      "expected_condition": {
+        "en": "3–5 shoots/clump",
+        "ta": "3–5 தூர்கள்"
+      },
+      "activities": {
+        "en": "Weeding, 1st & 2nd top-dress (30 & 60 DAP), 2nd mulch, earthing-up (60 DAP).",
+        "ta": "30 & 60 நாளில் மேலுரம், களை, 2வது மூடாக்கு & மண் அணைப்பு."
+      },
+      "irrigation": {
+        "en": "Every 5–7 days / drip",
+        "ta": "5–7 நாளில் பாசனம் / சொட்டுநீர்"
+      },
+      "nutrient_mgmt": {
+        "en": "Split N + K at 30 & 60 DAP",
+        "ta": "30 & 60ம் நாளில் N + K"
+      },
+      "weed_mgmt": {
+        "en": "Hand weeding at 40 & 60 DAP",
+        "ta": "40 & 60 நாளில் களை"
+      },
+      "pest_monitoring": {
+        "en": "Watch shoot borer",
+        "ta": "தண்டு துளைப்பான்"
+      },
+      "disease_monitoring": {
+        "en": "Watch leaf blotch & leaf spot",
+        "ta": "இலைப்புள்ளி நோய்"
+      },
+      "precautions": {
+        "en": "Ensure drainage in SW monsoon",
+        "ta": "மழையில் வடிகால்"
+      },
+      "expected_outcome": {
+        "en": "Lush green clumps",
+        "ta": "வளமான தூர்கள்"
+      }
+    },
+    {
+      "day_range": "Days 91 – 150 DAP",
+      "stage": {
+        "en": "Rhizome Initiation & Bulking",
+        "ta": "கிழங்கு உருவாகும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Underground rhizomes swelling",
+        "ta": "மண்ணுக்குள் கிழங்கு பெருத்தல்"
+      },
+      "activities": {
+        "en": "3rd & 4th top-dress (90 & 120 DAP) + 2nd earthing-up (120 DAP).",
+        "ta": "90 & 120ம் நாளில் மேலுரம் + 2வது மண் அணைப்பு."
+      },
+      "irrigation": {
+        "en": "CRITICAL: Steady moisture for rhizome bulking",
+        "ta": "கிழங்கு பெருக்கச் சீரான ஈரம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Remaining N & K + FeSO4/ZnSO4 if chlorosis",
+        "ta": "மீதமுள்ள N, K + இரும்பு/துத்தநாகம்"
+      },
+      "weed_mgmt": {
+        "en": "Hand pull late weeds",
+        "ta": "களை நீக்கம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch shoot borer & thrips",
+        "ta": "தண்டு துளைப்பான் & இலைப்பேன்"
+      },
+      "disease_monitoring": {
+        "en": "CRITICAL: Watch Rhizome Rot (Pythium) in NE monsoon!",
+        "ta": "மழையில் கிழங்கு அழுகல் கண்காணிப்பு!"
+      },
+      "precautions": {
+        "en": "Drench Trichoderma if rot starts",
+        "ta": "அழுகல் கண்டால் டிரைக்கோடெர்மா ஊற்றவும்"
+      },
+      "expected_outcome": {
+        "en": "Thick finger rhizomes",
+        "ta": "தடிமனான விரலி கிழங்கு"
+      }
+    },
+    {
+      "day_range": "Days 151 – 210 DAP",
+      "stage": {
+        "en": "Curcumin Accumulation",
+        "ta": "குர்குமின் சேரும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Dense canopy, rhizomes maturing",
+        "ta": "முதிர்ச்சிப் பருவம்"
+      },
+      "activities": {
+        "en": "Final foliar micronutrients if needed; keep drains open.",
+        "ta": "வடிகால் பராமரிப்பு."
+      },
+      "irrigation": {
+        "en": "Widen interval to 10–12 days",
+        "ta": "10–12 நாளுக்கு ஒருமுறை பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None after 150 DAP",
+        "ta": "150 நாளுக்குப் பின் உரம் வேண்டாம்"
+      },
+      "weed_mgmt": {
+        "en": "Clean",
+        "ta": "சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch scale insect",
+        "ta": "செதில் பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Check drainage",
+        "ta": "வடிகால் சரிபார்ப்பு"
+      },
+      "precautions": {
+        "en": "Avoid N late",
+        "ta": "தாமத யூரியா வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Deep orange-yellow rhizomes",
+        "ta": "அடர் மஞ்சள் கிழங்கு"
+      }
+    },
+    {
+      "day_range": "Days 211 – 270 DAP",
+      "stage": {
+        "en": "Maturity & Harvesting",
+        "ta": "முதிர்ச்சி & அறுவடை"
+      },
+      "expected_condition": {
+        "en": "Leaves turn yellow & dry down",
+        "ta": "தழைகள் மஞ்சளாகிக் காய்தல்"
+      },
+      "activities": {
+        "en": "Stop irrigation 15–20d before harvest; dig rhizomes carefully.",
+        "ta": "15–20 நாள் முன் நீர் நிறுத்தி மஞ்சள் தோண்டி எடுத்தல்."
+      },
+      "irrigation": {
+        "en": "Stop 15–20d prior",
+        "ta": "15–20 நாள் முன் நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "pest_monitoring": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "disease_monitoring": {
+        "en": "Select healthy mother rhizomes for next seed",
+        "ta": "நல்ல தாய் கிழங்கை விதைக்குத் தேர்வு செய்யவும்"
+      },
+      "precautions": {
+        "en": "Avoid cutting rhizomes with spade",
+        "ta": "மண்வெட்டி வெட்டு தவிர்க்கவும்"
+      },
+      "expected_outcome": {
+        "en": "25–35 t/ha fresh rhizomes",
+        "ta": "25–35 டன்/எக் பச்சை மஞ்சள்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Boiling, Drying & Polishing",
+        "ta": "வேகவைத்தல், காய வைத்தல் & பாலிஷ்"
+      },
+      "expected_condition": {
+        "en": "Dry polished fingers (<=10% moisture)",
+        "ta": "<=10% ஈரப்பதத்தில் விரலி மஞ்சள்"
+      },
+      "activities": {
+        "en": "Steam/boil 45–60 min, sun-dry 10–15 days to <=10% moisture, polish in drum, store dry.",
+        "ta": "45–60 நிமிடம் வேகவைத்து 10–15 நாள் காய வைத்துப் பாலிஷ் செய்து சேமிக்கவும்."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "pest_monitoring": {
+        "en": "Watch cigarette beetle in storage",
+        "ta": "சேமிப்பு வண்டு"
+      },
+      "disease_monitoring": {
+        "en": "Dry <=10% moisture",
+        "ta": "<=10% ஈரப்பதம்"
+      },
+      "precautions": {
+        "en": "Never boil too long or colour dulls",
+        "ta": "அதிக நேரம் வேகவைக்க வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "18–22% dry recovery, bright yellow",
+        "ta": "பிரகாசமான உலர் மஞ்சள்"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Regular irrigation every 5–7 days (or drip); critical during sprouting & rhizome bulking; stop 15–20d before harvest.",
+    "ta": "5–7 நாளுக்கு ஒருமுறை / சொட்டுநீர்; முளைப்பு & கிழங்கு பெருக்கும் பருவம் முக்கியம்; அறுவடைக்கு 15–20 நாள் முன் நிறுத்தம்."
+  },
+  "fertilizer_notes": {
+    "en": "TNAU dose: 150:60:108 kg N:P2O5:K2O/ha (split N & K at basal, 30, 60, 90, 120 DAP) + 30 kg FeSO4 + 15 kg ZnSO4/ha.",
+    "ta": "TNAU பரிந்துரை: 150:60:108 கிலோ N:P2O5:K2O/எக்டர் (அடி, 30, 60, 90, 120ம் நாளில் பிரித்து) + FeSO4 30 கி + ZnSO4 15 கி."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Basal",
+        "ta": "அடியுரம்"
+      },
+      "nutrient": {
+        "en": "25 t FYM + 100% P + 20% N, K + Fe/Zn",
+        "ta": "தொழுஉரம் + 100% P + 20% N, K"
+      },
+      "quantity": {
+        "en": "30:60:21.6 kg/ha + FeSO4 + ZnSO4",
+        "ta": "30:60:21.6 கிலோ/எக்"
+      },
+      "method": {
+        "en": "Incorporate in ridges/beds",
+        "ta": "பார்/பாத்தியில் கலக்கவும்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "30, 60, 90 & 120 DAP",
+        "ta": "30, 60, 90 & 120ம் நாள்"
+      },
+      "nutrient": {
+        "en": "Remaining 80% N & K in 4 equal splits",
+        "ta": "மீதமுள்ள 80% N & K (4 பிரிவு)"
+      },
+      "quantity": {
+        "en": "30 kg N + 21.6 kg K2O/ha each",
+        "ta": "தலா 30 கி N + 21.6 கி K/எக்"
+      },
+      "method": {
+        "en": "Top dress + earthing up",
+        "ta": "மேலுரம் + மண் அணைப்பு"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Thick green leaf/straw mulching (10–12 t/ha at planting & 50 DAP) suppresses 80% weeds + conserves moisture.",
+    "ta": "நடவின்போதும் 50ம் நாளிலும் பசுந்தழை/வைக்கோல் மூடாக்கு 80% களைகளைத் தடுக்கும்."
+  },
+  "pests": [
+    {
+      "name_en": "Shoot Borer",
+      "name_ta": "தண்டு துளைப்பான்",
+      "scientific_name": "Conogethes punctiferalis",
+      "affected_parts": {
+        "en": "Pseudostem",
+        "ta": "தண்டு"
+      },
+      "symptoms": {
+        "en": "Dead heart & frass extruded from stem holes.",
+        "ta": "நடுக்குருத்து காய்ந்து மரத்தூள் கழிவு."
+      },
+      "favourable_conditions": {
+        "en": "Jul–Oct",
+        "ta": "ஜூலை–அக்"
+      },
+      "risk_stage": {
+        "en": "60–180 DAP",
+        "ta": "60–180 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Cut & destroy dead hearts; light traps.",
+        "ta": "பாதிக்கப்பட்ட தண்டு நீக்கம்."
+      },
+      "management": {
+        "en": "NSKE 5% / Neem oil 3%.",
+        "ta": "NSKE 5% / வேப்ப எண்ணெய் 3%."
+      }
+    },
+    {
+      "name_en": "Rhizome Scale",
+      "name_ta": "கிழங்கு செதில் பூச்சி",
+      "scientific_name": "Aspidiella hartii",
+      "affected_parts": {
+        "en": "Rhizomes (field & storage)",
+        "ta": "கிழங்கு"
+      },
+      "symptoms": {
+        "en": "Shriveled rhizomes encrusted with grey scales.",
+        "ta": "கிழங்கு சுருங்கிச் செதில் பூச்சி."
+      },
+      "favourable_conditions": {
+        "en": "Infected seed & dry storage",
+        "ta": "நோயுற்ற விதை"
+      },
+      "risk_stage": {
+        "en": "Late crop & storage",
+        "ta": "முதிர்ச்சி & சேமிப்பு"
+      },
+      "prevention": {
+        "en": "Select scale-free seed; treat before storage.",
+        "ta": "சுத்தமான விதைத் தேர்வு."
+      },
+      "management": {
+        "en": "Dip seed rhizomes per AO guidance.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Thrips",
+      "name_ta": "இலைப்பேன்",
+      "scientific_name": "Panchaetothrips indicus",
+      "affected_parts": {
+        "en": "Leaves",
+        "ta": "இலைகள்"
+      },
+      "symptoms": {
+        "en": "Silvery patches & rolled leaf margins.",
+        "ta": "வெள்ளிப் புள்ளி & இலை சுருளல்."
+      },
+      "favourable_conditions": {
+        "en": "Dry spells",
+        "ta": "வறட்சி"
+      },
+      "risk_stage": {
+        "en": "60–150 DAP",
+        "ta": "60–150 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Blue sticky traps.",
+        "ta": "நீல ஒட்டுப்பொறி."
+      },
+      "management": {
+        "en": "Neem oil 3%.",
+        "ta": "வேப்ப எண்ணெய் 3%."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Rhizome Rot",
+      "name_ta": "கிழங்கு அழுகல் நோய்",
+      "causal_organism": "Pythium aphanidermatum",
+      "disease_type": {
+        "en": "Oomycete",
+        "ta": "பூஞ்சாண வகை"
+      },
+      "symptoms": {
+        "en": "Yellowing lower leaves, soft watery rotting of collar & rhizomes.",
+        "ta": "கீழ் இலை மஞ்சளாகிக் கிழங்கு அழுகுதல்."
+      },
+      "favourable_conditions": {
+        "en": "Waterlogging in monsoon",
+        "ta": "மழையில் நீர் தேக்கம்"
+      },
+      "prevention": {
+        "en": "Raised beds, drainage, Trichoderma + Pseudomonas seed & soil application.",
+        "ta": "மேட்டுப் பாத்தி, வடிகால், டிரைக்கோடெர்மா."
+      },
+      "management": {
+        "en": "Drench affected & neighboring clumps with Trichoderma/AO-recommended fungicide.",
+        "ta": "டிரைக்கோடெர்மா / AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Leaf Blotch",
+      "name_ta": "இலைக் கருகல் புள்ளி",
+      "causal_organism": "Taphrina maculans",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Numerous small yellow-brown spots coalescing on leaves.",
+        "ta": "சிறிய மஞ்சள்-பழுப்புப் புள்ளிகள்."
+      },
+      "favourable_conditions": {
+        "en": "Oct–Nov humidity",
+        "ta": "அக்–நவ ஈரப்பதம்"
+      },
+      "prevention": {
+        "en": "Clean cultivation.",
+        "ta": "சுத்த சாகுபடி."
+      },
+      "management": {
+        "en": "Consult AO if severe.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Leaf Spot",
+      "name_ta": "இலைப்புள்ளி நோய்",
+      "causal_organism": "Colletotrichum capsici",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Oblong brown spots with yellow halo.",
+        "ta": "மஞ்சள் வளையப் புள்ளிகள்."
+      },
+      "favourable_conditions": {
+        "en": "Humid rain",
+        "ta": "மழை ஈரம்"
+      },
+      "prevention": {
+        "en": "Shade/intercrop balance.",
+        "ta": "சரியான நிழல்."
+      },
+      "management": {
+        "en": "Consult AO.",
+        "ta": "AO ஆலோசனை."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Turmeric.",
+        "ta": "மஞ்சள் பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Open drainage immediately during NE monsoon to stop Rhizome Rot.",
+    "ta": "வடகிழக்குப் பருவமழையில் உடனே வடிகால் திறந்து கிழங்கு அழுகல் தடுக்கவும்."
+  },
+  "organic_cultivation": {
+    "en": "25–30 t/ha FYM + Trichoderma + neem cake + green leaf mulch + castor/maize intercrop.",
+    "ta": "25–30 டன் தொழுஉரம் + டிரைக்கோடெர்மா + வேப்பம் புண்ணாக்கு + பசுந்தழை மூடாக்கு."
+  },
+  "intercultural_operations": {
+    "en": "Mulching (Day 1 & 50 DAP), Earthing up (60 & 120 DAP), Intercropping onion/sunhemp.",
+    "ta": "மூடாக்கு, மண் அணைப்பு (60 & 120 நாள்), சின்ன வெங்காய ஊடுபயிர்."
+  },
+  "harvesting": {
+    "en": "Harvest at 8–9 months when leaves dry down; dig carefully without injuring rhizomes.",
+    "ta": "8–9 மாதத்தில் தழைகள் காய்ந்ததும் கிழங்கு வெட்டுபடாமல் தோண்டவும்."
+  },
+  "post_harvest": {
+    "en": "Boil/steam 45–60 min, sun-dry 10–15d to <=10% moisture, polish in drum, store dry.",
+    "ta": "45–60 நிமிடம் வேகவைத்து 10–15 நாள் காய வைத்துப் பாலிஷ் செய்து சேமிக்கவும்."
+  },
+  "yield_economics": {
+    "en": "Fresh: 25–35 t/ha; Dry cured: 4.5–6.5 t/ha (18–22% recovery). Net Profit = (Yield × Price) − Cost.",
+    "ta": "பச்சை மஞ்சள்: 25–35 டன்/எக்; உலர் மஞ்சள்: 4.5–6.5 டன்/எக். நிகர லாபம் = வருமானம் − செலவு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Skipping mulching after planting",
+        "ta": "நட்டவுடன் மூடாக்கு இடாமை"
+      },
+      "why_it_happens": {
+        "en": "Lack of green leaves/straw",
+        "ta": "இலை/வைக்கோல் சேகரிக்காதது"
+      },
+      "crop_impact": {
+        "en": "Slow sprouting, heavy weeds & soil crusting",
+        "ta": "முளைப்பு தாமதம் & அதிக களை"
+      },
+      "prevention": {
+        "en": "Arrange mulch before planting",
+        "ta": "நடவுக்கு முன் மூடாக்கு ஏற்பாடு"
+      },
+      "correct_practice": {
+        "en": "Mulch at Day 1 & 50 DAP",
+        "ta": "நடவு & 50ம் நாளில் மூடாக்கு"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Delayed harvesting after full maturity",
+        "ta": "முதிர்ந்த பின் அறுவடையைத் தாமதித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Waiting for labor/harvester",
+        "ta": "ஆள்/இயந்திரம் தாமதம்"
+      },
+      "crop_impact": {
+        "en": "Grain shattering, bird loss & rain damage",
+        "ta": "மணி உதிர்தல் & மழைச் சேதம்"
+      },
+      "prevention": {
+        "en": "Book harvester early",
+        "ta": "முன்கூட்டியே ஏற்பாடு"
+      },
+      "correct_practice": {
+        "en": "Harvest promptly at physiological maturity",
+        "ta": "முதிர்ந்தவுடன் உடனே அறுவடை"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Turmeric?",
+        "ta": "மஞ்சள் விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "May–June (Vaikasi–Ani).",
+        "ta": "மே–ஜூன் (வைகாசி–ஆனி)."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Turmeric seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு மஞ்சள் விதை தேவை?"
+      },
+      "answer": {
+        "en": "800–1,000 kg seed rhizomes/acre (2,000–2,500 kg/ha).",
+        "ta": "ஏக்கருக்கு 800–1,000 கிலோ (எக்டருக்கு 2,000–2,500 கிலோ)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Turmeric?",
+        "ta": "மஞ்சள் பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Every 5–7 days / drip; stop 15–20d before harvest.",
+        "ta": "5–7 நாளுக்கு ஒருமுறை / சொட்டுநீர்; அறுவடைக்கு 15–20 நாள் முன் நிறுத்தம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Turmeric?",
+        "ta": "மஞ்சள் பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "25 t/ha FYM + 150:60:108 kg NPK/ha (4 splits at 30, 60, 90, 120 DAP) + Fe/Zn.",
+        "ta": "25 டன் தொழுஉரம் + 150:60:108 கிலோ NPK (30, 60, 90, 120ம் நாளில் பிரித்து)."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Turmeric?",
+        "ta": "மஞ்சள் பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Turmeric leaves turning yellow?",
+        "ta": "மஞ்சள் இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Turmeric?",
+        "ta": "மஞ்சள் பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Trichoderma seed/soil treatment, mulching, and NSKE 5% for shoot borer.",
+        "ta": "டிரைக்கோடெர்மா நேர்த்தி, மூடாக்கு & NSKE 5%."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Turmeric?",
+        "ta": "மஞ்சள் அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "8–9 months when leaves turn yellow and dry.",
+        "ta": "8–9 மாதத்தில் தழைகள் காய்ந்து சாயும்போது."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Turmeric be stored?",
+        "ta": "அறுவடை செய்த மஞ்சள் தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Boil 45–60 min, dry to <=10% moisture, polish, store in dry gunny bags.",
+        "ta": "வேகவைத்து <=10% ஈரப்பதத்திற்குக் காய வைத்துப் பாலிஷ் செய்து சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Turmeric?",
+        "ta": "மஞ்சள் பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "Fresh: 25–35 t/ha; Dry cured: 4.5–6.5 t/ha.",
+        "ta": "பச்சை: 25–35 டன்/எக்; உலர்: 4.5–6.5 டன்/எக்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why is mulching critical in turmeric?",
+        "ta": "மஞ்சளில் மூடாக்கு ஏன் மிக அவசியம்?"
+      },
+      "answer": {
+        "en": "Turmeric takes 15–30 days to sprout; mulching conserves moisture, cools soil, and blocks 80% weeds.",
+        "ta": "முளைப்புக்கு 15–30 நாட்கள் ஆகும்; மூடாக்கு ஈரம் காத்து 80% களைகளைத் தடுக்கும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How to prevent Rhizome Rot?",
+        "ta": "மஞ்சளில் கிழங்கு அழுகலை எப்படிக் தடுப்பது?"
+      },
+      "answer": {
+        "en": "Plant on raised beds with drainage, treat rhizomes with Trichoderma/Pseudomonas, and avoid waterlogging.",
+        "ta": "மேட்டுப் பாத்தி, வடிகால் & டிரைக்கோடெர்மா நேர்த்தி."
+      }
+    },
+    {
+      "question": {
+        "en": "Can onion be intercropped with turmeric?",
+        "ta": "மஞ்சளில் சின்ன வெங்காயம் ஊடுபயிர் இடலாமா?"
+      },
+      "answer": {
+        "en": "Yes! Small onion (70–90d) on the bed edges gives quick early cash flow.",
+        "ta": "ஆம், பாத்தி ஓரங்களில் சின்ன வெங்காயம் ஊடுபயிராக நல்ல வருமானம் தரும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do turmeric leaves turn pale yellow in patches?",
+        "ta": "மஞ்சள் இலைகள் திட்டுத்திட்டாக வெளுப்பது ஏன்?"
+      },
+      "answer": {
+        "en": "Often Iron or Zinc deficiency in calcareous soil. Spray 0.5% FeSO4 + 0.5% ZnSO4.",
+        "ta": "இரும்பு/துத்தநாகக் குறைபாடு. 0.5% FeSO4 + 0.5% ZnSO4 தெளிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How to cure harvested turmeric?",
+        "ta": "அறுவடை செய்த மஞ்சளை எவ்வாறு பதப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Steam/boil 45–60 min until soft, sun-dry 10–15 days to <=10% moisture, then polish.",
+        "ta": "45–60 நிமிடம் வேகவைத்து 10–15 நாள் காய வைத்துப் பாலிஷ் செய்யவும்."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Turmeric (Curcuma longa)",
+      "ta": "மஞ்சள்"
+    },
+    "Duration / காலம்": {
+      "en": "8–9 months (240–270d)",
+      "ta": "8–9 மாதங்கள்"
+    },
+    "Seed Rate / விதை": {
+      "en": "2,000–2,500 kg rhizomes/ha",
+      "ta": "2,000–2,500 கிலோ கிழங்கு/எக்"
+    },
+    "Spacing / இடைவெளி": {
+      "en": "45×15 cm (ridges)",
+      "ta": "45×15 செ.மீ (பார்)"
+    },
+    "Fertilizer / உரம்": {
+      "en": "150:60:108 kg/ha + Fe + Zn",
+      "ta": "150:60:108 கிலோ/எக் + Fe + Zn"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "25–35 t/ha fresh (4.5–6.5 t dry)",
+      "ta": "25–35 டன் பச்சை (4.5–6.5 டன் உலர்)"
+    }
+  },
+  "checklist": [
+    {
+      "en": "Soil test & 25–30 t/ha FYM",
+      "ta": "மண் பரிசோதனை & தொழுஉரம்"
+    },
+    {
+      "en": "Disease-free rhizomes + Trichoderma",
+      "ta": "நோயற்ற கிழங்கு + டிரைக்கோடெர்மா"
+    },
+    {
+      "en": "Raised beds / ridges with drainage",
+      "ta": "மேட்டுப்பாத்தி + வடிகால்"
+    },
+    {
+      "en": "Mulch immediately at Day 1 & 50 DAP",
+      "ta": "நடவு & 50ம் நாளில் மூடாக்கு"
+    },
+    {
+      "en": "4-split N & K + earthing up",
+      "ta": "4 பிரிவு N & K + மண் அணைப்பு"
+    },
+    {
+      "en": "Stop water 15–20d before harvest",
+      "ta": "15–20 நாள் முன் நீர் நிறுத்தம்"
+    },
+    {
+      "en": "Boil, dry to <=10% & polish",
+      "ta": "வேகவைத்து <=10% ஈரப்பதத்தில் பாலிஷ்"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - IISR (Kozhikode)",
+      "title": "Turmeric Production & Curing Technology",
+      "url": "https://spices.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Turmeric Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

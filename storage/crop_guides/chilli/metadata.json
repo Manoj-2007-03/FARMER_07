@@ -1,0 +1,71 @@
+{
+  "cropId": "chilli",
+  "name": {
+    "en": "Chilli",
+    "ta": "மிளகாய்"
+  },
+  "scientificName": "Capsicum annuum",
+  "botanicalFamily": "Solanaceae",
+  "aliases": [
+    "chilli",
+    "chili",
+    "mirch",
+    "milagai",
+    "மிளகாய்"
+  ],
+  "tanglishAliases": [
+    "milagai",
+    "chilli",
+    "chili",
+    "mirch"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/chilli/chilli_en.pdf",
+      "fileSize": 1522003,
+      "pages": 9,
+      "sha256": "5c2b0df8cf3b62013351ae60fb0aa9d2c0616428e516e208f4c15ac8c44c2948",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/chilli/chilli_ta.pdf",
+      "fileSize": 1547833,
+      "pages": 9,
+      "sha256": "3b51a7994279d29955e79629317749542f6ba78377376d2ae6bfc5e9fa5d3e4d",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": true,
+  "references": [
+    {
+      "source": "ICAR - IIHR / TNAU",
+      "title": "Chilli Production Technology",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Vegetables - Chilli Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

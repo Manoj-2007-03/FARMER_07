@@ -15,6 +15,12 @@ from pydantic import BaseModel
 from app.config import get_settings
 from app.database import claim_webhook_message
 from app.services.brain import handle_query
+from app.services.crop_guide_service import (
+    answer_specific_crop_question,
+    classify_crop_guide_intent,
+    deliver_crop_guide_pdf,
+    format_supported_crops_list,
+)
 from app.services.farmer_profile import format_profile_context, get_farmer_profile
 from app.services.multilingual import (
     INTERACTIVE_LANG_MAP,
@@ -239,6 +245,38 @@ async def _process_single_message(msg: dict, send_waiting_hint: bool = False) ->
                 menu_res = await handle_menu_text_input(sender, text_body)
                 if menu_res is not None:
                     return {"to": sender, "type": "menu", **menu_res}
+
+                # SCCGS: Pre-generated visual PDF crop guide delivery & verified Q&A
+                state = get_farmer_language_state(sender)
+                saved_lang = state.get("preferred_lang") or "ta"
+                guide_intent = classify_crop_guide_intent(text_body, saved_lang=saved_lang)
+                if guide_intent["intent"] == "crop_list":
+                    list_msg = format_supported_crops_list(guide_intent["language"])
+                    delivery = await _deliver_reply(sender, list_msg, "crop_list")
+                    return {"to": sender, "type": "crop_list", "lang": guide_intent["language"], "delivery": delivery}
+                if guide_intent["intent"] == "crop_guide" and guide_intent["crop"]:
+                    pdf_res = await deliver_crop_guide_pdf(
+                        sender=sender,
+                        crop_id=guide_intent["crop"],
+                        lang=guide_intent["language"],
+                        query_text=text_body,
+                    )
+                    return {"to": sender, "type": "crop_guide_pdf", **pdf_res}
+                if guide_intent["intent"] == "crop_specific_question" and guide_intent["crop"]:
+                    qa = answer_specific_crop_question(
+                        guide_intent["crop"], text_body, lang=guide_intent["language"]
+                    )
+                    if qa:
+                        delivery = await _deliver_reply(sender, qa["answer"], f"crop_qa:{qa['section']}")
+                        return {
+                            "to": sender,
+                            "type": "crop_qa",
+                            "lang": guide_intent["language"],
+                            "crop_id": guide_intent["crop"],
+                            "section": qa["section"],
+                            "answer": qa["answer"],
+                            "delivery": delivery,
+                        }
 
                 voice_req = parse_voice_weather_trigger(text_body)
                 effective_query = voice_req["clean_query"]

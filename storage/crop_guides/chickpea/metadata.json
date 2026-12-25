@@ -1,0 +1,71 @@
+{
+  "cropId": "chickpea",
+  "name": {
+    "en": "Chickpea",
+    "ta": "கொண்டைக்கடலை"
+  },
+  "scientificName": "Cicer arietinum",
+  "botanicalFamily": "Fabaceae",
+  "aliases": [
+    "chickpea",
+    "chana",
+    "bengal gram",
+    "kondaikadalai",
+    "கொண்டைக்கடலை"
+  ],
+  "tanglishAliases": [
+    "kondaikadalai",
+    "chana",
+    "chickpea",
+    "bengal gram"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/chickpea/chickpea_en.pdf",
+      "fileSize": 1428747,
+      "pages": 9,
+      "sha256": "49fd286d1b88934b38f789fe5cdd43e6bdc19e1a3154749d0a23e60b45848bd3",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/chickpea/chickpea_ta.pdf",
+      "fileSize": 1472765,
+      "pages": 9,
+      "sha256": "0f21aca80ee580ccbfbf5d48290952a6db9bca348af187b3ed9a06ac2d3625fd",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - IIPR (Kanpur)",
+      "title": "Chickpea Production Technology",
+      "url": "https://iipr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Chickpea Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

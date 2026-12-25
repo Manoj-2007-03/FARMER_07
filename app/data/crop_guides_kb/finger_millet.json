@@ -1,0 +1,1241 @@
+{
+  "crop_id": "finger_millet",
+  "name_en": "Finger Millet",
+  "name_ta": "கேழ்வரகு",
+  "scientific_name": "Eleusine coracana",
+  "botanical_family": "Poaceae",
+  "category": {
+    "en": "Cereals & Millets",
+    "ta": "தானியங்கள் & சிறுதானியங்கள்"
+  },
+  "regional_names": {
+    "en": "Kezhvaragu / Ragi (Tamil), Mandua (Hindi), Ragulu (Telugu), Ragi (Kannada)",
+    "ta": "Kezhvaragu / Ragi (Tamil), Mandua (Hindi), Ragulu (Telugu), Ragi (Kannada)"
+  },
+  "aliases": [
+    "finger millet",
+    "ragi",
+    "kezhvaragu",
+    "kelvaragu",
+    "கேழ்வரகு",
+    "ராகி"
+  ],
+  "tanglish_aliases": [
+    "kezhvaragu",
+    "kelvaragu",
+    "ragi",
+    "finger millet"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Sowing (DAS) in the main field.",
+    "ta": "நாள் 1 என்பது பிரதான வயலில் விதை விதைக்கும் நாளைக் குறிக்கும் (DAS)."
+  },
+  "introduction": {
+    "en": "Finger Millet (Ragi / Kezhvaragu) is a calcium-rich nutri-cereal widely grown in Karnataka and Tamil Nadu.\n- Major States: Karnataka, Tamil Nadu, Uttarakhand, Maharashtra, Odisha.\n- Major TN Districts: Dharmapuri, Krishnagiri, Salem, Vellore, Erode.",
+    "ta": "கேழ்வரகு / ராகி (Eleusine coracana) கால்சியம் சத்து மிகுந்த முக்கியச் சிறுதானியப் பயிராகும்.\n- தமிழ்நாட்டின் முக்கிய மாவட்டங்கள்: தர்மபுரி, கிருஷ்ணகிரி, சேலம், வேலூர், ஈரோடு."
+  },
+  "climate": {
+    "en": "- 20–32°C; 500–900 mm rainfall; grows from plains up to 2,000 m.",
+    "ta": "- 20–32°C; 500–900 மி.மீ மழை; சமவெளி மற்றும் மலைப் பகுதிகளில் வளரும்."
+  },
+  "soil": {
+    "en": "- Red loams, sandy loams, and light alluvial soils; pH 5.0–7.5.",
+    "ta": "- செம்மண், மணல் கலந்த இருமண் நிலம்; pH 5.0–7.5."
+  },
+  "varieties": [
+    {
+      "name": "CO 15",
+      "type": {
+        "en": "High Yielding",
+        "ta": "அதிக மகசூல்"
+      },
+      "duration_days": "110–115d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Adi / Purattasi / Thai",
+        "ta": "ஆடி / புரட்டாசி / தை"
+      },
+      "yield_potential": {
+        "en": "3.2–3.5 t/ha",
+        "ta": "3.2–3.5 டன்/எக்"
+      },
+      "features": {
+        "en": "Non-lodging, blast resistant.",
+        "ta": "சாயாத தன்மை, குலைநோய் எதிர்ப்பு."
+      }
+    },
+    {
+      "name": "GPU 28",
+      "type": {
+        "en": "Blast Resistant",
+        "ta": "குலைநோய் எதிர்ப்பு"
+      },
+      "duration_days": "110–115d",
+      "regions": {
+        "en": "Karnataka & TN",
+        "ta": "கர்நாடகா & தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Kharif & Rabi",
+        "ta": "கரீப் & ரபி"
+      },
+      "yield_potential": {
+        "en": "3.5–4.0 t/ha",
+        "ta": "3.5–4.0 டன்/எக்"
+      },
+      "features": {
+        "en": "Widely popular, high finger number.",
+        "ta": "அதிக விரல் கதிர்கள்."
+      }
+    },
+    {
+      "name": "Paiyur 2",
+      "type": {
+        "en": "Rainfed",
+        "ta": "மானாவாரி"
+      },
+      "duration_days": "115d",
+      "regions": {
+        "en": "North-West TN",
+        "ta": "வடமேற்கு தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Adi / Purattasi",
+        "ta": "ஆடி / புரட்டாசி"
+      },
+      "yield_potential": {
+        "en": "2.5–3.0 t/ha",
+        "ta": "2.5–3.0 டன்/எக்"
+      },
+      "features": {
+        "en": "Drought tolerant.",
+        "ta": "வறட்சி தாங்கும்."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "Kharif/Adi (Jun–Jul), Purattasi (Sep–Oct), Thai (Jan–Feb).",
+    "ta": "ஆடி (ஜூன்–ஜூலை), புரட்டாசி (செப்–அக்), தை (ஜன–பிப்)."
+  },
+  "land_preparation": {
+    "en": "1. 2–3 ploughings to fine tilth + 12.5 t/ha FYM.\n2. Form ridges/furrows or flat beds with moisture conservation furrows.",
+    "ta": "1. 2–3 முறை உழவு + 12.5 டன்/எக் தொழுஉரம்.\n2. மழைநீர் சேமிப்புப் பார்கள் அல்லது பாத்திகள் அமைக்கவும்."
+  },
+  "seed_selection": {
+    "en": "- Certified Seed.\n- Seed Rate: 5 kg/ha (transplanted); 8–10 kg/ha (direct sown).\n- Treat with Azospirillum (600 g/ha) + Phosphobacteria (600 g/ha) and Trichoderma (4 g/kg).",
+    "ta": "- சான்றளிக்கப்பட்ட விதை.\n- விதை அளவு: 5 கிலோ/எக்டர் (நடவு); 8–10 கிலோ/எக்டர் (நேரடி விதைப்பு).\n- அசோஸ்பைரில்லம் + பாஸ்போபாக்டீரியா + டிரைக்கோடெர்மா விதை நேர்த்தி."
+  },
+  "nursery_management": {
+    "en": "Direct-sown field crop in most regions (or 18-day raised-bed nursery for Finger Millet transplanting). Ensure fine seedbed tilth and seed treatment.",
+    "ta": "பெரும்பாலான பகுதிகளில் நேரடி விதைப்பு (கேழ்வரகுக்கு 18 நாள் நாற்றங்கால் நடவும் உண்டு). விதைக்கு முன் நிலத்தை நன்கு பண்படுத்தி விதை நேர்த்தி செய்யவும்."
+  },
+  "sowing_transplanting": {
+    "en": "- Spacing: 30×10 cm (transplanted) or 22.5×10 cm. at 2–3 cm depth; thin at 12–15 DAS.",
+    "ta": "- இடைவெளி: 30×10 செ.மீ (நடவு) அல்லது 22.5×10 செ.மீ.; 2–3 செ.மீ ஆழம்; 12–15 நாளில் பயிர் கலைத்தல்."
+  },
+  "calendar": [
+    {
+      "day_range": "Pre-sowing",
+      "stage": {
+        "en": "Land Prep",
+        "ta": "நிலம் தயாரிப்பு"
+      },
+      "expected_condition": {
+        "en": "Fine tilth",
+        "ta": "பதமான நிலம்"
+      },
+      "activities": {
+        "en": "Plough, incorporate 12.5 t/ha FYM & basal NPK.",
+        "ta": "உழவு, தொழுஉரம் & அடியுரம்."
+      },
+      "irrigation": {
+        "en": "Pre-sowing if irrigated",
+        "ta": "முன் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal P, K + 50% N",
+        "ta": "அடியுரம்"
+      },
+      "weed_mgmt": {
+        "en": "Clean seedbed",
+        "ta": "களை நீக்கம்"
+      },
+      "pest_monitoring": {
+        "en": "Seed treatment",
+        "ta": "விதை நேர்த்தி"
+      },
+      "disease_monitoring": {
+        "en": "Clean seed",
+        "ta": "சுத்தமான விதை"
+      },
+      "precautions": {
+        "en": "Avoid deep sowing",
+        "ta": "ஆழமாக விதைக்க வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Ready field",
+        "ta": "தயார் நிலம்"
+      }
+    },
+    {
+      "day_range": "Day 1 – 18 DAS",
+      "stage": {
+        "en": "Germination & Thinning",
+        "ta": "முளைப்பு & கலைத்தல்"
+      },
+      "expected_condition": {
+        "en": "Uniform stand",
+        "ta": "சீரான முளைப்பு"
+      },
+      "activities": {
+        "en": "Gap fill & thin to 1 plant/hill at 12–15 DAS.",
+        "ta": "12–15 நாளில் பயிர் கலைத்தல் & இடைநடவு."
+      },
+      "irrigation": {
+        "en": "Life irrigation at 3–4 DAS (if irrigated)",
+        "ta": "3–4 நாளில் உயிர்த் தண்ணீர்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal active",
+        "ta": "அடியுரம்"
+      },
+      "weed_mgmt": {
+        "en": "1st weeding at 15 DAS",
+        "ta": "15ம் நாளில் களை"
+      },
+      "pest_monitoring": {
+        "en": "Watch shoot fly",
+        "ta": "குருத்து ஈ கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Rogue downy mildew plants",
+        "ta": "நோயுற்ற செடி நீக்கம்"
+      },
+      "precautions": {
+        "en": "Never sow >3 cm deep",
+        "ta": "3 செ.மீ மேல் ஆழம் வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Optimal population",
+        "ta": "சரியான பயிர் எண்ணிக்கை"
+      }
+    },
+    {
+      "day_range": "Days 20 – 45 DAS",
+      "stage": {
+        "en": "Vegetative & Tillering",
+        "ta": "வளர்ச்சிப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Rapid canopy & tillers",
+        "ta": "தூர் மற்றும் இலை வளர்ச்சி"
+      },
+      "activities": {
+        "en": "2nd weeding (30 DAS) + top dress remaining N.",
+        "ta": "30ம் நாளில் களை + மேலுரம்."
+      },
+      "irrigation": {
+        "en": "Irrigate at 25–30 DAS if dry",
+        "ta": "வறட்சியில் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Top dress remaining 50% N",
+        "ta": "மீதமுள்ள 50% N மேலுரம்"
+      },
+      "weed_mgmt": {
+        "en": "Critical weed-free period (15–35 DAS)",
+        "ta": "களை இல்லா முக்கியக் காலம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch stem borer",
+        "ta": "தண்டு துளைப்பான்"
+      },
+      "disease_monitoring": {
+        "en": "Watch rust/blast",
+        "ta": "துரு/குலைநோய்"
+      },
+      "precautions": {
+        "en": "Top dress with soil moisture",
+        "ta": "ஈரப்பதத்தில் உரமிடவும்"
+      },
+      "expected_outcome": {
+        "en": "Vigorous vegetative growth",
+        "ta": "வலுவான வளர்ச்சி"
+      }
+    },
+    {
+      "day_range": "Days 46 – 75 DAS",
+      "stage": {
+        "en": "Flowering & Earhead",
+        "ta": "பூக்கும் & கதிர் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Earhead emergence & pollination",
+        "ta": "கதிர் வெளிவருதல்"
+      },
+      "activities": {
+        "en": "Keep field undisturbed; bird scaring.",
+        "ta": "பறவை பாதுகாப்பு."
+      },
+      "irrigation": {
+        "en": "CRITICAL: Irrigate at flowering & grain fill",
+        "ta": "பூக்கும் & மணிப் பருவப் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None unless deficient",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "Canopy shades weeds",
+        "ta": "களை கட்டுப்பாடு"
+      },
+      "pest_monitoring": {
+        "en": "Watch earhead bug & midge",
+        "ta": "கதிர் நாவாய்ப்பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Watch ergot / smut / blast",
+        "ta": "தேன் ஒழுகல் / கரிப்பூட்டை"
+      },
+      "precautions": {
+        "en": "Avoid spray during anthesis",
+        "ta": "மகரந்த நேரத்தில் தெளிப்பு வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Full grain set",
+        "ta": "நிறைந்த மணி பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Days 80 – 115 DAS",
+      "stage": {
+        "en": "Maturity & Harvest",
+        "ta": "முதிர்ச்சி & அறுவடை"
+      },
+      "expected_condition": {
+        "en": "Hard grains in earheads",
+        "ta": "மணிகள் கடினமாதல்"
+      },
+      "activities": {
+        "en": "Harvest earheads when grains harden.",
+        "ta": "மணிகள் கடினமானவுடன் கதிர் அறுவடை."
+      },
+      "irrigation": {
+        "en": "Stop 10–15d before harvest",
+        "ta": "10–15 நாள் முன் நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "pest_monitoring": {
+        "en": "Bird scaring",
+        "ta": "பறவை விரட்டல்"
+      },
+      "disease_monitoring": {
+        "en": "Harvest dry",
+        "ta": "மழையில் நனையாமல் அறுவடை"
+      },
+      "precautions": {
+        "en": "Avoid shattering",
+        "ta": "மணிகள் உதிராமல் அறுவடை"
+      },
+      "expected_outcome": {
+        "en": "Clean harvested earheads",
+        "ta": "சுத்தமான கதிர்கள்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Threshing, Drying & Storage",
+        "ta": "கதிரடித்தல் & சேமிப்பு"
+      },
+      "expected_condition": {
+        "en": "Dry clean grain",
+        "ta": "உலர் சுத்தமான தானியம்"
+      },
+      "activities": {
+        "en": "Sun-dry earheads, thresh, winnow, grade & bag.",
+        "ta": "காய வைத்துத் தாளடித்துத் தூற்றி மூட்டை பிடித்தல்."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "Clean threshing floor",
+        "ta": "களம் சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch storage pests",
+        "ta": "சேமிப்புப் பூச்சி கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Dry to <=12% moisture",
+        "ta": "<=12% ஈரப்பதத்திற்குக் காய வைத்தல்"
+      },
+      "precautions": {
+        "en": "Store in airtight/dry bags on pallets",
+        "ta": "உலர் கிடங்கில் சேமிப்பு"
+      },
+      "expected_outcome": {
+        "en": "Safe long-term storage",
+        "ta": "பாதுகாப்பான சேமிப்பு"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Drought-hardy crop; 3–4 supplemental irrigations at critical stages (Establishment, Tillering, Flowering, Grain filling) boost yield 2x.",
+    "ta": "வறட்சி தாங்கும் பயிர்; வேர் பிடிப்பு, தூர், பூக்கும் & மணிப் பருவத்தில் பாசனம் செய்தால் இரட்டிப்பு மகசூல்."
+  },
+  "fertilizer_notes": {
+    "en": "Irrigated: 60:30:30 kg/ha; Rainfed: 40:20:20 kg/ha.",
+    "ta": "பாசனம்: 60:30:30 கிலோ/எக்; மானாவாரி: 40:20:20 கிலோ/எக்."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Basal",
+        "ta": "அடியுரம்"
+      },
+      "nutrient": {
+        "en": "50% N + 100% P, K",
+        "ta": "50% N + 100% P, K"
+      },
+      "quantity": {
+        "en": "30:30:30 kg/ha",
+        "ta": "30:30:30 கிலோ/எக்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் கலக்கவும்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "25–30 DAT/DAS",
+        "ta": "25–30ம் நாள்"
+      },
+      "nutrient": {
+        "en": "Remaining 50% N",
+        "ta": "மீதமுள்ள 50% N"
+      },
+      "quantity": {
+        "en": "30 kg N/ha",
+        "ta": "30 கிலோ N/எக்"
+      },
+      "method": {
+        "en": "Top dress + weeding",
+        "ta": "களைக்குப் பின் மேலுரம்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers + ZnSO4",
+        "ta": "தொழுஉரம் + உயிர் உரம் + துத்தநாகம்"
+      },
+      "quantity": {
+        "en": "10–12.5 t/ha FYM + Azospirillum/PSB + 25 kg ZnSO4 (if deficient)",
+        "ta": "10–12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate into soil before sowing",
+        "ta": "விதைக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Critical weed-free period: first 35 days; hand weeding/hoeing at 15 & 30 DAS.",
+    "ta": "முதல் 35 நாட்கள் களை இல்லாமல் வைக்கவும்; 15 & 30ம் நாளில் களை எடுத்தல்."
+  },
+  "pests": [
+    {
+      "name_en": "Pink Stem Borer",
+      "name_ta": "இளஞ்சிவப்புத் தண்டு துளைப்பான்",
+      "scientific_name": "Sesamia inferens",
+      "affected_parts": {
+        "en": "Stem",
+        "ta": "தண்டு"
+      },
+      "symptoms": {
+        "en": "Dead heart in young tillers.",
+        "ta": "நடுக்குருத்து வாடுதல்."
+      },
+      "favourable_conditions": {
+        "en": "Summer/dry spells",
+        "ta": "கோடை வறட்சி"
+      },
+      "risk_stage": {
+        "en": "20–45 DAS",
+        "ta": "20–45 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Clean cultivation.",
+        "ta": "சுத்த சாகுபடி."
+      },
+      "management": {
+        "en": "Rogue dead hearts; NSKE 5%.",
+        "ta": "பாதிக்கப்பட்ட தூர் நீக்கம்."
+      }
+    },
+    {
+      "name_en": "Ragi Aphids",
+      "name_ta": "கேழ்வரகு அசுவினி",
+      "scientific_name": "Hysteroneura setariae",
+      "affected_parts": {
+        "en": "Earheads & leaves",
+        "ta": "கதிர் & இலை"
+      },
+      "symptoms": {
+        "en": "Colonies sucking sap from fingers.",
+        "ta": "கதிர்களில் சாறு உறிஞ்சுதல்."
+      },
+      "favourable_conditions": {
+        "en": "Dry weather",
+        "ta": "வறண்ட சூழல்"
+      },
+      "risk_stage": {
+        "en": "Flowering",
+        "ta": "பூக்கும் பருவம்"
+      },
+      "prevention": {
+        "en": "Conserve ladybird beetles.",
+        "ta": "பொறி வண்டு பாதுகாப்பு."
+      },
+      "management": {
+        "en": "Neem oil 3%.",
+        "ta": "வேப்ப எண்ணெய் 3%."
+      }
+    },
+    {
+      "name_en": "Cutworm",
+      "name_ta": "வெட்டுப்புழு",
+      "scientific_name": "Spodoptera exigua",
+      "affected_parts": {
+        "en": "Seedlings",
+        "ta": "நாற்றுகள்"
+      },
+      "symptoms": {
+        "en": "Cut seedlings at ground level.",
+        "ta": "அடித்தண்டில் வெட்டு."
+      },
+      "favourable_conditions": {
+        "en": "Early stage",
+        "ta": "ஆரம்ப நிலை"
+      },
+      "risk_stage": {
+        "en": "1–20 DAS",
+        "ta": "1–20 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Light traps.",
+        "ta": "விளக்குப் பொறி."
+      },
+      "management": {
+        "en": "Flooding/Bt.",
+        "ta": "Bt தெளிப்பு."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Finger Millet Blast",
+      "name_ta": "கேழ்வரகு குலைநோய்",
+      "causal_organism": "Pyricularia grisea",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Spindle leaf spots, neck blackening, and finger blast.",
+        "ta": "இலைப் புள்ளி, கழுத்துக் கருகல் & விரல் கருகல்."
+      },
+      "favourable_conditions": {
+        "en": "Cloudy humid weather, excess N",
+        "ta": "மேகமூட்டம், அதிக யூரியா"
+      },
+      "prevention": {
+        "en": "Resistant varieties (CO 15, GPU 28); Pseudomonas seed treatment.",
+        "ta": "எதிர்ப்பு ரகம்; சூடோமோனாஸ்."
+      },
+      "management": {
+        "en": "Pseudomonas spray; consult AO if neck blast appears.",
+        "ta": "சூடோமோனாஸ்; கழுத்துக் கருகலுக்கு AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Leaf Blight",
+      "name_ta": "இலைக்கருகல்",
+      "causal_organism": "Helminthosporium nodulosum",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Dark brown oval leaf spots.",
+        "ta": "கரும்பழுப்புப் புள்ளிகள்."
+      },
+      "favourable_conditions": {
+        "en": "Heavy rain",
+        "ta": "கனமழை"
+      },
+      "prevention": {
+        "en": "Seed treatment.",
+        "ta": "விதை நேர்த்தி."
+      },
+      "management": {
+        "en": "Consult AO.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Mottle Streak Virus",
+      "name_ta": "வைரஸ் நரம்பு வெளுப்பு",
+      "causal_organism": "Ragi Mottle Streak Virus",
+      "disease_type": {
+        "en": "Viral",
+        "ta": "வைரஸ்"
+      },
+      "symptoms": {
+        "en": "Chlorotic streaks & stunting.",
+        "ta": "மஞ்சள் கோடுகள்."
+      },
+      "favourable_conditions": {
+        "en": "Leafhopper vector",
+        "ta": "தத்துப்பூச்சி"
+      },
+      "prevention": {
+        "en": "Control vectors.",
+        "ta": "தத்துப்பூச்சி கட்டுப்பாடு."
+      },
+      "management": {
+        "en": "Rogue infected plants.",
+        "ta": "நோயுற்ற செடி நீக்கம்."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Finger Millet.",
+        "ta": "கேழ்வரகு பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Open drainage channels in heavy rain; rainfed crops benefit from compartmental bunding.",
+    "ta": "கனமழையில் வடிகால் திறக்கவும்; மானாவாரியில் சிறு பாத்திகள் நீர் சேமிக்கும்."
+  },
+  "organic_cultivation": {
+    "en": "12.5 t/ha FYM + Azospirillum + Phosphobacteria + pulse intercropping (cowpea/black gram).",
+    "ta": "12.5 டன் தொழுஉரம் + அசோஸ்பைரில்லம் + பாஸ்போபாக்டீரியா + பயறு ஊடுபயிர்."
+  },
+  "intercultural_operations": {
+    "en": "Thinning at 12–15 DAS; intercultivation with blade harrow at 25 DAS.",
+    "ta": "12–15 நாளில் பயிர் கலைத்தல்; 25ம் நாளில் இடைஉழவு."
+  },
+  "harvesting": {
+    "en": "Harvest earheads in 2 pickings as fingers turn brown and grains harden (~100–115 days).",
+    "ta": "100–115 நாளில் கதிர்கள் பழுப்பு நிறமாக மாறும்போது 2 முறை அறுவடை."
+  },
+  "post_harvest": {
+    "en": "Sun-dry earheads, thresh, and dry grain to <=12% moisture for safe storage in dry bags/bins.",
+    "ta": "கதிர்களைக் காய வைத்து மணி உதிர்த்து <=12% ஈரப்பதத்தில் சேமிக்கவும்."
+  },
+  "yield_economics": {
+    "en": "Irrigated: 3.0–3.8 t/ha; Rainfed: 1.5–2.2 t/ha.",
+    "ta": "பாசனம்: 3.0–3.8 டன்/எக்; மானாவாரி: 1.5–2.2 டன்/எக்."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Skipping thinning at 15 DAS",
+        "ta": "15ம் நாளில் பயிர் கலைக்காதது"
+      },
+      "why_it_happens": {
+        "en": "Dense broadcasting",
+        "ta": "நெருக்கமாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Thin stalks & small earheads",
+        "ta": "மெலிந்த தண்டு & சிறு கதிர்"
+      },
+      "prevention": {
+        "en": "Line sow & thin",
+        "ta": "வரிசை விதைப்பு"
+      },
+      "correct_practice": {
+        "en": "Thin at 12–15 DAS",
+        "ta": "12–15 நாளில் கலைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Delayed harvesting after full maturity",
+        "ta": "முதிர்ந்த பின் அறுவடையைத் தாமதித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Waiting for labor/harvester",
+        "ta": "ஆள்/இயந்திரம் தாமதம்"
+      },
+      "crop_impact": {
+        "en": "Grain shattering, bird loss & rain damage",
+        "ta": "மணி உதிர்தல் & மழைச் சேதம்"
+      },
+      "prevention": {
+        "en": "Book harvester early",
+        "ta": "முன்கூட்டியே ஏற்பாடு"
+      },
+      "correct_practice": {
+        "en": "Harvest promptly at physiological maturity",
+        "ta": "முதிர்ந்தவுடன் உடனே அறுவடை"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Finger Millet?",
+        "ta": "கேழ்வரகு விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Kharif/Adi (Jun–Jul), Purattasi (Sep–Oct), Thai (Jan–Feb).",
+        "ta": "ஆடி (ஜூன்–ஜூலை), புரட்டாசி (செப்–அக்), தை (ஜன–பிப்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Finger Millet seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு கேழ்வரகு விதை தேவை?"
+      },
+      "answer": {
+        "en": "5 kg/ha (transplanted); 8–10 kg/ha (direct sown).",
+        "ta": "5 கிலோ/எக்டர் (நடவு); 8–10 கிலோ/எக்டர் (நேரடி விதைப்பு)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Finger Millet?",
+        "ta": "கேழ்வரகு பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Drought-hardy; critical at flowering and grain filling.",
+        "ta": "வறட்சி தாங்கும்; பூக்கும் & மணிப் பருவத்தில் பாசனம் அவசியம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Finger Millet?",
+        "ta": "கேழ்வரகு பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "Irrigated: 60:30:30 kg/ha; Rainfed: 40:20:20 kg/ha.",
+        "ta": "பாசனம்: 60:30:30 கிலோ/எக்; மானாவாரி: 40:20:20 கிலோ/எக்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Finger Millet?",
+        "ta": "கேழ்வரகு பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Finger Millet leaves turning yellow?",
+        "ta": "கேழ்வரகு இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Finger Millet?",
+        "ta": "கேழ்வரகு பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Early sowing, seed treatment, pulse intercropping, and neem IPM.",
+        "ta": "சரியான நேர விதைப்பு, விதை நேர்த்தி, வேப்பம் IPM."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Finger Millet?",
+        "ta": "கேழ்வரகு அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "Harvest earheads in 2 pickings as fingers turn brown and grains harden (~100–115 days).",
+        "ta": "100–115 நாளில் கதிர்கள் பழுப்பு நிறமாக மாறும்போது 2 முறை அறுவடை."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Finger Millet be stored?",
+        "ta": "அறுவடை செய்த கேழ்வரகு தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Dry grain to <=12% moisture and store in dry airtight bins/bags.",
+        "ta": "<=12% ஈரப்பதத்திற்குக் காய வைத்துச் சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Finger Millet?",
+        "ta": "கேழ்வரகு பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "Irrigated: 3.0–3.8 t/ha; Rainfed: 1.5–2.2 t/ha.",
+        "ta": "பாசனம்: 3.0–3.8 டன்/எக்; மானாவாரி: 1.5–2.2 டன்/எக்."
+      }
+    },
+    {
+      "question": {
+        "en": "Can Finger Millet be grown as a rainfed crop?",
+        "ta": "கேழ்வரகு மானாவாரியாகப் பயிரிடலாமா?"
+      },
+      "answer": {
+        "en": "Yes, Finger Millet is naturally drought-tolerant and well-suited to rainfed red and black soils.",
+        "ta": "ஆம், கேழ்வரகு வறட்சி தாங்கும் மானாவாரிப் பயிர்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the spacing for Finger Millet?",
+        "ta": "கேழ்வரகு பயிருக்கு இடைவெளி என்ன?"
+      },
+      "answer": {
+        "en": "30×10 cm (transplanted) or 22.5×10 cm.",
+        "ta": "30×10 செ.மீ (நடவு) அல்லது 22.5×10 செ.மீ."
+      }
+    },
+    {
+      "question": {
+        "en": "Which intercrop pairs well with Finger Millet?",
+        "ta": "கேழ்வரகு பயிருடன் எந்த ஊடுபயிர் ஏற்றது?"
+      },
+      "answer": {
+        "en": "Pulses like black gram, green gram, cowpea, or pigeon pea.",
+        "ta": "உளுந்து, பாசிப்பயறு, தட்டைப்பயறு அல்லது துவரை."
+      }
+    },
+    {
+      "question": {
+        "en": "How to control Shoot Fly in Finger Millet?",
+        "ta": "குருத்து ஈயை எப்படிக் கட்டுப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Sow early with onset of monsoon and use higher seed rate slightly if late.",
+        "ta": "பருவமழை தொடங்கியவுடன் விரைந்து விதைக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Is Finger Millet nutritious?",
+        "ta": "கேழ்வரகு சத்தான உணவா?"
+      },
+      "answer": {
+        "en": "Yes, rich in dietary fiber, iron, calcium/minerals, and slow-release complex carbs.",
+        "ta": "ஆம், நார்ச்சத்து, இரும்பு, கால்சியம் நிறைந்த சிறுதானியம்."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Finger Millet (Eleusine coracana)",
+      "ta": "கேழ்வரகு (Eleusine coracana)"
+    },
+    "Duration / காலம்": {
+      "en": "100–115 days",
+      "ta": "100–115 days"
+    },
+    "Season / பருவம்": {
+      "en": "Kharif/Adi (Jun–Jul), Purattasi (Sep–Oct), Thai (Jan–Feb).",
+      "ta": "ஆடி (ஜூன்–ஜூலை), புரட்டாசி (செப்–அக்), தை (ஜன–பிப்)."
+    },
+    "Soil & pH / மண்": {
+      "en": "- Red loams, sandy loams, and light alluvial soils; pH 5.0–7.5.",
+      "ta": "- செம்மண், மணல் கலந்த இருமண் நிலம்; pH 5.0–7.5."
+    },
+    "Seed Rate / விதை": {
+      "en": "5 kg/ha (transplanted); 8–10 kg/ha (direct sown).",
+      "ta": "5 கிலோ/எக்டர் (நடவு); 8–10 கிலோ/எக்டர் (நேரடி விதைப்பு)."
+    },
+    "Spacing / இடைவெளி": {
+      "en": "30×10 cm (transplanted) or 22.5×10 cm.",
+      "ta": "30×10 செ.மீ (நடவு) அல்லது 22.5×10 செ.மீ."
+    },
+    "Fertilizer / உரம்": {
+      "en": "Irrigated: 60:30:30 kg/ha; Rainfed: 40:20:20 kg/ha.",
+      "ta": "பாசனம்: 60:30:30 கிலோ/எக்; மானாவாரி: 40:20:20 கிலோ/எக்."
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "Irrigated: 3.0–3.8 t/ha; Rainfed: 1.5–2.2 t/ha.",
+      "ta": "பாசனம்: 3.0–3.8 டன்/எக்; மானாவாரி: 1.5–2.2 டன்/எக்."
+    }
+  },
+  "checklist": [
+    {
+      "en": "Soil test & 12.5 t/ha FYM",
+      "ta": "மண் பரிசோதனை & தொழுஉரம்"
+    },
+    {
+      "en": "Biofertilizer seed treatment",
+      "ta": "உயிர் உர விதை நேர்த்தி"
+    },
+    {
+      "en": "Timely sowing at 2–3 cm depth",
+      "ta": "உரிய நேரத்தில் 2–3 செ.மீ ஆழ விதைப்பு"
+    },
+    {
+      "en": "Thinning at 12–15 DAS",
+      "ta": "12–15 நாளில் பயிர் கலைத்தல்"
+    },
+    {
+      "en": "Weeding at 15 & 30 DAS",
+      "ta": "15 & 30 நாளில் களை எடுத்தல்"
+    },
+    {
+      "en": "Dry grain to <=12% moisture",
+      "ta": "<=12% ஈரப்பதத்தில் சேமிப்பு"
+    },
+    {
+      "en": "Field drainage channels cleared before monsoon",
+      "ta": "மழைக்கு முன் வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting completed",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/grain-fill irrigation ensured",
+      "ta": "பூக்கும் & மணிப் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage bags prepared before harvest",
+      "ta": "அறுவடைக்கு முன் உலர்ந்த சேமிப்புப் பைகள் தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - IIMR / TNAU",
+      "title": "Finger Millet Production Technology",
+      "url": "https://www.millets.res.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Finger Millet Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

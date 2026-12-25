@@ -1,0 +1,69 @@
+{
+  "cropId": "mustard",
+  "name": {
+    "en": "Mustard",
+    "ta": "கடுகு"
+  },
+  "scientificName": "Brassica juncea",
+  "botanicalFamily": "Brassicaceae",
+  "aliases": [
+    "mustard",
+    "sarson",
+    "kadugu",
+    "கடுகு"
+  ],
+  "tanglishAliases": [
+    "kadugu",
+    "mustard",
+    "sarson"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/mustard/mustard_en.pdf",
+      "fileSize": 1412177,
+      "pages": 9,
+      "sha256": "74cc4b5c0edbd948bca59c8848b2c94e1b0ba5be2808fe4572b1eda77c860d2c",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/mustard/mustard_ta.pdf",
+      "fileSize": 1470127,
+      "pages": 9,
+      "sha256": "dd7ee29360522a05e787fc29b43e843bda64970d9f9eecfaa85d0499d49b3ac5",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - DRMR (Bharatpur)",
+      "title": "Mustard Production Technology",
+      "url": "https://www.drmr.res.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Mustard Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

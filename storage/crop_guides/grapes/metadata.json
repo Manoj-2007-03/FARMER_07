@@ -1,0 +1,72 @@
+{
+  "cropId": "grapes",
+  "name": {
+    "en": "Grapes",
+    "ta": "திராட்சை"
+  },
+  "scientificName": "Vitis vinifera",
+  "botanicalFamily": "Vitaceae",
+  "aliases": [
+    "grapes",
+    "grape",
+    "angoor",
+    "thiratchai",
+    "dratchai",
+    "திராட்சை"
+  ],
+  "tanglishAliases": [
+    "thiratchai",
+    "dratchai",
+    "grapes",
+    "angoor"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/grapes/grapes_en.pdf",
+      "fileSize": 1438582,
+      "pages": 9,
+      "sha256": "e77b31b1b43102b1c3112dce6df6ee545213b902ff6bbd7cccf3a81c40217e5d",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/grapes/grapes_ta.pdf",
+      "fileSize": 1457237,
+      "pages": 9,
+      "sha256": "33d57a50c338d57b8676d54e8a0096ea09e14f9caa014f071c52c77caf951210",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - NRCG (Pune)",
+      "title": "Grape Cultivation & Residue-Free IPM",
+      "url": "https://nrcgrapes.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Grapes Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

@@ -1,0 +1,69 @@
+{
+  "cropId": "sugarcane",
+  "name": {
+    "en": "Sugarcane",
+    "ta": "கரும்பு"
+  },
+  "scientificName": "Saccharum officinarum",
+  "botanicalFamily": "Poaceae",
+  "aliases": [
+    "sugarcane",
+    "karumbu",
+    "ganna",
+    "கரும்பு"
+  ],
+  "tanglishAliases": [
+    "karumbu",
+    "sugarcane",
+    "ganna"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/sugarcane/sugarcane_en.pdf",
+      "fileSize": 1420642,
+      "pages": 9,
+      "sha256": "cf4a482d773fe977d1a5e1949031a16919fbcbf48f34e71ea52202b480ef2018",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/sugarcane/sugarcane_ta.pdf",
+      "fileSize": 1461242,
+      "pages": 10,
+      "sha256": "e113264f445d1774a7932389141601886560dcb5f5a990329cdd10d041934dbb",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - Sugarcane Breeding Institute (Coimbatore)",
+      "title": "Sugarcane Varieties & SSI Technology",
+      "url": "https://sugarcane.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Sugarcane Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

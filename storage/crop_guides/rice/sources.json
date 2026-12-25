@@ -1,0 +1,15 @@
+{
+  "cropId": "rice",
+  "images": {
+    "detail": {
+      "local_path": "images/rice_detail.jpg",
+      "title": "File:Crop Harvesting Machine 2.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Crop_Harvesting_Machine_2.JPG",
+      "license": "CC BY 3.0",
+      "author": "Fotokannan",
+      "size_bytes": 78306,
+      "verified_real_photo": true
+    }
+  },
+  "collectedAt": "2026-12-25"
+}

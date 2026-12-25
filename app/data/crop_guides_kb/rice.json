@@ -1,0 +1,1302 @@
+{
+  "crop_id": "rice",
+  "name_en": "Rice",
+  "name_ta": "நெல்",
+  "scientific_name": "Oryza sativa",
+  "botanical_family": "Poaceae",
+  "category": {
+    "en": "Cereals (Staple Grain)",
+    "ta": "தானியப் பயிர்கள் (முக்கிய உணவுத் தானியம்)"
+  },
+  "regional_names": {
+    "en": "Nel / Nellu / Arisi (Tamil), Dhan / Chawal (Hindi), Vari (Telugu), Bhatta (Kannada)",
+    "ta": "நெல் / நெல்லு / அரிசி (தமிழ்), தான் (இந்தி), வரி (தெலுங்கு)"
+  },
+  "aliases": [
+    "rice",
+    "paddy",
+    "nel",
+    "nellu",
+    "arisi",
+    "நெல்",
+    "அரிசி",
+    "நெல்லு"
+  ],
+  "tanglish_aliases": [
+    "nel",
+    "nellu",
+    "nellu saagupadi",
+    "paddy",
+    "arisi"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Transplanting (DAT) 21–25 day-old seedlings (or 14-day seedlings under SRI) into the puddled main field.",
+    "ta": "நாள் 1 என்பது 21–25 நாள் நாற்றுகளை (SRI முறையில் 14 நாள் நாற்று) சேற்று வயலில் நடவு செய்யும் நாளைக் குறிக்கும்."
+  },
+  "introduction": {
+    "en": "Rice (Oryza sativa) is India's primary staple cereal crop, supporting food security and rural livelihoods across irrigated and rainfed ecosystems.\n- Major States: West Bengal, Uttar Pradesh, Punjab, Tamil Nadu, Andhra Pradesh, Telangana, Odisha, Chhattisgarh.\n- Major TN Districts: Thanjavur, Tiruvarur, Nagapattinam, Mayiladuthurai, Cuddalore, Villupuram, Tirunelveli, Madurai.\n- Crop Duration: Short (105–115d), Medium (125–135d), Long (145–155d); Annual grass.",
+    "ta": "நெல் (Oryza sativa) இந்தியாவின் முதன்மையான உணவுத் தானியப் பயிராகும்.\n- முக்கிய மாநிலங்கள்: மேற்கு வங்காளம், உத்தரப் பிரதேசம், பஞ்சாப், தமிழ்நாடு, ஆந்திரா, தெலங்கானா, ஒடிசா.\n- தமிழ்நாட்டின் முக்கிய மாவட்டங்கள்: தஞ்சாவூர், திருவாரூர், நாகப்பட்டினம், மயிலாடுதுறை, கடலூர், விழுப்புரம், திருநெல்வேலி.\n- பயிர் காலம்: குறுகிய காலம் (105–115 நாட்கள்), மத்திய காலம் (125–135 நாட்கள்), நீண்ட காலம் (145–155 நாட்கள்)."
+  },
+  "climate": {
+    "en": "- Ideal Temperature: 20–37°C; germination 20–35°C; flowering optimal 26–30°C.\n- Rainfall: 1,000–1,500 mm (or assured canal/borewell irrigation).\n- Sunlight: Bright sunshine during grain filling boosts yield.\n- Limitations: >38°C at flowering causes spikelet sterility; <15°C delays panicle initiation; submergence >7 days damages non-tolerant varieties.",
+    "ta": "- உகந்த வெப்பநிலை: 20–37°C; பூக்கும் பருவத்தில் 26–30°C சிறந்தது.\n- மழையளவு: 1,000–1,500 மி.மீ (அல்லது உறுதி செய்யப்பட்ட பாசனம்).\n- சூரிய ஒளி: மணி பிடிக்கும் பருவத்தில் நல்ல சூரிய ஒளி அவசியம்.\n- பாதிப்புகள்: பூக்கும்போது >38°C வெப்பம் பதர்களை அதிகரிக்கும்; <15°C குளிர் வளர்ச்சியைத் தாமதப்படுத்தும்."
+  },
+  "soil": {
+    "en": "- Suitable Soils: Clay loam, alluvial, and heavy wetland soils with good water retention.\n- Ideal pH: 5.5 – 7.0 (tolerates 5.0–8.0 with reclamation).\n- Soil Testing: Test NPK and Zinc before Samba/Kuruvai; apply gypsum for sodic soils.",
+    "ta": "- ஏற்ற மண்: களிமண், வண்டல் மண் மற்றும் நீர் பிடிப்புத் திறன் கொண்ட நன்செய் நிலங்கள்.\n- உகந்த pH: 5.5 – 7.0.\n- மண் பரிசோதனை: குறுவை/சம்பாவுக்கு முன் N, P, K மற்றும் துத்தநாகம் பரிசோதிக்கவும்."
+  },
+  "varieties": [
+    {
+      "name": "ADT 43",
+      "type": {
+        "en": "Short Duration",
+        "ta": "குறுகிய காலம்"
+      },
+      "duration_days": "110 days",
+      "regions": {
+        "en": "Tamil Nadu (Kuruvai/Kar)",
+        "ta": "தமிழ்நாடு (குறுவை/கார்)"
+      },
+      "season": {
+        "en": "Jun–Jul, Dec–Jan",
+        "ta": "ஜூன்–ஜூலை, டிச–ஜன"
+      },
+      "yield_potential": {
+        "en": "5.9 t/ha",
+        "ta": "5.9 டன்/எக்டர்"
+      },
+      "features": {
+        "en": "Fine white grain, medium slender, high milling recovery.",
+        "ta": "சன்ன ரகம், அதிக அரிசித் திறன்."
+      }
+    },
+    {
+      "name": "CO 51",
+      "type": {
+        "en": "Short Duration",
+        "ta": "குறுகிய காலம்"
+      },
+      "duration_days": "105–110 days",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Kuruvai / Navarai",
+        "ta": "குறுவை / நவரை"
+      },
+      "yield_potential": {
+        "en": "6.6 t/ha",
+        "ta": "6.6 டன்/எக்டர்"
+      },
+      "features": {
+        "en": "Moderately resistant to blast & BPH.",
+        "ta": "குலைநோய் & புகையான் மித எதிர்ப்பு."
+      }
+    },
+    {
+      "name": "ADT 45",
+      "type": {
+        "en": "Short Duration",
+        "ta": "குறுகிய காலம்"
+      },
+      "duration_days": "110 days",
+      "regions": {
+        "en": "Cauvery Delta & TN",
+        "ta": "காவிரி டெல்டா & தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Kuruvai / Sornavari",
+        "ta": "குறுவை / சொர்ணவாரி"
+      },
+      "yield_potential": {
+        "en": "6.1 t/ha",
+        "ta": "6.1 டன்/எக்டர்"
+      },
+      "features": {
+        "en": "Resistant to gall midge, white fine grain.",
+        "ta": "ஆனைக்கொம்பன் எதிர்ப்பு, சன்ன அரிசி."
+      }
+    },
+    {
+      "name": "BPT 5204 (Samba Mahsuri)",
+      "type": {
+        "en": "Medium-Long",
+        "ta": "மத்திய-நீண்ட காலம்"
+      },
+      "duration_days": "145 days",
+      "regions": {
+        "en": "TN, AP, Telangana, Karnataka",
+        "ta": "தமிழ்நாடு, ஆந்திரா, தெலங்கானா"
+      },
+      "season": {
+        "en": "Samba / Kharif (Aug–Sep)",
+        "ta": "சம்பா / கரீப்"
+      },
+      "yield_potential": {
+        "en": "5.5–6.0 t/ha",
+        "ta": "5.5–6.0 டன்/எக்டர்"
+      },
+      "features": {
+        "en": "Premium fine cooking quality.",
+        "ta": "உயர்ந்த சமையல் தரம் கொண்ட சன்ன ரகம்."
+      }
+    },
+    {
+      "name": "Swarna (MTU 7029)",
+      "type": {
+        "en": "Long Duration",
+        "ta": "நீண்ட காலம்"
+      },
+      "duration_days": "145–150 days",
+      "regions": {
+        "en": "Eastern & Southern India",
+        "ta": "கிழக்கு & தென் இந்தியா"
+      },
+      "season": {
+        "en": "Kharif",
+        "ta": "கரீப்"
+      },
+      "yield_potential": {
+        "en": "6.0–6.5 t/ha",
+        "ta": "6.0–6.5 டன்/எக்டர்"
+      },
+      "features": {
+        "en": "High yielder for lowlands.",
+        "ta": "பள்ளமான நன்செய் நிலங்களுக்கு ஏற்றது."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "- Tamil Nadu: Kuruvai/Kar (Jun–Jul), Samba (Aug–Sep), Thaladi (Sep–Oct), Navarai/Summer (Dec–Feb).\n- Pan-India: Kharif (Jun–Jul) and Rabi/Boro (Nov–Jan).\n- Delayed sowing reduces tillers and exposes crop to NE monsoon cyclonic lodging.",
+    "ta": "- தமிழ்நாடு: குறுவை/கார் (ஜூன்–ஜூலை), சம்பா (ஆக–செப்), தாளடி (செப்–அக்), நவரை (டிச–பிப்).\n- இந்தியா முழுவதும்: கரீப் (ஜூன்–ஜூலை) & ரபி (நவ–ஜன)."
+  },
+  "land_preparation": {
+    "en": "1. Plough dry 2–3 times; grow & incorporate Dhaincha green manure (6.25 t/ha) 15 days before puddling.\n2. Flood and puddle 2–3 times; level finely (laser leveling saves 20% water).\n3. Apply 12.5 t/ha FYM/compost + basal P, K + biofertilizers before final leveling.",
+    "ta": "1. 2–3 முறை புழுதி உழவு; தக்கைப்பூண்டு பசுந்தாள் உரம் வளர்த்து மடக்கி உழவும்.\n2. நீர் கட்டி 2–3 முறை சேற்று உழவு செய்து சமப்படுத்தவும்.\n3. எக்டருக்கு 12.5 டன் தொழுஉரம் மற்றும் அடியுரம் இடவும்."
+  },
+  "seed_selection": {
+    "en": "- Certified Seed (>=80% germination). Brine solution floatation removes unfilled chaffy grains.\n- Seed Rate: Conventional transplanting: 30–40 kg/ha (12–16 kg/acre) for fine varieties; 7–8 kg/ha (3 kg/acre) for SRI; 60–75 kg/ha direct seeded.\n- Seed Treatment: Pseudomonas fluorescens (10 g/kg) or Carbendazim (2 g/kg) per TNAU.",
+    "ta": "- சான்றளிக்கப்பட்ட விதை (>=80% முளைப்பு).\n- விதை அளவு: சாதாரண நடவு 30–40 கிலோ/எக்டர் (12–16 கிலோ/ஏக்கர்); SRI ஒற்றை நாற்று 7–8 கிலோ/எக்டர்; நேரடி விதைப்பு 60–75 கிலோ/எக்டர்.\n- விதை நேர்த்தி: சூடோமோனாஸ் (10 கிராம்/கிலோ)."
+  },
+  "nursery_management": {
+    "en": "- Wet Nursery: 800 sq.m (20 cents) per ha; raised beds with drainage channels; apply 1 t FYM + 40 kg DAP.\n- Dapog / Mat Nursery (SRI): 100 sq.m per ha on polythene sheet; ready in 14 days.\n- Keep thin film of water; watch for thrips and blast in nursery.",
+    "ta": "- சேற்றங்கால்: எக்டருக்கு 20 சென்ட் (800 ச.மீ); பாய் நாற்றங்கால் (SRI): 100 ச.மீ.\n- லேசான நீர் தேக்கம்; நாற்றங்காலில் இலைப்பேன் & குலைநோய் கண்காணிக்கவும்."
+  },
+  "sowing_transplanting": {
+    "en": "- Transplanting Age: 21–25 days (conventional) or 14 days (SRI).\n- Spacing: 20×10 cm or 20×15 cm (conventional, 2–3 seedlings/hill); 25×25 cm (SRI, 1 seedling/hill).\n- Plant shallow (2–3 cm depth) for vigorous tillering; gap-fill at 7–10 DAT.",
+    "ta": "- நாற்று வயது: 21–25 நாட்கள் (SRI: 14 நாட்கள்).\n- இடைவெளி: சாதாரண நடவு 20×15 செ.மீ; SRI நடவு 25×25 செ.மீ (1 நாற்று).\n- ஆழம்: 2–3 செ.மீ ஆழத்தில் நடவும்; 7–10 நாளில் இடைநடவு."
+  },
+  "calendar": [
+    {
+      "day_range": "Pre-planting (-25 to -1 d)",
+      "stage": {
+        "en": "Nursery & Puddling",
+        "ta": "நாற்றங்கால் & சேற்று உழவு"
+      },
+      "expected_condition": {
+        "en": "Levelled puddled field; 21–25d seedlings ready",
+        "ta": "சமப்படுத்தப்பட்ட சேற்று வயல்"
+      },
+      "activities": {
+        "en": "Raise wet/mat nursery, incorporate green manure & FYM, puddle & level.",
+        "ta": "நாற்றங்கால் வளர்ப்பு, பசுந்தாள் உரம் மடக்கி உழவு."
+      },
+      "irrigation": {
+        "en": "Maintain 2–3 cm water for puddling",
+        "ta": "சேற்று உழவுக்கு 2–3 செ.மீ நீர்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal P, K + 25–50% N + ZnSO4 25 kg/ha if deficient",
+        "ta": "அடியுரம் P, K + 25% N + துத்தநாகம்"
+      },
+      "weed_mgmt": {
+        "en": "Stale seedbed / thorough puddling",
+        "ta": "நன்கு சேற்று உழவு மூலம் களை அழிப்பு"
+      },
+      "pest_monitoring": {
+        "en": "Monitor nursery thrips",
+        "ta": "நாற்றங்காலில் இலைப்பேன் கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Seed treatment with Pseudomonas",
+        "ta": "சூடோமோனாஸ் விதை நேர்த்தி"
+      },
+      "precautions": {
+        "en": "Do not use over-aged (>30d) seedlings",
+        "ta": "30 நாளுக்கு மேற்பட்ட முதிர்ந்த நாற்று வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Healthy seedlings & levelled field",
+        "ta": "ஆரோக்கிய நாற்று & சம நிலம்"
+      }
+    },
+    {
+      "day_range": "Day 1 – 10 DAT",
+      "stage": {
+        "en": "Transplanting & Root Establishment",
+        "ta": "நடவு & வேர் பிடிப்பு"
+      },
+      "expected_condition": {
+        "en": "Seedlings upright & greening",
+        "ta": "நாற்றுகள் பச்சை பிடித்தல்"
+      },
+      "activities": {
+        "en": "Transplant shallow (2–3 cm); gap fill at 7 DAT.",
+        "ta": "2–3 செ.மீ ஆழத்தில் நடவு; 7ம் நாளில் இடைநடவு."
+      },
+      "irrigation": {
+        "en": "Thin film (1–2 cm) water; avoid deep submergence",
+        "ta": "1–2 செ.மீ லேசான நீர்"
+      },
+      "nutrient_mgmt": {
+        "en": "Apply Azospirillum + Phosphobacteria if not in basal",
+        "ta": "உயிர் உரங்கள்"
+      },
+      "weed_mgmt": {
+        "en": "Pre-emergence herbicide within 3 DAT if needed",
+        "ta": "தேவைப்பட்டால் 3 DAT-க்குள் களைக்கொல்லி"
+      },
+      "pest_monitoring": {
+        "en": "Watch caseworm & whorl maggot",
+        "ta": "குழல் புழு கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Maintain clean bunds",
+        "ta": "வரப்புகளைச் சுத்தமாக வைத்தல்"
+      },
+      "precautions": {
+        "en": "Deep planting delays tillering",
+        "ta": "ஆழமாக நட்டால் தூர் கட்டாது"
+      },
+      "expected_outcome": {
+        "en": ">95% hill survival",
+        "ta": "95% மேல் பயிர் பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Days 11 – 40 DAT",
+      "stage": {
+        "en": "Active Tillering",
+        "ta": "தூர் கட்டும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "12–20 productive tillers/hill",
+        "ta": "12–20 கிளைகள் உருவாதல்"
+      },
+      "activities": {
+        "en": "Cono-weeding at 15 & 30 DAT (SRI) or hand weeding.",
+        "ta": "15 & 30ம் நாளில் கோனோவீடர் களை எடுத்தல்."
+      },
+      "irrigation": {
+        "en": "Alternate Wetting & Drying (AWD): 2–5 cm water",
+        "ta": "நனைந்து காயும் பாசனம் (2–5 செ.மீ)"
+      },
+      "nutrient_mgmt": {
+        "en": "1st & 2nd split Nitrogen top-dressing using LCC",
+        "ta": "LCC பார்த்து தழைச்சத்து மேலுரம்"
+      },
+      "weed_mgmt": {
+        "en": "Critical weed-free period (15–40 DAT)",
+        "ta": "களை இல்லா முக்கியக் காலம்"
+      },
+      "pest_monitoring": {
+        "en": "Install pheromone traps for Stem Borer (5/ha); watch Leaf Folder",
+        "ta": "தண்டு துளைப்பான் இனக்கவர்ச்சிப் பொறி"
+      },
+      "disease_monitoring": {
+        "en": "Watch Blast & Bacterial Leaf Blight",
+        "ta": "குலைநோய் & பாக்டீரியா கருகல்"
+      },
+      "precautions": {
+        "en": "Drain water before top-dressing urea",
+        "ta": "யூரியா இடும்போது நீரை வடிக்கவும்"
+      },
+      "expected_outcome": {
+        "en": "Strong, uniform productive tillers",
+        "ta": "வலுவான தூர் வளர்ச்சி"
+      }
+    },
+    {
+      "day_range": "Days 41 – 65 DAT",
+      "stage": {
+        "en": "Panicle Initiation & Booting",
+        "ta": "கதிர் உருவாகும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Swelling of flag leaf sheath",
+        "ta": "கண்ணாடி இலைப் பருவம்"
+      },
+      "activities": {
+        "en": "Check panicle initiation by splitting main stem.",
+        "ta": "தண்டைப் பிளந்து கதிர் வளர்ச்சி பார்த்தல்."
+      },
+      "irrigation": {
+        "en": "CRITICAL: Maintain 5 cm standing water",
+        "ta": "மிக முக்கியம்: 5 செ.மீ நீர் நிறுத்தவும்"
+      },
+      "nutrient_mgmt": {
+        "en": "Final split N + remaining 50% K2O at PI stage",
+        "ta": "கடைசி மேலுரம் N + 50% பொட்டாஷ்"
+      },
+      "weed_mgmt": {
+        "en": "Rogue out tall grassy weeds (Echinochloa)",
+        "ta": "குதிரைவாலிப் புல் களை அகற்றல்"
+      },
+      "pest_monitoring": {
+        "en": "Monitor Brown Planthopper (BPH) at plant base",
+        "ta": "தூர் பகுதியில் புகையான் கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch Sheath Blight & Blast",
+        "ta": "இலை உறை கருகல் கண்காணிப்பு"
+      },
+      "precautions": {
+        "en": "Avoid excess N which triggers BPH & Blast",
+        "ta": "அதிக யூரியா இட வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Healthy panicle emergence",
+        "ta": "சீரான கதிர் வெளிவருதல்"
+      }
+    },
+    {
+      "day_range": "Days 66 – 90 DAT",
+      "stage": {
+        "en": "Flowering & Milk Stage",
+        "ta": "பூக்கும் & பால் பிடிக்கும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Anthesis & milky grain filling",
+        "ta": "மகரந்தச் சேர்க்கை & பால் பிடிப்பு"
+      },
+      "activities": {
+        "en": "Field scouting from bunds; avoid disturbing pollination in morning.",
+        "ta": "வரப்பிலிருந்து கண்காணிப்பு."
+      },
+      "irrigation": {
+        "en": "Maintain shallow 2–5 cm water continuously",
+        "ta": "தொடர்ந்து 2–5 செ.மீ நீர்"
+      },
+      "nutrient_mgmt": {
+        "en": "2% DAP or 1% KCl foliar spray if needed",
+        "ta": "தேவைப்பட்டால் 2% டிஏபி தெளிப்பு"
+      },
+      "weed_mgmt": {
+        "en": "Keep bunds weed-free to deter Gundhi bug",
+        "ta": "நாவாய்ப்பூச்சி தவிர்க்க வரப்புச் சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch Earhead Bug (Gundhi bug) & BPH",
+        "ta": "நாவாய்ப்பூச்சி & புகையான் கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch Neck Blast & False Smut",
+        "ta": "கழுத்துக் குலைநோய் & நெல் பழநோய்"
+      },
+      "precautions": {
+        "en": "Never spray insecticides during morning anthesis (8–11 AM)",
+        "ta": "காலை 8–11 மணி மகரந்த நேரத்தில் தெளிக்க வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Well-filled grains, minimal chaff",
+        "ta": "பதர் இல்லாத நிறைந்த மணிகள்"
+      }
+    },
+    {
+      "day_range": "Days 91 – 120 DAT",
+      "stage": {
+        "en": "Dough, Maturity & Harvest",
+        "ta": "முதிர்ச்சி & அறுவடை"
+      },
+      "expected_condition": {
+        "en": "80% panicles straw-yellow; grains hard",
+        "ta": "80% கதிர்கள் வைக்கோல் நிறம்"
+      },
+      "activities": {
+        "en": "Drain field 10 days before harvest; harvest & thresh promptly.",
+        "ta": "அறுவடைக்கு 10 நாள் முன் நீர் வடித்தல்; அறுவடை."
+      },
+      "irrigation": {
+        "en": "Stop irrigation 10 days before harvest",
+        "ta": "10 நாள் முன் பாசனம் நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "Clean harvest equipment to avoid weed seed spread",
+        "ta": "இயந்திரச் சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Rodent control on bunds",
+        "ta": "எலி கட்டுப்பாடு"
+      },
+      "disease_monitoring": {
+        "en": "Prevent grain discoloration by timely harvest",
+        "ta": "மழையில் நனையாமல் அறுவடை"
+      },
+      "precautions": {
+        "en": "Do not delay harvest or grains shatter",
+        "ta": "தாமதித்தால் மணிகள் உதிரும்"
+      },
+      "expected_outcome": {
+        "en": "Clean paddy dried to <=14% moisture",
+        "ta": "<=14% ஈரப்பதத்தில் சுத்தமான நெல்"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "- Maintain thin 2–5 cm water layer; Alternate Wetting and Drying (AWD) saves 20–30% water without yield loss.\n- Critical Stages: Active tillering, Panicle Initiation, Flowering, and Milk stage.\n- Drain field 10 days before harvest for uniform ripening and combine access.",
+    "ta": "- 2–5 செ.மீ ஆழ நீர் நிறுத்தவும்; நனைந்து காயும் பாசனம் (AWD) 20–30% நீரை மிச்சப்படுத்தும்.\n- முக்கிய நிலைகள்: தூர் கட்டுதல், கதிர் உருவாதல், பூக்கும் மற்றும் பால் பிடிக்கும் பருவம்.\n- அறுவடைக்கு 10 நாட்கள் முன் நீரை முழுமையாக வடிக்கவும்."
+  },
+  "fertilizer_notes": {
+    "en": "TNAU general dose: Short duration 120:40:40 kg N:P2O5:K2O/ha; Medium/Long 150:50:50 kg/ha. Adjust via Soil Health Card and Leaf Colour Chart (LCC).",
+    "ta": "TNAU பரிந்துரை: குறுகிய காலம் 120:40:40 கிலோ/எக்; மத்திய/நீண்ட காலம் 150:50:50 கிலோ/எக் N:P2O5:K2O. மண் வள அட்டை & LCC அடிப்படையில் இடவும்."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Basal (Last Puddling)",
+        "ta": "அடியுரம்"
+      },
+      "nutrient": {
+        "en": "FYM + 25% N + 100% P2O5 + 50% K2O + ZnSO4",
+        "ta": "தொழுஉரம் + 25% N + 100% P + 50% K"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + basal NPK + 25 kg/ha ZnSO4",
+        "ta": "12.5 டன்/எக் தொழுஉரம் + அடியுரம்"
+      },
+      "method": {
+        "en": "Broadcast & incorporate before leveling",
+        "ta": "சமப்படுத்துமுன் பரப்பி கலக்கவும்"
+      },
+      "source": "TNAU Agritech Portal"
+    },
+    {
+      "stage": {
+        "en": "Active Tillering (20–25 DAT)",
+        "ta": "தூர் கட்டும் பருவம்"
+      },
+      "nutrient": {
+        "en": "Nitrogen (25–35% N)",
+        "ta": "தழைச்சத்து"
+      },
+      "quantity": {
+        "en": "35–40 kg N/ha (per LCC <=4)",
+        "ta": "35–40 கிலோ N/எக்டர்"
+      },
+      "method": {
+        "en": "Drain water, broadcast urea, re-irrigate next day",
+        "ta": "நீர் வடித்து யூரியா இடவும்"
+      },
+      "source": "TNAU / ICAR-NRRI"
+    },
+    {
+      "stage": {
+        "en": "Panicle Initiation (45–50 DAT)",
+        "ta": "கதிர் உருவாகும் பருவம்"
+      },
+      "nutrient": {
+        "en": "Nitrogen (25–30% N) + 50% K2O",
+        "ta": "தழைச்சத்து + 50% பொட்டாஷ்"
+      },
+      "quantity": {
+        "en": "35–40 kg N + 20–25 kg K2O/ha",
+        "ta": "35–40 கிலோ N + 20–25 கிலோ K2O/எக்"
+      },
+      "method": {
+        "en": "Broadcast after draining standing water",
+        "ta": "நீர் வடித்து இடவும்"
+      },
+      "source": "TNAU Agritech Portal"
+    }
+  ],
+  "weed_management": {
+    "en": "Cono-weeder at 15 & 30 DAT in SRI/line planting aerates roots and incorporates weeds. Critical period: 15–40 DAT.",
+    "ta": "SRI/வரிசை நடவில் 15 & 30ம் நாளில் கோனோவீடர் ஓட்டுவது களைகளை அழித்து வேருக்குக் காற்றோட்டம் தரும்."
+  },
+  "pests": [
+    {
+      "name_en": "Yellow Stem Borer",
+      "name_ta": "மஞ்சள் தண்டு துளைப்பான்",
+      "scientific_name": "Scirpophaga incertulas",
+      "affected_parts": {
+        "en": "Stem & panicle",
+        "ta": "தண்டு & கதிர்"
+      },
+      "symptoms": {
+        "en": "'Dead heart' in vegetative stage; 'White ear' (chaffy panicle) at heading.",
+        "ta": "வளர்ச்சிப் பருவத்தில் நடுக்குருத்து வாடுதல்; கதிர் பருவத்தில் வெண்கதிர்."
+      },
+      "favourable_conditions": {
+        "en": "Warm humid weather, excess N",
+        "ta": "ஈரப்பதம் & அதிக யூரியா"
+      },
+      "risk_stage": {
+        "en": "Tillering & Panicle",
+        "ta": "தூர் & கதிர் பருவம்"
+      },
+      "prevention": {
+        "en": "Clip seedling tips before transplanting; pheromone traps 5/ha; light traps.",
+        "ta": "நாற்று நுனி கிள்ளி நடவு; இனக்கவர்ச்சிப் பொறி."
+      },
+      "management": {
+        "en": "Release Trichogramma japonicum egg cards; consult AO if dead heart >5%.",
+        "ta": "டிரைக்கோகிரம்மா முட்டை அட்டை; 5% மேல் இருந்தால் AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Brown Planthopper (BPH)",
+      "name_ta": "புகையான்",
+      "scientific_name": "Nilaparvata lugens",
+      "affected_parts": {
+        "en": "Plant base above water",
+        "ta": "தூர் பகுதி"
+      },
+      "symptoms": {
+        "en": "Circular patches of yellowing & drying ('Hopper burn').",
+        "ta": "வயலில் வட்டமாகப் பயிர் கருகிப் போதல் (ஹாப்பர் பர்ன்)."
+      },
+      "favourable_conditions": {
+        "en": "Dense canopy, high humidity, excess urea",
+        "ta": "நெருக்க நடவு, அதிக யூரியா"
+      },
+      "risk_stage": {
+        "en": "Tillering to Milk stage",
+        "ta": "தூர் முதல் பால் பருவம்"
+      },
+      "prevention": {
+        "en": "Alleyways (30 cm every 2–3 m); avoid excess N; drain field for 3–4 days.",
+        "ta": "பயிர் இடைவெளிப் பாதை; நீரை 3–4 நாள் வடித்தல்."
+      },
+      "management": {
+        "en": "Neem oil 3% or consult AO for CIB&RC-approved selective BPH spray; avoid pyrethroids.",
+        "ta": "வேப்ப எண்ணெய் 3%; செயற்கை பைரித்ராய்டு தவிர்க்கவும்."
+      }
+    },
+    {
+      "name_en": "Rice Leaf Folder",
+      "name_ta": "இலை சுருட்டுப் புழு",
+      "scientific_name": "Cnaphalocrocis medinalis",
+      "affected_parts": {
+        "en": "Leaves",
+        "ta": "இலைகள்"
+      },
+      "symptoms": {
+        "en": "Leaves folded longitudinally with white scraped streaks.",
+        "ta": "இலைகள் நீளவாக்கில் சுருண்டு வெண்ணிறக் கோடுகள்."
+      },
+      "favourable_conditions": {
+        "en": "Shady, high N fields",
+        "ta": "நிழல் மற்றும் அதிக யூரியா"
+      },
+      "risk_stage": {
+        "en": "Active tillering to Booting",
+        "ta": "தூர் முதல் கதிர் வரை"
+      },
+      "prevention": {
+        "en": "Pass thorny bush/rope over crop; Trichogramma chilonis release.",
+        "ta": "முட்கிளை இழுத்தல்; டிரைக்கோகிரம்மா வெளியீடு."
+      },
+      "management": {
+        "en": "NSKE 5% spray; avoid broad-spectrum sprays early.",
+        "ta": "வேப்பங்கொட்டைச் சாறு 5%."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Rice Blast",
+      "name_ta": "குலைநோய்",
+      "causal_organism": "Magnaporthe oryzae",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Spindle-shaped spots with grey center & brown margin on leaves; blackening at panicle neck.",
+        "ta": "இலைகளில் கண் போன்ற சாம்பல் புள்ளிகள்; கழுத்துப் பகுதியில் கருப்பு நிறம்."
+      },
+      "favourable_conditions": {
+        "en": "Cool nights, high dew/humidity, excess N",
+        "ta": "குளிர் இரவு, பனி, அதிக யூரியா"
+      },
+      "prevention": {
+        "en": "Resistant varieties (CO 51); Pseudomonas seed treatment; balanced N.",
+        "ta": "எதிர்ப்பு ரகம்; சூடோமோனாஸ் விதை நேர்த்தி."
+      },
+      "management": {
+        "en": "Pseudomonas foliar spray; consult AO for registered blast fungicide at booting if needed.",
+        "ta": "சூடோமோனாஸ் தெளிப்பு; தீவிர நிலையில் AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Bacterial Leaf Blight (BLB)",
+      "name_ta": "பாக்டீரியா இலைக்கருகல்",
+      "causal_organism": "Xanthomonas oryzae pv. oryzae",
+      "disease_type": {
+        "en": "Bacterial",
+        "ta": "பாக்டீரியா நோய்"
+      },
+      "symptoms": {
+        "en": "Wavy yellow-white stripes starting from leaf tips/margins; bacterial ooze.",
+        "ta": "இலை நுனியிலிருந்து அலை போன்ற மஞ்சள்-வெள்ளைக் கருகல்."
+      },
+      "favourable_conditions": {
+        "en": "Cyclonic rain, high wind, excess N",
+        "ta": "புயல் மழை & அதிக யூரியா"
+      },
+      "prevention": {
+        "en": "Avoid clipping tips if BLB history; drain excess water; avoid field-to-field water flow.",
+        "ta": "வடிகால் வசதி; ஒரு வயல் நீர் அடுத்த வயலுக்குப் பாயாமல் தடுத்தல்."
+      },
+      "management": {
+        "en": "Stop N top-dressing; spray fresh cow dung extract (20%) or consult AO/KVK.",
+        "ta": "யூரியா நிறுத்தம்; சாணக் கரைசல் / AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Sheath Blight",
+      "name_ta": "இலை உறை கருகல்",
+      "causal_organism": "Rhizoctonia solani",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Irregular greenish-grey lesions with brown borders on leaf sheaths near water line.",
+        "ta": "நீர் மட்டத்திற்கு மேல் இலை உறையில் பாம்புத் தோல் போன்ற புள்ளிகள்."
+      },
+      "favourable_conditions": {
+        "en": "Warm humid weather, dense planting",
+        "ta": "வெப்ப ஈரப்பதம், நெருக்க நடவு"
+      },
+      "prevention": {
+        "en": "Wider spacing (SRI), clean bunds, Trichoderma soil application.",
+        "ta": "சரியான இடைவெளி, டிரைக்கோடெர்மா."
+      },
+      "management": {
+        "en": "Pseudomonas/Trichoderma spray; consult AO if spreading upward.",
+        "ta": "சூடோமோனாஸ்; மேல்நோக்கிப் பரவினால் AO ஆலோசனை."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Rice.",
+        "ta": "நெல் பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "- Flood / Submergence: Open drainage immediately; once water recedes, give light N+K booster if crop recovers.\n- Drought: Adopt AWD and foliar 1% KCl spray to improve drought tolerance.\n- Cyclone / Strong Wind: Drain standing water prior to cyclone to prevent root uprooting.",
+    "ta": "- வெள்ளம்: உடனே வடிகால் திறக்கவும்.\n- வறட்சி: நனைந்து காயும் பாசனம் & 1% KCl தெளிப்பு.\n- புயல்: புயலுக்கு முன் வயல் நீரை வடிக்கவும்."
+  },
+  "organic_cultivation": {
+    "en": "Incorporate Dhaincha green manure (6.25 t/ha), 12.5 t/ha FYM, Azospirillum, Phosphobacteria, Azolla dual cropping, and use Trichogramma + Neem/NSKE for IPM.",
+    "ta": "தக்கைப்பூண்டு பசுந்தாள் உரம், 12.5 டன் தொழுஉரம், அசோலா, உயிர் உரங்கள் மற்றும் டிரைக்கோகிரம்மா + வேப்பம் IPM."
+  },
+  "intercultural_operations": {
+    "en": "Cono-weeding (15 & 30 DAT), gap filling (7 DAT), alleyways for BPH aeration, and roguing off-types before flowering.",
+    "ta": "15 & 30ம் நாளில் கோனோவீடர், 7ம் நாளில் இடைநடவு, புகையான் தவிர்க்கப் பாதை அமைத்தல்."
+  },
+  "harvesting": {
+    "en": "Harvest when 80% panicles turn straw-yellow and lower grains are hard (20–22% moisture). Use sickle or combine harvester.",
+    "ta": "80% கதிர்கள் வைக்கோல் நிறமாக மாறி மணிகள் கடினமாகும்போது அறுவடை செய்யவும்."
+  },
+  "post_harvest": {
+    "en": "Thresh immediately, sun-dry to <=14% moisture (12% for seed), clean, and store in dry gunny/hermetic bags on wooden pallets.",
+    "ta": "உடனே கதிரடித்து <=14% ஈரப்பதத்திற்குக் காய வைத்து உலர் கிடங்கில் சேமிக்கவும்."
+  },
+  "yield_economics": {
+    "en": "Expected Yield: 4.5–6.5 tonnes/ha (1.8–2.6 t/acre) irrigated. Total Revenue = Paddy Yield (kg) × MSP/Market Price; Net Profit = Revenue − Cultivation Cost.",
+    "ta": "மகசூல்: 4.5–6.5 டன்/எக்டர் (1.8–2.6 டன்/ஏக்கர்). நிகர லாபம் = மொத்த வருமானம் − சாகுபடி செலவு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Deep planting (>5 cm)",
+        "ta": "5 செ.மீ-க்கு மேல் ஆழமாக நடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Careless manual planting",
+        "ta": "வேகமாக நடுதல்"
+      },
+      "crop_impact": {
+        "en": "Poor tillering & delayed growth",
+        "ta": "தூர் கட்டாது"
+      },
+      "prevention": {
+        "en": "Train planters for 2–3 cm depth",
+        "ta": "2–3 செ.மீ ஆழப் பயிற்சி"
+      },
+      "correct_practice": {
+        "en": "Shallow planting 2–3 cm",
+        "ta": "மேலோட்டமாக 2–3 செ.மீ நடவு"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Continuous deep flooding (10+ cm)",
+        "ta": "தொடர்ந்து 10 செ.மீ நீர் நிறுத்துதல்"
+      },
+      "why_it_happens": {
+        "en": "Thinking rice needs deep water",
+        "ta": "அதிக நீர் தேவை என நினைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Wastes water & suppresses tillers",
+        "ta": "நீர் விரயம் & குறைந்த தூர்"
+      },
+      "prevention": {
+        "en": "Adopt AWD",
+        "ta": "AWD முறை"
+      },
+      "correct_practice": {
+        "en": "Maintain 2–5 cm thin water film",
+        "ta": "2–5 செ.மீ மெல்லிய நீர்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Applying urea into standing water",
+        "ta": "நிற்கும் நீரில் யூரியா போடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Skipping drainage",
+        "ta": "நீரை வடிக்காதது"
+      },
+      "crop_impact": {
+        "en": "50%+ Nitrogen lost via runoff/volatilization",
+        "ta": "50% தழைச்சத்து வீணாதல்"
+      },
+      "prevention": {
+        "en": "Drain 1 day before top-dress",
+        "ta": "உரமிடுமுன் நீர் வடித்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain, apply urea, re-irrigate after 24 hrs",
+        "ta": "நீர் வடித்து உரமிட்டு 24 மணி பின் பாசனம்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Using over-aged seedlings (>30d)",
+        "ta": "30 நாளுக்கு மேற்பட்ட நாற்று நடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Delayed canal water",
+        "ta": "நீர் வரத்து தாமதம்"
+      },
+      "crop_impact": {
+        "en": "Severe yield drop",
+        "ta": "மகசூல் இழப்பு"
+      },
+      "prevention": {
+        "en": "Stagger nursery or direct seed",
+        "ta": "நேரடி விதைப்பு"
+      },
+      "correct_practice": {
+        "en": "Transplant 21–25d (or 14d SRI) seedlings",
+        "ta": "21–25 நாள் நாற்று நடவு"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Spraying pyrethroids early for leaf folder",
+        "ta": "ஆரம்பத்திலேயே செயற்கை மருந்து தெளிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Panic over minor leaf damage",
+        "ta": "சிறு சேதத்திற்குப் பயம்"
+      },
+      "crop_impact": {
+        "en": "Kills spiders/mirid bugs causing BPH resurgence",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிந்து புகையான் பெருகும்"
+      },
+      "prevention": {
+        "en": "Follow ETL & conserve predators",
+        "ta": "பொருளாதார சேத நிலை பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Use Neem/Trichogramma IPM",
+        "ta": "வேப்பம்/டிரைக்கோகிரம்மா IPM"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Rice?",
+        "ta": "நெல் விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "In Tamil Nadu: Kuruvai (Jun–Jul), Samba (Aug–Sep), Navarai (Dec–Jan).",
+        "ta": "தமிழ்நாட்டில்: குறுவை (ஜூன்–ஜூலை), சம்பா (ஆக–செப்), நவரை (டிச–ஜன)."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Rice seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு நெல் விதை தேவை?"
+      },
+      "answer": {
+        "en": "12–16 kg/acre (transplanted); 3 kg/acre (SRI); 24–30 kg/acre (direct seeded).",
+        "ta": "சாதாரண நடவு: 12–16 கிலோ/ஏக்கர்; SRI: 3 கிலோ/ஏக்கர்."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Rice?",
+        "ta": "நெல் பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Keep 2–5 cm water (AWD); critical at tillering, panicle initiation, flowering, and milk stage.",
+        "ta": "2–5 செ.மீ நீர் நிறுத்தவும்; தூர், கதிர், பூக்கும் & பால் பருவத்தில் நீர் அவசியம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Rice?",
+        "ta": "நெல் பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "Basal P, K + 25% N; split N at active tillering & panicle initiation using LCC.",
+        "ta": "அடியுரம் P, K + 25% N; தூர் மற்றும் கதிர் பருவத்தில் பிரித்து மேலுரம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Rice?",
+        "ta": "நெல் பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Rice leaves turning yellow?",
+        "ta": "நெல் இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Rice?",
+        "ta": "நெல் பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Use pheromone traps (5/ha), Trichogramma cards, Neem oil 3%, and avoid excess urea.",
+        "ta": "இனக்கவர்ச்சிப் பொறி, டிரைக்கோகிரம்மா, வேப்ப எண்ணெய் 3% மற்றும் அதிக யூரியா தவிர்த்தல்."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Rice?",
+        "ta": "நெல் அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "When 80% panicles turn straw-yellow and grains are hard (~110–145 days by variety).",
+        "ta": "80% கதிர்கள் வைக்கோல் நிறமாக மாறும்போது (110–145 நாட்கள்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Rice be stored?",
+        "ta": "அறுவடை செய்த நெல் தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Dry paddy to <=14% moisture and store in dry, ventilated bags on wooden pallets.",
+        "ta": "<=14% ஈரப்பதத்திற்குக் காய வைத்து உலர் கிடங்கில் சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Rice?",
+        "ta": "நெல் பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "4.5–6.5 tonnes/ha (1.8–2.6 t/acre) under irrigated management.",
+        "ta": "4.5–6.5 டன்/எக்டர் (1.8–2.6 டன்/ஏக்கர்)."
+      }
+    },
+    {
+      "question": {
+        "en": "What is SRI method in rice?",
+        "ta": "நெல்லில் ஒற்றை நாற்று நடவு (SRI) என்றால் என்ன?"
+      },
+      "answer": {
+        "en": "System of Rice Intensification: 14-day single seedling at 25×25 cm spacing, cono-weeding, and AWD irrigation — saves 30% water & seed.",
+        "ta": "14 நாள் ஒற்றை நாற்று, 25×25 செ.மீ இடைவெளி, கோனோவீடர், நனைந்து காயும் பாசனம் — 30% நீர் & விதை சேமிப்பு."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do white chaffy panicles appear?",
+        "ta": "வெண்கதிர் ஏன் தோன்றுகிறது?"
+      },
+      "answer": {
+        "en": "Yellow Stem Borer attack at booting/heading cuts nutrient flow to panicle. Use pheromone traps and Trichogramma.",
+        "ta": "தண்டு துளைப்பான் தாக்குதலால் வெண்கதிர் ஏற்படுகிறது."
+      }
+    },
+    {
+      "question": {
+        "en": "How to manage Brown Planthopper (BPH)?",
+        "ta": "புகையானை எவ்வாறு கட்டுப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Drain water for 3–4 days, make alleyways, avoid excess urea, and consult AO for selective BPH control.",
+        "ta": "3–4 நாட்கள் நீரை வடிக்கவும்; அதிக யூரியா இடாதீர்கள்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should water be drained before harvest?",
+        "ta": "அறுவடைக்கு எத்தனை நாள் முன் நீரை வடிக்க வேண்டும்?"
+      },
+      "answer": {
+        "en": "10 days before harvest for uniform ripening.",
+        "ta": "அறுவடைக்கு 10 நாட்களுக்கு முன்."
+      }
+    },
+    {
+      "question": {
+        "en": "What causes rusty brown spots on young rice leaves?",
+        "ta": "இளம் நெல் இலைகளில் துருப் புள்ளிகள் ஏன் வருகின்றன?"
+      },
+      "answer": {
+        "en": "Often Zinc deficiency (Khaira disease). Apply 25 kg ZnSO4/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "துத்தநாகக் குறைபாடாக இருக்கலாம். 0.5% ஜிங்க் சல்பேட் தெளிக்கவும்."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Rice (Oryza sativa)",
+      "ta": "நெல் (Oryza sativa)"
+    },
+    "Duration / காலம்": {
+      "en": "105–150 days (by variety)",
+      "ta": "105–150 நாட்கள் (ரகத்தைப் பொறுத்து)"
+    },
+    "Season / பருவம்": {
+      "en": "Kuruvai, Samba, Navarai / Kharif, Rabi",
+      "ta": "குறுவை, சம்பா, நவரை"
+    },
+    "Soil & pH / மண்": {
+      "en": "Clay loam / Alluvial; pH 5.5–7.0",
+      "ta": "களிமண் / வண்டல்; pH 5.5–7.0"
+    },
+    "Seed Rate / விதை": {
+      "en": "30–40 kg/ha (Conv) | 7–8 kg/ha (SRI)",
+      "ta": "30–40 கி/எக் | 7–8 கி/எக் (SRI)"
+    },
+    "Spacing / இடைவெளி": {
+      "en": "20×15 cm (Conv) | 25×25 cm (SRI)",
+      "ta": "20×15 செ.மீ | 25×25 செ.மீ (SRI)"
+    },
+    "Fertilizer / உரம்": {
+      "en": "120:40:40 (Short) | 150:50:50 kg/ha (Med)",
+      "ta": "120:40:40 | 150:50:50 கிலோ/எக்"
+    },
+    "Major Pests / பூச்சி": {
+      "en": "Stem Borer, BPH, Leaf Folder",
+      "ta": "தண்டு துளைப்பான், புகையான், சுருட்டுப்புழு"
+    },
+    "Major Diseases / நோய்": {
+      "en": "Blast, BLB, Sheath Blight",
+      "ta": "குலைநோய், பாக்டீரியா கருகல்"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "4.5–6.5 t/ha (1.8–2.6 t/acre)",
+      "ta": "4.5–6.5 டன்/எக்டர்"
+    }
+  },
+  "checklist": [
+    {
+      "en": "Soil Health Card checked (NPK & Zinc)",
+      "ta": "மண் வள அட்டை (NPK & Zn) சரிபார்த்தல்"
+    },
+    {
+      "en": "Green manure (Dhaincha) incorporated",
+      "ta": "தக்கைப்பூண்டு பசுந்தாள் உரம் மடக்கி உழவு"
+    },
+    {
+      "en": "Certified seed treated with Pseudomonas",
+      "ta": "சூடோமோனாஸ் விதை நேர்த்தி"
+    },
+    {
+      "en": "Nursery raised cleanly (21–25d or 14d SRI)",
+      "ta": "ஆரோக்கிய நாற்றங்கால் வளர்ப்பு"
+    },
+    {
+      "en": "Field puddled & laser-leveled",
+      "ta": "நன்கு சேற்று உழவு & சமப்படுத்தல்"
+    },
+    {
+      "en": "Shallow transplanting (2–3 cm)",
+      "ta": "2–3 செ.மீ ஆழத்தில் நடவு"
+    },
+    {
+      "en": "Cono-weeding at 15 & 30 DAT",
+      "ta": "15 & 30 நாளில் கோனோவீடர் களை எடுத்தல்"
+    },
+    {
+      "en": "Split N applied per Leaf Colour Chart",
+      "ta": "LCC பார்த்து பிரித்து யூரியா இடுதல்"
+    },
+    {
+      "en": "Pheromone traps & Trichogramma deployed",
+      "ta": "இனக்கவர்ச்சிப் பொறி & டிரைக்கோகிரம்மா"
+    },
+    {
+      "en": "Field drained 10 days before harvest",
+      "ta": "அறுவடைக்கு 10 நாள் முன் நீர் வடித்தல்"
+    },
+    {
+      "en": "Paddy dried to <=14% moisture",
+      "ta": "<=14% ஈரப்பதத்திற்குக் காய வைத்தல்"
+    }
+  ],
+  "references": [
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Crop Production Guide - Rice (Oryza sativa)",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_cropproduction_cereal_rice.html",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "ICAR - National Rice Research Institute (NRRI)",
+      "title": "Rice Cultivation & IPM Packages",
+      "url": "https://icar-nrri.in/",
+      "verified_date": "2026-12-25"
+    }
+  ]
+}

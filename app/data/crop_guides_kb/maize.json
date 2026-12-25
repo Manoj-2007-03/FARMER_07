@@ -1,0 +1,1267 @@
+{
+  "crop_id": "maize",
+  "name_en": "Maize",
+  "name_ta": "மக்காச்சோளம்",
+  "scientific_name": "Zea mays",
+  "botanical_family": "Poaceae",
+  "category": {
+    "en": "Cereals & Millets",
+    "ta": "தானியங்கள் & சிறுதானியங்கள்"
+  },
+  "regional_names": {
+    "en": "Makkacholam (Tamil), Makka (Hindi), Mokkajonna (Telugu), Musukina Jola (Kannada)",
+    "ta": "Makkacholam (Tamil), Makka (Hindi), Mokkajonna (Telugu), Musukina Jola (Kannada)"
+  },
+  "aliases": [
+    "maize",
+    "corn",
+    "makkacholam",
+    "makka",
+    "மக்காச்சோளம்"
+  ],
+  "tanglish_aliases": [
+    "makkacholam",
+    "makka cholam",
+    "maize",
+    "corn"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Sowing (DAS) in the main field.",
+    "ta": "நாள் 1 என்பது பிரதான வயலில் விதை விதைக்கும் நாளைக் குறிக்கும் (DAS)."
+  },
+  "introduction": {
+    "en": "Maize (Zea mays) is a high-yielding C4 cereal grown for poultry feed, starch, and food across India.\n- Major States: Karnataka, Madhya Pradesh, Maharashtra, Tamil Nadu, Bihar, Telangana.\n- Major TN Districts: Perambalur, Ariyalur, Salem, Dindigul, Coimbatore, Virudhunagar.\n- Duration: 95–110 days; Annual.",
+    "ta": "மக்காச்சோளம் (Zea mays) கோழித் தீவனம், ஸ்டார்ச் மற்றும் உணவுக்குப் பயன்படும் முக்கிய தானியப் பயிராகும்.\n- தமிழ்நாட்டின் முக்கிய மாவட்டங்கள்: பெரம்பலூர், அரியலூர், சேலம், திண்டுக்கல், கோவை, விருதுநகர்.\n- பயிர் காலம்: 95–110 நாட்கள்."
+  },
+  "climate": {
+    "en": "- Ideal Temp: 21–32°C; frost-free; 500–800 mm rainfall.\n- Very sensitive to waterlogging in first 30 days.",
+    "ta": "- உகந்த வெப்பநிலை: 21–32°C; 500–800 மி.மீ மழை.\n- முதல் 30 நாட்களில் நீர் தேங்கினால் பயிர் அழுகும்."
+  },
+  "soil": {
+    "en": "- Deep, fertile, well-drained sandy loam to silty loam; pH 5.5–7.5.",
+    "ta": "- நல்ல வடிகால் வசதியுள்ள மணல் கலந்த இருமண் நிலம்; pH 5.5–7.5."
+  },
+  "varieties": [
+    {
+      "name": "COH(M) 8",
+      "type": {
+        "en": "Single Cross Hybrid",
+        "ta": "ஒற்றை ஒட்டு வீரிய ரகம்"
+      },
+      "duration_days": "100–105d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Kharif & Rabi",
+        "ta": "கரீப் & ரபி"
+      },
+      "yield_potential": {
+        "en": "7.0–7.5 t/ha",
+        "ta": "7.0–7.5 டன்/எக்"
+      },
+      "features": {
+        "en": "Bold orange-yellow flint kernels, downy mildew tolerant.",
+        "ta": "தடிமனான மஞ்சள் மணிகள்."
+      }
+    },
+    {
+      "name": "CO 6",
+      "type": {
+        "en": "Hybrid",
+        "ta": "வீரிய ஒட்டு"
+      },
+      "duration_days": "105–110d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Adi / Purattasi / Thai",
+        "ta": "ஆடி / புரட்டாசி / தை"
+      },
+      "yield_potential": {
+        "en": "6.5–7.0 t/ha",
+        "ta": "6.5–7.0 டன்/எக்"
+      },
+      "features": {
+        "en": "High starch, uniform cob.",
+        "ta": "சீரான கதிர்."
+      }
+    },
+    {
+      "name": "DHM 117",
+      "type": {
+        "en": "Hybrid",
+        "ta": "வீரிய ஒட்டு"
+      },
+      "duration_days": "95–105d",
+      "regions": {
+        "en": "Peninsular India",
+        "ta": "தென்னிந்தியா"
+      },
+      "season": {
+        "en": "Kharif & Rabi",
+        "ta": "கரீப் & ரபி"
+      },
+      "yield_potential": {
+        "en": "6.5–7.5 t/ha",
+        "ta": "6.5–7.5 டன்/எக்"
+      },
+      "features": {
+        "en": "Widely adapted.",
+        "ta": "பரவலாகப் பயிரிடப்படும் ரகம்."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "- Tamil Nadu: Adi (Jun–Jul), Purattasi (Sep–Oct), Thai (Jan–Feb).\n- Pan-India: Kharif (Jun–Jul), Rabi (Oct–Nov), Spring (Feb).",
+    "ta": "- தமிழ்நாடு: ஆடி (ஜூன்–ஜூலை), புரட்டாசி (செப்–அக்), தை (ஜன–பிப்)."
+  },
+  "land_preparation": {
+    "en": "1. Deep ploughing + 12.5 t/ha FYM.\n2. Form ridges and furrows at 60 cm spacing for drainage.",
+    "ta": "1. ஆழ உழவு + 12.5 டன்/எக் தொழுஉரம்.\n2. வடிகாலுக்கு 60 செ.மீ பார்கள் அமைக்கவும்."
+  },
+  "seed_selection": {
+    "en": "- Seed Rate: 15–20 kg/ha (6–8 kg/acre) for hybrids.\n- Treat with Trichoderma viride (4 g/kg) or recommended downy mildew seed dresser.",
+    "ta": "- விதை அளவு: 15–20 கிலோ/எக்டர் (6–8 கிலோ/ஏக்கர்).\n- டிரைக்கோடெர்மா விதை நேர்த்தி."
+  },
+  "nursery_management": {
+    "en": "Direct-sown field crop; no separate nursery is required. Ensure fine seedbed tilth, adequate soil moisture, and recommended seed treatment before sowing.",
+    "ta": "இது நேரடி விதைப்புப் பயிர்; தனியான நாற்றங்கால் தேவையில்லை. விதைக்கு முன் நிலத்தை நன்கு பண்படுத்தி, போதிய ஈரப்பதத்துடன் விதை நேர்த்தி செய்து விதைக்கவும்."
+  },
+  "sowing_transplanting": {
+    "en": "- Dibble 1 seed/hill on side of ridges at 60×20 cm or 60×25 cm spacing, 3–4 cm depth.",
+    "ta": "- பாரின் பக்கவாட்டில் 60×20 அல்லது 60×25 செ.மீ இடைவெளியில் 3–4 செ.மீ ஆழத்தில் ஊன்றவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Pre-sowing",
+      "stage": {
+        "en": "Ridge & Furrow Prep",
+        "ta": "பார் அமைத்தல்"
+      },
+      "expected_condition": {
+        "en": "60 cm ridges ready",
+        "ta": "60 செ.மீ பார்கள்"
+      },
+      "activities": {
+        "en": "Plough, apply 12.5 t/ha FYM, basal P, K + 25% N.",
+        "ta": "உழவு, தொழுஉரம், அடியுரம்."
+      },
+      "irrigation": {
+        "en": "Pre-wet if dry",
+        "ta": "ஈரப்பதம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal + ZnSO4 25 kg/ha",
+        "ta": "அடியுரம் + ZnSO4"
+      },
+      "weed_mgmt": {
+        "en": "Clean bed",
+        "ta": "களை நீக்கம்"
+      },
+      "pest_monitoring": {
+        "en": "Clean bunds",
+        "ta": "வரப்பு சுத்தம்"
+      },
+      "disease_monitoring": {
+        "en": "Seed treatment",
+        "ta": "விதை நேர்த்தி"
+      },
+      "precautions": {
+        "en": "Ensure drainage",
+        "ta": "வடிகால்"
+      },
+      "expected_outcome": {
+        "en": "Ready ridges",
+        "ta": "தயார் பார்கள்"
+      }
+    },
+    {
+      "day_range": "Day 1 – 15 DAS",
+      "stage": {
+        "en": "Emergence & Early Whorl",
+        "ta": "முளைப்புப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "3–4 leaf stage",
+        "ta": "3–4 இலைப் பருவம்"
+      },
+      "activities": {
+        "en": "Gap fill within 7 DAS; scout for Fall Armyworm.",
+        "ta": "7 நாளில் இடைநடவு; படைப்புழு கண்காணிப்பு."
+      },
+      "irrigation": {
+        "en": "Light irrigation at sowing & 5 DAS",
+        "ta": "லேசான பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal active",
+        "ta": "அடியுரம்"
+      },
+      "weed_mgmt": {
+        "en": "Pre-em or hand weeding at 15 DAS",
+        "ta": "15ம் நாளில் களை"
+      },
+      "pest_monitoring": {
+        "en": "CRITICAL: Early FAW scouting in whorl",
+        "ta": "மிக முக்கியம்: படைப்புழு கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch Downy Mildew",
+        "ta": "அடிச்சாம்பல் நோய்"
+      },
+      "precautions": {
+        "en": "Never allow standing water",
+        "ta": "நீர் தேங்கக் கூடாது"
+      },
+      "expected_outcome": {
+        "en": "Healthy seedlings",
+        "ta": "ஆரோக்கியப் பயிர்"
+      }
+    },
+    {
+      "day_range": "Days 20 – 35 DAS",
+      "stage": {
+        "en": "Knee-High Stage",
+        "ta": "முழங்கால் உயரப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Rapid stem growth",
+        "ta": "வேகமான வளர்ச்சி"
+      },
+      "activities": {
+        "en": "1st top-dress N + earthing-up at 30 DAS.",
+        "ta": "மேலுரம் + 30ம் நாளில் மண் அணைத்தல்."
+      },
+      "irrigation": {
+        "en": "CRITICAL irrigation at knee-high",
+        "ta": "முழங்கால் உயரப் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "50% N top dress at 25 DAS",
+        "ta": "25ம் நாளில் 50% N"
+      },
+      "weed_mgmt": {
+        "en": "2nd weeding + earthing up",
+        "ta": "களை + மண் அணைத்தல்"
+      },
+      "pest_monitoring": {
+        "en": "FAW whorl check (apply NSKE 5% / Bt)",
+        "ta": "படைப்புழுக்கு NSKE 5% / Bt"
+      },
+      "disease_monitoring": {
+        "en": "Watch Turcicum blight",
+        "ta": "இலைக்கருகல்"
+      },
+      "precautions": {
+        "en": "Place urea near root, not in whorl",
+        "ta": "குருத்தில் யூரியா போட வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Strong stalk",
+        "ta": "வலுவான தண்டு"
+      }
+    },
+    {
+      "day_range": "Days 45 – 65 DAS",
+      "stage": {
+        "en": "Tasseling & Silking",
+        "ta": "பூங்கொத்து & பட்டுப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Tassels & silks emerging",
+        "ta": "ஆண்/பெண் பூக்கள்"
+      },
+      "activities": {
+        "en": "2nd top-dress N (25% N) at 45 DAS.",
+        "ta": "45ம் நாளில் கடைசி மேலுரம்."
+      },
+      "irrigation": {
+        "en": "MOST CRITICAL: Zero moisture stress at silking",
+        "ta": "மிக முக்கியம்: நீர் தட்டுப்பாடு கூடாது"
+      },
+      "nutrient_mgmt": {
+        "en": "Remaining 25% N",
+        "ta": "மீதமுள்ள 25% N"
+      },
+      "weed_mgmt": {
+        "en": "Canopy shades weeds",
+        "ta": "பயிர் நிழல்"
+      },
+      "pest_monitoring": {
+        "en": "Check cobworm / FAW",
+        "ta": "கதிர் புழு கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch stalk rot",
+        "ta": "தண்டு அழுகல்"
+      },
+      "precautions": {
+        "en": "Moisture stress here causes barren cobs",
+        "ta": "வறட்சி இருந்தால் மணி பிடிக்காது"
+      },
+      "expected_outcome": {
+        "en": "Complete pollination",
+        "ta": "முழு மகரந்தச் சேர்க்கை"
+      }
+    },
+    {
+      "day_range": "Days 70 – 100 DAS",
+      "stage": {
+        "en": "Grain Fill & Maturity",
+        "ta": "மணி பிடிப்பு & முதிர்ச்சி"
+      },
+      "expected_condition": {
+        "en": "Husks dry; black layer at kernel base",
+        "ta": "தோகை காய்ந்து கருப்புப் புள்ளி"
+      },
+      "activities": {
+        "en": "Stop irrigation 10d before harvest; pick cobs.",
+        "ta": "10 நாள் முன் நீர் நிறுத்தி கதிர் அறுவடை."
+      },
+      "irrigation": {
+        "en": "Irrigate at grain fill; stop at physiological maturity",
+        "ta": "மணி பிடிப்பு வரை பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "pest_monitoring": {
+        "en": "Parrot/rodent guard",
+        "ta": "கிளி/எலி பாதுகாப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Harvest before rain",
+        "ta": "மழைக்கு முன் அறுவடை"
+      },
+      "precautions": {
+        "en": "Avoid lodging",
+        "ta": "பயிர் சாயாமல் காத்தல்"
+      },
+      "expected_outcome": {
+        "en": "Mature golden cobs",
+        "ta": "முதிர்ந்த கதிர்கள்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Shelling, Drying & Storage",
+        "ta": "மணி உதிர்த்தல் & சேமிப்பு"
+      },
+      "expected_condition": {
+        "en": "Clean dry kernels",
+        "ta": "சுத்தமான உலர் மணிகள்"
+      },
+      "activities": {
+        "en": "Sun-dry cobs, shell, clean, grade & bag.",
+        "ta": "கதிரைக் காய வைத்து மணி உதிர்த்துத் தரம் பிரித்தல்."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "Clean drying yard",
+        "ta": "உலர் களம் சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch storage weevils",
+        "ta": "சேமிப்பு வண்டு கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Dry to <=12% moisture to prevent aflatoxin",
+        "ta": "அப்ளாடாக்சின் தடுக்க <=12% ஈரப்பதம்"
+      },
+      "precautions": {
+        "en": "Store in dry ventilated godown on pallets",
+        "ta": "மரப் பலகை மீது உலர் கிடங்கில் சேமிப்பு"
+      },
+      "expected_outcome": {
+        "en": "Long shelf-life, zero mold",
+        "ta": "பூஞ்சாணமற்ற நீண்ட சேமிப்பு"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "- Critical stages: Knee-high (25 DAS), Tasseling (45–50 DAS), Silking (55–60 DAS), and Grain filling (70–85 DAS). Never allow waterlogging.",
+    "ta": "- முக்கியப் பாசன நிலைகள்: முழங்கால் உயரம், பூங்கொத்து, பட்டுப் பருவம் மற்றும் மணி பிடிக்கும் பருவம். நீர் தேங்கக் கூடாது."
+  },
+  "fertilizer_notes": {
+    "en": "TNAU irrigated hybrid dose: 250:75:75 kg N:P2O5:K2O/ha (rainfed: 60:30:30 kg/ha) per Soil Health Card.",
+    "ta": "TNAU பாசன வீரிய ஒட்டுப் பரிந்துரை: 250:75:75 கிலோ/எக்டர் (மானாவாரி: 60:30:30 கிலோ/எக்டர்)."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Basal",
+        "ta": "அடியுரம்"
+      },
+      "nutrient": {
+        "en": "25% N + 100% P + 100% K + ZnSO4",
+        "ta": "25% N + 100% P + 100% K"
+      },
+      "quantity": {
+        "en": "62.5:75:75 kg/ha + 25 kg ZnSO4",
+        "ta": "62.5:75:75 கிலோ/எக்"
+      },
+      "method": {
+        "en": "Band placement on ridge",
+        "ta": "பார் ஓரத்தில் இடுதல்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "25 DAS (Knee-high)",
+        "ta": "25ம் நாள்"
+      },
+      "nutrient": {
+        "en": "50% N",
+        "ta": "50% N"
+      },
+      "quantity": {
+        "en": "125 kg N/ha",
+        "ta": "125 கிலோ N/எக்"
+      },
+      "method": {
+        "en": "Side dress + earthing up",
+        "ta": "மண் அணைத்தல்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "45 DAS (Tasseling)",
+        "ta": "45ம் நாள்"
+      },
+      "nutrient": {
+        "en": "25% N",
+        "ta": "25% N"
+      },
+      "quantity": {
+        "en": "62.5 kg N/ha",
+        "ta": "62.5 கிலோ N/எக்"
+      },
+      "method": {
+        "en": "Side dress + irrigation",
+        "ta": "உரமிட்டுப் பாசனம்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers + ZnSO4",
+        "ta": "தொழுஉரம் + உயிர் உரம் + துத்தநாகம்"
+      },
+      "quantity": {
+        "en": "10–12.5 t/ha FYM + Azospirillum/PSB + 25 kg ZnSO4 (if deficient)",
+        "ta": "10–12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate into soil before sowing",
+        "ta": "விதைக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Keep weed-free for first 45 days; hand weeding at 15 & 30 DAS + earthing up.",
+    "ta": "முதல் 45 நாட்கள் களை இல்லாமல் வைக்கவும்; 15 & 30ம் நாளில் களை + மண் அணைத்தல்."
+  },
+  "pests": [
+    {
+      "name_en": "Fall Armyworm (FAW)",
+      "name_ta": "அமெரிக்கன் படைப்புழு",
+      "scientific_name": "Spodoptera frugiperda",
+      "affected_parts": {
+        "en": "Whorl leaves & cobs",
+        "ta": "குருத்து & கதிர்"
+      },
+      "symptoms": {
+        "en": "Window-pane scraping, ragged whorl holes with sawdust-like frass.",
+        "ta": "குருத்தில் சல்லடைப் புள்ளி & மரத்தூள் போன்ற கழிவு."
+      },
+      "favourable_conditions": {
+        "en": "Warm dry spells",
+        "ta": "வெப்ப வறட்சி"
+      },
+      "risk_stage": {
+        "en": "7–60 DAS",
+        "ta": "7–60 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Deep ploughing, intercrop pulses, pheromone traps 12/ha.",
+        "ta": "ஆழ உழவு, பயறு ஊடுபயிர், இனக்கவர்ச்சிப் பொறி."
+      },
+      "management": {
+        "en": "Whorl spray of NSKE 5% or Metarhizium / Bt; for severe ETL (>10% whorls), consult AO for CIB&RC-approved selective whorl spray.",
+        "ta": "குருத்தில் NSKE 5% / Bt தெளிக்கவும்; 10%-க்கு மேல் இருந்தால் AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Maize Stem Borer",
+      "name_ta": "தண்டு துளைப்பான்",
+      "scientific_name": "Chilo partellus",
+      "affected_parts": {
+        "en": "Whorl & stem",
+        "ta": "குருத்து & தண்டு"
+      },
+      "symptoms": {
+        "en": "Pinholes in whorl & dead heart.",
+        "ta": "குருத்தில் ஊசித் துளைகள்."
+      },
+      "favourable_conditions": {
+        "en": "Kharif warm weather",
+        "ta": "கரீப் வெப்பம்"
+      },
+      "risk_stage": {
+        "en": "15–45 DAS",
+        "ta": "15–45 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Destroy stubbles, Trichogramma chilonis.",
+        "ta": "தட்டை அழிப்பு."
+      },
+      "management": {
+        "en": "Neem/Bt early.",
+        "ta": "வேப்பம்/Bt."
+      }
+    },
+    {
+      "name_en": "Cob Borer",
+      "name_ta": "கதிர்ப்புழு",
+      "scientific_name": "Helicoverpa armigera",
+      "affected_parts": {
+        "en": "Silk & cob tip",
+        "ta": "பட்டு & கதிர் நுனி"
+      },
+      "symptoms": {
+        "en": "Damaged kernels at cob tip.",
+        "ta": "கதிர் நுனி மணிகள் சேதம்."
+      },
+      "favourable_conditions": {
+        "en": "Silking stage",
+        "ta": "பட்டுப் பருவம்"
+      },
+      "risk_stage": {
+        "en": "55–85 DAS",
+        "ta": "55–85 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Bird perches 20/ha.",
+        "ta": "பறவை இருக்கை."
+      },
+      "management": {
+        "en": "HaNPV / Bt.",
+        "ta": "HaNPV / Bt."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Sorghum Downy Mildew",
+      "name_ta": "அடிச்சாம்பல் நோய்",
+      "causal_organism": "Peronosclerospora sorghi",
+      "disease_type": {
+        "en": "Oomycete",
+        "ta": "பூஞ்சாண வகை"
+      },
+      "symptoms": {
+        "en": "Chlorotic streaks from leaf base; white downy growth underneath.",
+        "ta": "இலை அடியில் வெளுப்புக் கோடுகள் & வெண் பூஞ்சாணம்."
+      },
+      "favourable_conditions": {
+        "en": "Cool humid mornings",
+        "ta": "குளிர் காலை ஈரப்பதம்"
+      },
+      "prevention": {
+        "en": "Resistant hybrids (COH(M) 8), seed treatment.",
+        "ta": "எதிர்ப்பு ரகம், விதை நேர்த்தி."
+      },
+      "management": {
+        "en": "Rogue infected plants; consult AO.",
+        "ta": "பாதிக்கப்பட்ட செடியை அகற்றவும்."
+      }
+    },
+    {
+      "name_en": "Turcicum Leaf Blight",
+      "name_ta": "இலைக்கருகல் நோய்",
+      "causal_organism": "Exserohilum turcicum",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Long cigar-shaped greyish-green lesions on lower leaves.",
+        "ta": "சுருட்டு வடிவ சாம்பல் புள்ளிகள்."
+      },
+      "favourable_conditions": {
+        "en": "Humid rainy weather",
+        "ta": "மழை ஈரப்பதம்"
+      },
+      "prevention": {
+        "en": "Resistant hybrids, crop rotation.",
+        "ta": "பயிர் சுழற்சி."
+      },
+      "management": {
+        "en": "Consult AO if upper leaves affected.",
+        "ta": "மேல் இலை தாக்கினால் AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Charcoal / Stalk Rot",
+      "name_ta": "தண்டு அழுகல்",
+      "causal_organism": "Macrophomina phaseolina",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Lodging & shredded pith with black specks.",
+        "ta": "பயிர் சாய்ந்து தண்டு கருகுதல்."
+      },
+      "favourable_conditions": {
+        "en": "Moisture stress after flowering",
+        "ta": "பூத்தபின் வறட்சி"
+      },
+      "prevention": {
+        "en": "Avoid post-flowering drought.",
+        "ta": "பூத்தபின் நீர் வறட்சி தவிர்த்தல்."
+      },
+      "management": {
+        "en": "Balanced K + Trichoderma.",
+        "ta": "சமச்சீர் K + டிரைக்கோடெர்மா."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Maize.",
+        "ta": "மக்காச்சோளம் பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Open furrow drains during heavy rain to prevent waterlogging; irrigate at silking if dry.",
+    "ta": "மழையில் நீர் வடிய வடிகால் திறக்கவும்; பட்டுப் பருவத்தில் வறட்சி கூடாது."
+  },
+  "organic_cultivation": {
+    "en": "12.5 t/ha FYM + Azospirillum + intercrop black/green gram + Neem/Bt for FAW.",
+    "ta": "12.5 டன் தொழுஉரம் + அசோஸ்பைரில்லம் + உளுந்து ஊடுபயிர் + படைப்புழுவுக்கு வேப்பம்/Bt."
+  },
+  "intercultural_operations": {
+    "en": "Thinning to 1 plant/hill (10 DAS), earthing-up (30 DAS).",
+    "ta": "10ம் நாளில் பயிர் கலைத்தல், 30ம் நாளில் மண் அணைத்தல்."
+  },
+  "harvesting": {
+    "en": "Harvest when cob husks turn dry/straw-coloured and a black layer forms at kernel base (~95–110 days).",
+    "ta": "கதிர் உறை காய்ந்து மணியின் அடியில் கருப்புப் புள்ளி தோன்றும்போது அறுவடை."
+  },
+  "post_harvest": {
+    "en": "Dry cobs, shell, and dry kernels to <=12% moisture; store in dry godown.",
+    "ta": "கதிர்களைக் காய வைத்து மணி உதிர்த்து <=12% ஈரப்பதத்தில் சேமிக்கவும்."
+  },
+  "yield_economics": {
+    "en": "5.0–7.5 t/ha (2.0–3.0 t/acre) irrigated hybrids. Net Profit = (Yield × Price) − Cost.",
+    "ta": "5.0–7.5 டன்/எக்டர் (2.0–3.0 டன்/ஏக்கர்). நிகர லாபம் = வருமானம் − செலவு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Waterlogging in first 30 days",
+        "ta": "முதல் 30 நாளில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Flat bed without drainage",
+        "ta": "வடிகால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Yellowing & plant death",
+        "ta": "பயிர் மஞ்சளாகி அழுகல்"
+      },
+      "prevention": {
+        "en": "Plant on ridges",
+        "ta": "பார்களில் நடுதல்"
+      },
+      "correct_practice": {
+        "en": "Ridge & furrow planting",
+        "ta": "பார்-வாய்க்கால் நடவு"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late Fall Armyworm scouting",
+        "ta": "படைப்புழு தாமத கண்காணிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Not checking whorl early",
+        "ta": "குருத்துப் பகுதியைப் பார்க்காதது"
+      },
+      "crop_impact": {
+        "en": "Severe defoliation",
+        "ta": "இலைகள் முழுதும் அழிதல்"
+      },
+      "prevention": {
+        "en": "Scout from 7 DAS",
+        "ta": "7ம் நாள் முதல் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Early whorl IPM (NSKE 5%/Bt)",
+        "ta": "ஆரம்பத்திலேயே NSKE 5%/Bt"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Maize?",
+        "ta": "மக்காச்சோளம் விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Kharif (Jun–Jul), Rabi (Oct–Nov), Summer (Jan–Feb).",
+        "ta": "ஆடி (ஜூன்–ஜூலை), புரட்டாசி (செப்–அக்), தை (ஜன–பிப்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Maize seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு மக்காச்சோளம் விதை தேவை?"
+      },
+      "answer": {
+        "en": "6–8 kg/acre (15–20 kg/ha).",
+        "ta": "6–8 கிலோ/ஏக்கர் (15–20 கிலோ/எக்டர்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Maize?",
+        "ta": "மக்காச்சோளம் பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Critical at knee-high, tasseling, silking, and grain filling; avoid waterlogging.",
+        "ta": "முழங்கால் உயரம், பூங்கொத்து, பட்டு & மணிப் பருவம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Maize?",
+        "ta": "மக்காச்சோளம் பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "Basal 25% N + 100% P, K; 50% N at 25 DAS; 25% N at 45 DAS.",
+        "ta": "அடியுரம் 25% N; 25ம் நாளில் 50% N; 45ம் நாளில் 25% N."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Maize?",
+        "ta": "மக்காச்சோளம் பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Maize leaves turning yellow?",
+        "ta": "மக்காச்சோளம் இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Maize?",
+        "ta": "மக்காச்சோளம் பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Scout whorl from 7 DAS; use pheromone traps, pulse intercrop, and NSKE 5%/Bt.",
+        "ta": "7ம் நாள் முதல் குருத்துக் கண்காணிப்பு & NSKE 5%/Bt."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Maize?",
+        "ta": "மக்காச்சோளம் அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "95–110 days when husks dry and black layer forms.",
+        "ta": "95–110 நாட்களில் கதிர் உறை காயும்போது."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Maize be stored?",
+        "ta": "அறுவடை செய்த மக்காச்சோளம் தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Dry kernels to <=12% moisture in clean dry bags.",
+        "ta": "<=12% ஈரப்பதத்திற்குக் காய வைத்துச் சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Maize?",
+        "ta": "மக்காச்சோளம் பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "5.0–7.5 t/ha irrigated hybrids.",
+        "ta": "5.0–7.5 டன்/எக்டர்."
+      }
+    },
+    {
+      "question": {
+        "en": "How to control Fall Armyworm in maize?",
+        "ta": "மக்காச்சோளத்தில் படைப்புழுவை எப்படிக் கட்டுப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Scout from 7 DAS, use 12 pheromone traps/ha, and spray NSKE 5% or Bt into the whorl.",
+        "ta": "7ம் நாள் முதல் கண்காணித்து குருத்தில் NSKE 5% அல்லது Bt தெளிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are maize cobs half-empty?",
+        "ta": "கதிர்கள் ஏன் பாதி மணிகள் இல்லாமல் உள்ளன?"
+      },
+      "answer": {
+        "en": "Water stress or extreme heat during silking/pollination.",
+        "ta": "பட்டுப் பருவத்தில் நீர் வறட்சி அல்லது அதிக வெப்பம்."
+      }
+    },
+    {
+      "question": {
+        "en": "What causes white bands on young maize leaves?",
+        "ta": "இளம் இலைகளில் வெள்ளைப் பட்டை ஏன் வருகிறது?"
+      },
+      "answer": {
+        "en": "Zinc deficiency — apply 25 kg ZnSO4/ha basal or 0.5% foliar spray.",
+        "ta": "துத்தநாகக் குறைபாடு — 0.5% ஜிங்க் சல்பேட் தெளிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Can pulses be intercropped with maize?",
+        "ta": "மக்காச்சோளத்தில் ஊடுபயிர் இடலாமா?"
+      },
+      "answer": {
+        "en": "Yes, 1 row of black gram or cowpea between maize rows reduces FAW and adds income.",
+        "ta": "ஆம், உளுந்து அல்லது தட்டைப்பயறு ஊடுபயிர் நல்லது."
+      }
+    },
+    {
+      "question": {
+        "en": "Is drip irrigation good for maize?",
+        "ta": "சொட்டுநீர் பாசனம் ஏற்றதா?"
+      },
+      "answer": {
+        "en": "Yes, drip + fertigation increases hybrid yield by 15–20% and saves 40% water.",
+        "ta": "ஆம், 40% நீர் சேமிப்புடன் 15–20% அதிக மகசூல் தரும்."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Maize (Zea mays)",
+      "ta": "மக்காச்சோளம் (Zea mays)"
+    },
+    "Duration / காலம்": {
+      "en": "95–110 days",
+      "ta": "95–110 நாட்கள்"
+    },
+    "Season / பருவம்": {
+      "en": "Jun–Jul, Sep–Oct, Jan–Feb",
+      "ta": "ஆடி, புரட்டாசி, தை"
+    },
+    "Soil & pH / மண்": {
+      "en": "Well-drained loam; pH 5.5–7.5",
+      "ta": "நல்ல வடிகால் இருமண்; pH 5.5–7.5"
+    },
+    "Seed Rate / விதை": {
+      "en": "15–20 kg/ha (6–8 kg/acre)",
+      "ta": "15–20 கிலோ/எக் (6–8 கிலோ/ஏக்கர்)"
+    },
+    "Spacing / இடைவெளி": {
+      "en": "60×20–25 cm on ridges",
+      "ta": "60×20–25 செ.மீ பார்களில்"
+    },
+    "Fertilizer / உரம்": {
+      "en": "250:75:75 kg/ha (Irrigated Hybrid)",
+      "ta": "250:75:75 கிலோ/எக்டர்"
+    },
+    "Major Pest / பூச்சி": {
+      "en": "Fall Armyworm (FAW), Stem Borer",
+      "ta": "அமெரிக்கன் படைப்புழு, தண்டு துளைப்பான்"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "5.0–7.5 t/ha",
+      "ta": "5.0–7.5 டன்/எக்டர்"
+    }
+  },
+  "checklist": [
+    {
+      "en": "Soil test & 12.5 t/ha FYM",
+      "ta": "மண் பரிசோதனை & தொழுஉரம்"
+    },
+    {
+      "en": "Form 60 cm ridges & furrows",
+      "ta": "60 செ.மீ பார்கள் அமைத்தல்"
+    },
+    {
+      "en": "Dibble seed 3–4 cm on ridge side",
+      "ta": "3–4 செ.மீ ஆழத்தில் விதை ஊன்றல்"
+    },
+    {
+      "en": "Scout whorl at 7 DAS for FAW",
+      "ta": "7ம் நாள் முதல் படைப்புழு கண்காணிப்பு"
+    },
+    {
+      "en": "Top dress N + earthing up at 25–30 DAS",
+      "ta": "25–30 நாளில் மேலுரம் & மண் அணைத்தல்"
+    },
+    {
+      "en": "Zero drought at silking (45–60 DAS)",
+      "ta": "பட்டுப் பருவத்தில் நீர் தட்டுப்பாடு தவிர்த்தல்"
+    },
+    {
+      "en": "Dry kernels to <=12% moisture",
+      "ta": "<=12% ஈரப்பதத்தில் சேமிப்பு"
+    },
+    {
+      "en": "Field drainage channels cleared before monsoon",
+      "ta": "மழைக்கு முன் வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting completed",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/grain-fill irrigation ensured",
+      "ta": "பூக்கும் & மணிப் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage bags prepared before harvest",
+      "ta": "அறுவடைக்கு முன் உலர்ந்த சேமிப்புப் பைகள் தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Maize Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_cropproduction_cereal_maize.html",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "ICAR - IIMR (Ludhiana)",
+      "title": "Maize Cultivation & Fall Armyworm IPM",
+      "url": "https://iimr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

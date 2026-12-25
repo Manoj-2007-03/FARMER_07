@@ -1,0 +1,1235 @@
+{
+  "crop_id": "groundnut",
+  "name_en": "Groundnut",
+  "name_ta": "நிலக்கடலை",
+  "scientific_name": "Arachis hypogaea",
+  "botanical_family": "Fabaceae",
+  "category": {
+    "en": "Oilseeds",
+    "ta": "எண்ணெய் வித்துக்கள்"
+  },
+  "regional_names": {
+    "en": "Nilakadalai / Verkadalai (Tamil), Moongphali (Hindi), Verusenaga (Telugu), Kadalekai (Kannada)",
+    "ta": "Nilakadalai / Verkadalai (Tamil), Moongphali (Hindi), Verusenaga (Telugu), Kadalekai (Kannada)"
+  },
+  "aliases": [
+    "groundnut",
+    "peanut",
+    "nilakadalai",
+    "verkadalai",
+    "kadalai",
+    "நிலக்கடலை",
+    "வேர்க்கடலை"
+  ],
+  "tanglish_aliases": [
+    "nilakadalai",
+    "verkadalai",
+    "kadalai",
+    "groundnut",
+    "peanut"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Sowing (DAS) kernels in the field.",
+    "ta": "நாள் 1 என்பது வயலில் கடலைப் பருப்பு விதைக்கும் நாளைக் குறிக்கும்."
+  },
+  "introduction": {
+    "en": "Groundnut (Arachis hypogaea) is India's major edible oilseed and protein-rich legume.\n- Major States: Gujarat, Rajasthan, Tamil Nadu, Andhra Pradesh, Karnataka.\n- Major TN Districts: Tiruvannamalai, Villupuram, Vellore, Cuddalore, Pudukkottai, Namakkal.\n- Duration: 100–115 days (Bunch); Annual.",
+    "ta": "நிலக்கடலை (Arachis hypogaea) இந்தியாவின் முக்கிய எண்ணெய் வித்து மற்றும் புரதப் பயிராகும்.\n- தமிழ்நாட்டின் முக்கிய மாவட்டங்கள்: திருவண்ணாமலை, விழுப்புரம், வேலூர், கடலூர், புதுக்கோட்டை, நாமக்கல்.\n- பயிர் காலம்: 100–115 நாட்கள்."
+  },
+  "climate": {
+    "en": "- Warm climate 25–32°C; 500–800 mm rainfall.",
+    "ta": "- வெப்ப மண்டலப் பயிர் (25–32°C); 500–800 மி.மீ மழை."
+  },
+  "soil": {
+    "en": "- Loose, well-drained sandy loam / red loam; pH 6.0–7.0. Avoid stiff clay (prevents peg penetration & pod digging).",
+    "ta": "- பொலபொலப்பான மணல் கலந்த செம்மண்; pH 6.0–7.0. களிமண் தவிர்க்கவும்."
+  },
+  "varieties": [
+    {
+      "name": "TMV 7",
+      "type": {
+        "en": "Bunch",
+        "ta": "குத்து ரகம்"
+      },
+      "duration_days": "105d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Adi & Thai",
+        "ta": "ஆடி & தை"
+      },
+      "yield_potential": {
+        "en": "2.0–2.4 t/ha",
+        "ta": "2.0–2.4 டன்/எக்"
+      },
+      "features": {
+        "en": "49% oil, bold kernels.",
+        "ta": "49% எண்ணெய், தடிமனான பருப்பு."
+      }
+    },
+    {
+      "name": "VRI 8",
+      "type": {
+        "en": "Bunch High Yield",
+        "ta": "அதிக மகசூல் குத்து"
+      },
+      "duration_days": "105–110d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Kharif & Rabi/Summer",
+        "ta": "ஆடி & தை"
+      },
+      "yield_potential": {
+        "en": "2.6–2.9 t/ha",
+        "ta": "2.6–2.9 டன்/எக்"
+      },
+      "features": {
+        "en": "Moderately resistant to leaf spot & rust.",
+        "ta": "இலைப்புள்ளி & துரு நோய் தாங்கும்."
+      }
+    },
+    {
+      "name": "Kadiri 6",
+      "type": {
+        "en": "Spanish Bunch",
+        "ta": "குத்து ரகம்"
+      },
+      "duration_days": "100–105d",
+      "regions": {
+        "en": "AP, Telangana, Karnataka, TN",
+        "ta": "ஆந்திரா, தெலங்கானா, கர்நாடகா, தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Kharif & Rabi",
+        "ta": "கரீப் & ரபி"
+      },
+      "yield_potential": {
+        "en": "2.2–2.6 t/ha",
+        "ta": "2.2–2.6 டன்/எக்"
+      },
+      "features": {
+        "en": "Attractive light-pink pods.",
+        "ta": "சீரான காய்கள்."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "TN: Adi (Jun–Jul), Karthigai (Nov–Dec), Thai (Dec–Jan). Pan-India: Kharif (Jun–Jul) & Rabi/Summer (Dec–Jan).",
+    "ta": "தமிழ்நாடு: ஆடி (ஜூன்–ஜூலை), கார்த்திகை (நவ–டிச), தை (டிச–ஜன)."
+  },
+  "land_preparation": {
+    "en": "1. Fine tilth + 12.5 t/ha FYM.\n2. Form flat beds with drainage channels or broad-bed-furrows (BBF).",
+    "ta": "1. நன்கு பொலபொலப்பான உழவு + 12.5 டன்/எக் தொழுஉரம்.\n2. அகலப் பாத்திகள் அல்லது வடிகால் வாய்க்கால் அமைக்கவும்."
+  },
+  "seed_selection": {
+    "en": "- Hand-shell pods just before sowing (keep kernels intact).\n- Seed Rate: 100–120 kg kernels/ha (40–48 kg/acre).\n- Treat with Trichoderma viride (4 g/kg) + Rhizobium + Phosphobacteria.",
+    "ta": "- விதைப்புக்கு முன்பே கையால் உடைத்த முழுப் பருப்புகள்: 100–120 கிலோ/எக் (40–48 கிலோ/ஏக்கர்).\n- டிரைக்கோடெர்மா + ரைசோபியம் + பாஸ்போபாக்டீரியா விதை நேர்த்தி."
+  },
+  "nursery_management": {
+    "en": "Direct-sown field crop; no nursery required. Hand-shell pods cleanly and treat kernels before sowing.",
+    "ta": "நேரடி விதைப்புப் பயிர்; நாற்றங்கால் தேவையில்லை. விதைப்பதற்கு முன் பருப்புகளை நேர்த்தி செய்யவும்."
+  },
+  "sowing_transplanting": {
+    "en": "Line sow or dibble at 30×10 cm spacing, 4–5 cm depth.",
+    "ta": "30×10 செ.மீ இடைவெளியில் 4–5 செ.மீ ஆழத்தில் விதைக்கவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Day 1 – 20 DAS",
+      "stage": {
+        "en": "Emergence & Vegetative",
+        "ta": "முளைப்பு & வளர்ச்சி"
+      },
+      "expected_condition": {
+        "en": "Uniform seedlings",
+        "ta": "சீரான முளைப்பு"
+      },
+      "activities": {
+        "en": "Gap fill (7 DAS); 1st hand weeding at 20 DAS.",
+        "ta": "7 நாளில் இடைநடவு; 20ம் நாளில் முதல் களை."
+      },
+      "irrigation": {
+        "en": "Life irrigation at 4–5 DAS",
+        "ta": "4–5 நாளில் உயிர்த் தண்ணீர்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal 25:50:75 kg/ha (Irrigated)",
+        "ta": "அடியுரம்"
+      },
+      "weed_mgmt": {
+        "en": "1st weeding at 20 DAS",
+        "ta": "20ம் நாளில் களை"
+      },
+      "pest_monitoring": {
+        "en": "Watch aphids & leaf miner",
+        "ta": "அசுவினி & சுருள்பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Watch collar rot",
+        "ta": "தண்டு அழுகல் கண்காணிப்பு"
+      },
+      "precautions": {
+        "en": "Avoid deep sowing",
+        "ta": "ஆழமாக விதைக்க வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Healthy leafy canopy",
+        "ta": "ஆரோக்கியப் பயிர்"
+      }
+    },
+    {
+      "day_range": "Days 25 – 40 DAS",
+      "stage": {
+        "en": "Flowering",
+        "ta": "பூக்கும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Yellow flowers at base",
+        "ta": "மஞ்சள் பூக்கள்"
+      },
+      "activities": {
+        "en": "2nd weeding at 35–40 DAS (BEFORE pegging!).",
+        "ta": "விழுது இறங்குமுன் 35–40 நாளில் 2வது களை."
+      },
+      "irrigation": {
+        "en": "CRITICAL: Irrigate at flowering",
+        "ta": "பூக்கும் பருவப் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Foliar FeSO4 0.5% if lime chlorosis",
+        "ta": "வெளுப்பு இருந்தால் 0.5% FeSO4"
+      },
+      "weed_mgmt": {
+        "en": "Finish all weeding before 40 DAS",
+        "ta": "40 நாளுக்குள் களை முடித்தல்"
+      },
+      "pest_monitoring": {
+        "en": "Light/pheromone traps for Spodoptera & RHC",
+        "ta": "புழுக்கள் இனக்கவர்ச்சிப் பொறி"
+      },
+      "disease_monitoring": {
+        "en": "Watch Tikka leaf spot",
+        "ta": "டிக்கா இலைப்புள்ளி"
+      },
+      "precautions": {
+        "en": "NEVER disturb soil after pegging starts!",
+        "ta": "விழுது இறங்கியபின் கொத்தாதீர்கள்!"
+      },
+      "expected_outcome": {
+        "en": "Profuse flowering",
+        "ta": "நிறைந்த பூக்கள்"
+      }
+    },
+    {
+      "day_range": "Days 41 – 55 DAS",
+      "stage": {
+        "en": "Pegging & Gypsum Application",
+        "ta": "விழுது இறங்குதல் & ஜிப்சம் இடுதல்"
+      },
+      "expected_condition": {
+        "en": "Pegs entering soil",
+        "ta": "விழுதுகள் மண்ணில் இறங்குதல்"
+      },
+      "activities": {
+        "en": "Apply Gypsum 400 kg/ha (160 kg/acre) at 40–45 DAS + earthing up!",
+        "ta": "40–45ம் நாளில் ஜிப்சம் 400 கிலோ/எக் இட்டு மண் அணைத்தல்!"
+      },
+      "irrigation": {
+        "en": "CRITICAL: Keep soil moist for peg entry",
+        "ta": "விழுது இறங்க மண் ஈரப்பதம் அவசியம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Gypsum 400 kg/ha (Ca + S for pod fill)",
+        "ta": "ஜிப்சம் 400 கிலோ/எக்"
+      },
+      "weed_mgmt": {
+        "en": "No weeding after earthing-up",
+        "ta": "மண் அணைத்தபின் களை வேண்டாம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch white grub & leaf miner",
+        "ta": "வெள்ளை வண்டு & சுருள்பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Watch stem rot",
+        "ta": "தண்டு அழுகல்"
+      },
+      "precautions": {
+        "en": "Do not skip gypsum or pods stay empty",
+        "ta": "ஜிப்சம் தவறவிட்டால் பொக்குக் காய் வரும்"
+      },
+      "expected_outcome": {
+        "en": "Successful pegging",
+        "ta": "சிறந்த விழுதுப் பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Days 56 – 95 DAS",
+      "stage": {
+        "en": "Pod Development & Filling",
+        "ta": "காய் பிடிப்பு & முதிர்ச்சி"
+      },
+      "expected_condition": {
+        "en": "Pods swelling underground",
+        "ta": "மண்ணுக்குள் காய்கள் பெருத்தல்"
+      },
+      "activities": {
+        "en": "Monitor pod maturity; spray TNAU Groundnut Rich if recommended.",
+        "ta": "காய் வளர்ச்சி கண்காணிப்பு."
+      },
+      "irrigation": {
+        "en": "CRITICAL at pod filling; stop 10d before harvest",
+        "ta": "காய் பிடிப்புப் பாசனம்; 10 நாள் முன் நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Borax 0.2% if hollow heart history",
+        "ta": "தேவைப்பட்டால் போரான்"
+      },
+      "weed_mgmt": {
+        "en": "Clean",
+        "ta": "சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch Spodoptera defoliation",
+        "ta": "படைப்புழு கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch Tikka & Rust",
+        "ta": "டிக்கா & துரு நோய்"
+      },
+      "precautions": {
+        "en": "Avoid waterlogging",
+        "ta": "நீர் தேங்கக் கூடாது"
+      },
+      "expected_outcome": {
+        "en": "Full 2-seeded pods",
+        "ta": "நிறைந்த பருப்புகள்"
+      }
+    },
+    {
+      "day_range": "Days 100 – 115 DAS",
+      "stage": {
+        "en": "Maturity & Harvesting",
+        "ta": "முதிர்ச்சி & அறுவடை"
+      },
+      "expected_condition": {
+        "en": "Inner shell dark/veined; >75% pods mature",
+        "ta": "உள் ஓடு கறுத்து நரம்பு தெரியும்"
+      },
+      "activities": {
+        "en": "Pull plants when soil has light moisture; strip pods.",
+        "ta": "லேசான ஈரத்தில் செடியைப் பிடுங்கி காய் ஆய்ந்து எடுத்தல்."
+      },
+      "irrigation": {
+        "en": "Light pre-harvest irrigation ONLY if soil is rock-hard",
+        "ta": "மண் கடினமானால் மட்டும் லேசான பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "pest_monitoring": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "disease_monitoring": {
+        "en": "Do not leave pods in wet soil",
+        "ta": "ஈர மண்ணில் விடாதீர்கள்"
+      },
+      "precautions": {
+        "en": "Harvest at right maturity (avoid sprouting)",
+        "ta": "தாமதித்தால் காய் முளைக்கும்"
+      },
+      "expected_outcome": {
+        "en": "Clean mature pods",
+        "ta": "முதிர்ந்த காய்கள்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Rapid Drying & Storage",
+        "ta": "விரைவாகக் காய வைத்தல் & சேமிப்பு"
+      },
+      "expected_condition": {
+        "en": "Pods dried to <8% moisture",
+        "ta": "<8% ஈரப்பதத்தில் காய்கள்"
+      },
+      "activities": {
+        "en": "Dry pods rapidly in sun on tarpaulin to <8% moisture to prevent aflatoxin.",
+        "ta": "அப்ளாடாக்சின் தடுக்க <8% ஈரப்பதத்திற்கு விரைந்து காய வைத்தல்."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "pest_monitoring": {
+        "en": "Watch pod borer in storage",
+        "ta": "சேமிப்பு வண்டு"
+      },
+      "disease_monitoring": {
+        "en": "Prevent Aspergillus mold by <8% moisture",
+        "ta": "<8% ஈரப்பதம் உறுதி"
+      },
+      "precautions": {
+        "en": "Store unshelled pods in dry gunny bags",
+        "ta": "உடைக்காத காய்களாகச் சேமிக்கவும்"
+      },
+      "expected_outcome": {
+        "en": "Aflatoxin-free high oil pods",
+        "ta": "பூஞ்சாணமற்ற தரமான கடலை"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Critical at flowering (25–40 DAS), pegging (40–55 DAS), and pod filling (60–85 DAS). Stop 10 days before harvest.",
+    "ta": "பூக்கும், விழுது இறங்கும் மற்றும் காய் பிடிக்கும் பருவத்தில் நீர் அவசியம்; அறுவடைக்கு 10 நாள் முன் நிறுத்தவும்."
+  },
+  "fertilizer_notes": {
+    "en": "TNAU Irrigated: 25:50:75 kg N:P2O5:K2O/ha + Gypsum 400 kg/ha at 40–45 DAS. Rainfed: 10:10:45 kg/ha.",
+    "ta": "TNAU பாசனம்: 25:50:75 கிலோ/எக் + 40–45ம் நாளில் ஜிப்சம் 400 கிலோ/எக்."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Basal",
+        "ta": "அடியுரம்"
+      },
+      "nutrient": {
+        "en": "100% N, P2O5, K2O",
+        "ta": "முழு அடியுரம்"
+      },
+      "quantity": {
+        "en": "25:50:75 kg/ha (Irrigated)",
+        "ta": "25:50:75 கிலோ/எக்"
+      },
+      "method": {
+        "en": "Incorporate before sowing",
+        "ta": "விதைக்குமுன் இடவும்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "40–45 DAS (Pegging)",
+        "ta": "40–45ம் நாள் (விழுது)"
+      },
+      "nutrient": {
+        "en": "Gypsum (Calcium + Sulphur)",
+        "ta": "ஜிப்சம் (கால்சியம் + கந்தகம்)"
+      },
+      "quantity": {
+        "en": "400 kg/ha (160 kg/acre)",
+        "ta": "400 கிலோ/எக் (160 கிலோ/ஏக்கர்)"
+      },
+      "method": {
+        "en": "Band around base + earthing up",
+        "ta": "தூரில் இட்டு மண் அணைத்தல்"
+      },
+      "source": "TNAU / ICAR-DGR"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Finish all weeding before 40 DAS (before pegging); hand weeding at 20 & 35–40 DAS.",
+    "ta": "விழுது இறங்குமுன் (40 நாளுக்குள்) 20 & 35–40ம் நாளில் களை எடுக்க வேண்டும்."
+  },
+  "pests": [
+    {
+      "name_en": "Groundnut Leaf Miner",
+      "name_ta": "சுருள் பூச்சி",
+      "scientific_name": "Aproaerema modicella",
+      "affected_parts": {
+        "en": "Leaves",
+        "ta": "இலைகள்"
+      },
+      "symptoms": {
+        "en": "Blotch mines & folded leaflets.",
+        "ta": "இலைகள் சுருண்டு காய்ந்த தோற்றம்."
+      },
+      "favourable_conditions": {
+        "en": "Dry spells",
+        "ta": "வறட்சி"
+      },
+      "risk_stage": {
+        "en": "25–65 DAS",
+        "ta": "25–65 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Light traps, intercrop pearl millet/cowpea.",
+        "ta": "விளக்குப் பொறி, கம்பு ஊடுபயிர்."
+      },
+      "management": {
+        "en": "NSKE 5% or Neem oil 3%.",
+        "ta": "NSKE 5% / வேப்ப எண்ணெய் 3%."
+      }
+    },
+    {
+      "name_en": "Tobacco Caterpillar",
+      "name_ta": "புகையிலை வெட்டுப்புழு",
+      "scientific_name": "Spodoptera litura",
+      "affected_parts": {
+        "en": "Leaves",
+        "ta": "இலைகள்"
+      },
+      "symptoms": {
+        "en": "Skeletonized leaves & defoliation.",
+        "ta": "இலை நரம்புகள் மட்டும் மிஞ்சுதல்."
+      },
+      "favourable_conditions": {
+        "en": "Humid cloudy weather",
+        "ta": "மேகமூட்டம்"
+      },
+      "risk_stage": {
+        "en": "30–80 DAS",
+        "ta": "30–80 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Castor trap crop, pheromone traps 12/ha.",
+        "ta": "ஆமணக்கு பொறிப்பயிர், இனக்கவர்ச்சிப் பொறி."
+      },
+      "management": {
+        "en": "SlNPV 250 LE/ha or Bt.",
+        "ta": "SlNPV / Bt."
+      }
+    },
+    {
+      "name_en": "Red Hairy Caterpillar",
+      "name_ta": "செங்கம்பளிப் புழு",
+      "scientific_name": "Amsacta albistriga",
+      "affected_parts": {
+        "en": "Leaves",
+        "ta": "இலைகள்"
+      },
+      "symptoms": {
+        "en": "Mass defoliation after early monsoon rains.",
+        "ta": "மழைக்குப் பின் பயிர் முழுதும் கடித்தல்."
+      },
+      "favourable_conditions": {
+        "en": "First monsoon showers",
+        "ta": "முதல் மழை"
+      },
+      "risk_stage": {
+        "en": "15–45 DAS",
+        "ta": "15–45 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Bonfires / light traps at dusk after rain.",
+        "ta": "விளக்குப் பொறி."
+      },
+      "management": {
+        "en": "Hand-collect gregarious young larvae; Bt.",
+        "ta": "கூட்டமாக உள்ள புழுக்களை அழித்தல்."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Tikka Leaf Spot (Early & Late)",
+      "name_ta": "டிக்கா இலைப்புள்ளி",
+      "causal_organism": "Cercospora arachidicola / Nothopassalora personata",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Dark brown/black circular spots with yellow halo; defoliation.",
+        "ta": "மஞ்சள் வளையத்துடன் கருப்புப் புள்ளிகள்."
+      },
+      "favourable_conditions": {
+        "en": "Humid rainy weather",
+        "ta": "மழை ஈரப்பதம்"
+      },
+      "prevention": {
+        "en": "Resistant varieties (VRI 8), crop rotation.",
+        "ta": "எதிர்ப்பு ரகம், பயிர் சுழற்சி."
+      },
+      "management": {
+        "en": "Consult AO for registered fungicide if >25% foliage affected.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Collar Rot",
+      "name_ta": "தண்டு அழுகல்",
+      "causal_organism": "Aspergillus niger",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Rotting at collar with black sooty spores.",
+        "ta": "அடித்தண்டில் கருப்புப் பூஞ்சாணத்துடன் அழுகல்."
+      },
+      "favourable_conditions": {
+        "en": "Warm dry soil",
+        "ta": "வெப்ப மண்"
+      },
+      "prevention": {
+        "en": "Trichoderma viride (4 g/kg) seed treatment.",
+        "ta": "டிரைக்கோடெர்மா விதை நேர்த்தி."
+      },
+      "management": {
+        "en": "Rogue & drench Trichoderma.",
+        "ta": "டிரைக்கோடெர்மா ஊற்றுதல்."
+      }
+    },
+    {
+      "name_en": "Groundnut Rust",
+      "name_ta": "துரு நோய்",
+      "causal_organism": "Puccinia arachidis",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Orange-red pustules on leaf underside.",
+        "ta": "இலை அடிப்பகுதியில் ஆரஞ்சுப் பொடி."
+      },
+      "favourable_conditions": {
+        "en": "Warm wet weather",
+        "ta": "ஈரப்பதம்"
+      },
+      "prevention": {
+        "en": "Resistant varieties.",
+        "ta": "எதிர்ப்பு ரகம்."
+      },
+      "management": {
+        "en": "Consult AO.",
+        "ta": "AO ஆலோசனை."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Groundnut.",
+        "ta": "நிலக்கடலை பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Ensure rapid pod drying on clean tarpaulins during unseasonal rain to avoid Aspergillus aflatoxin.",
+    "ta": "மழைக்காலத்தில் தார்பாய் மீது விரைந்து காய வைத்து அப்ளாடாக்சின் தடுக்கவும்."
+  },
+  "organic_cultivation": {
+    "en": "12.5 t/ha FYM + Rhizobium + PSB + Trichoderma + Gypsum + Castor/Millet trap/intercrops.",
+    "ta": "12.5 டன் தொழுஉரம் + ரைசோபியம் + ஜிப்சம் + ஆமணக்கு பொறிப்பயிர்."
+  },
+  "intercultural_operations": {
+    "en": "Weeding (20 & 35–40 DAS), Gypsum + Earthing up (40–45 DAS).",
+    "ta": "களை எடுத்தல் (20 & 35–40 நாள்), ஜிப்சம் + மண் அணைப்பு (40–45 நாள்)."
+  },
+  "harvesting": {
+    "en": "Harvest at 100–115 days when >75% pods show dark inner shell markings.",
+    "ta": "75% காய்களின் உள் ஓடு கறுக்கும்போது (100–115 நாள்) அறுவடை."
+  },
+  "post_harvest": {
+    "en": "Dry pods rapidly to <8% moisture and store unshelled in dry gunny bags on pallets.",
+    "ta": "<8% ஈரப்பதத்திற்குக் காய வைத்து உடைக்காத காய்களாகச் சேமிக்கவும்."
+  },
+  "yield_economics": {
+    "en": "Irrigated: 2.0–2.8 t/ha; Rainfed: 1.2–1.8 t/ha.",
+    "ta": "பாசனம்: 2.0–2.8 டன்/எக்; மானாவாரி: 1.2–1.8 டன்/எக்."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Skipping Gypsum at 40–45 DAS",
+        "ta": "40–45 நாளில் ஜிப்சம் இடாமை"
+      },
+      "why_it_happens": {
+        "en": "Unaware of Ca role in pods",
+        "ta": "கால்சியம் தேவை தெரியாமை"
+      },
+      "crop_impact": {
+        "en": "Empty/poppy pods & low oil %",
+        "ta": "பொக்குக் காய்கள் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Apply 400 kg/ha gypsum",
+        "ta": "400 கிலோ/எக் ஜிப்சம்"
+      },
+      "correct_practice": {
+        "en": "Gypsum + earthing up at 40–45 DAS",
+        "ta": "ஜிப்சம் இட்டு மண் அணைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Weeding after pegging starts",
+        "ta": "விழுது இறங்கிய பின் களை கொத்துதல்"
+      },
+      "why_it_happens": {
+        "en": "Late weeding",
+        "ta": "தாமதக் களை"
+      },
+      "crop_impact": {
+        "en": "Cuts pegs & slashes pod yield",
+        "ta": "விழுதுகள் அறுபட்டு மகசூல் குறையும்"
+      },
+      "prevention": {
+        "en": "Finish weeding by 40 DAS",
+        "ta": "40 நாளுக்குள் களை முடித்தல்"
+      },
+      "correct_practice": {
+        "en": "Hand weed at 20 & 35 DAS only",
+        "ta": "20 & 35 நாளில் களை முடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Groundnut?",
+        "ta": "நிலக்கடலை விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Adi (Jun–Jul), Karthigai (Nov–Dec), Thai (Dec–Jan).",
+        "ta": "ஆடி (ஜூன்–ஜூலை), கார்த்திகை (நவ–டிச), தை (டிச–ஜன)."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Groundnut seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு நிலக்கடலை விதை தேவை?"
+      },
+      "answer": {
+        "en": "40–48 kg kernels/acre (100–120 kg/ha).",
+        "ta": "40–48 கிலோ பருப்பு/ஏக்கர் (100–120 கிலோ/எக்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Groundnut?",
+        "ta": "நிலக்கடலை பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Critical at flowering, pegging, and pod filling; stop 10 days before harvest.",
+        "ta": "பூ, விழுது & காய் பருவத்தில் நீர் அவசியம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Groundnut?",
+        "ta": "நிலக்கடலை பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "Basal 25:50:75 kg/ha + Gypsum 400 kg/ha at 40–45 DAS.",
+        "ta": "அடியுரம் + 40–45ம் நாளில் ஜிப்சம் 400 கிலோ/எக்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Groundnut?",
+        "ta": "நிலக்கடலை பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Groundnut leaves turning yellow?",
+        "ta": "நிலக்கடலை இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Groundnut?",
+        "ta": "நிலக்கடலை பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Castor trap crop, light/pheromone traps, and NSKE 5%.",
+        "ta": "ஆமணக்குப் பொறிப்பயிர், இனக்கவர்ச்சிப் பொறி & NSKE 5%."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Groundnut?",
+        "ta": "நிலக்கடலை அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "100–115 days when inner shell turns dark.",
+        "ta": "100–115 நாளில் உள் ஓடு கறுக்கும்போது."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Groundnut be stored?",
+        "ta": "அறுவடை செய்த நிலக்கடலை தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Dry pods rapidly to <8% moisture and store unshelled in dry gunny bags.",
+        "ta": "<8% ஈரப்பதத்திற்குக் காய வைத்து உடைக்காத காய்களாகச் சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Groundnut?",
+        "ta": "நிலக்கடலை பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "Irrigated: 2.0–2.8 t/ha; Rainfed: 1.2–1.8 t/ha.",
+        "ta": "பாசனம்: 2.0–2.8 டன்/எக்; மானாவாரி: 1.2–1.8 டன்/எக்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why apply Gypsum to groundnut?",
+        "ta": "நிலக்கடலைக்கு ஜிப்சம் ஏன் இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "Gypsum supplies Calcium and Sulphur directly to developing pods at 40–45 DAS, preventing empty pods.",
+        "ta": "பொக்குக் காய் வராமல் பருப்பு நன்கு திரள கால்சியம் & கந்தகம் தருகிறது."
+      }
+    },
+    {
+      "question": {
+        "en": "How to prevent aflatoxin?",
+        "ta": "அப்ளாடாக்சின் நஞ்சை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Harvest at right maturity and dry pods rapidly to <8% moisture; never store damp pods.",
+        "ta": "உடனடியாக <8% ஈரப்பதத்திற்குக் காய வைத்துச் சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do young groundnut leaves turn white-yellow?",
+        "ta": "இளம் இலைகள் வெளுப்பது ஏன்?"
+      },
+      "answer": {
+        "en": "Iron chlorosis in calcareous soil. Spray 0.5% FeSO4 + 0.1% citric acid.",
+        "ta": "இரும்புச்சத்துக் குறைபாடு. 0.5% பெர்ரஸ் சல்பேட் தெளிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "When to shell groundnut seed?",
+        "ta": "விதைக் கடலையை எப்போது உடைக்க வேண்டும்?"
+      },
+      "answer": {
+        "en": "Just 1–2 days before sowing so viability stays high.",
+        "ta": "விதைப்பதற்கு 1–2 நாட்கள் முன்பு மட்டும் உடைக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Can red gram be intercropped?",
+        "ta": "துவரை ஊடுபயிர் இடலாமா?"
+      },
+      "answer": {
+        "en": "Yes, 6:1 groundnut:red gram ratio is popular in rainfed regions.",
+        "ta": "ஆம், 6:1 வரிசையில் துவரை ஊடுபயிர் சிறந்தது."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Groundnut (Arachis hypogaea)",
+      "ta": "நிலக்கடலை"
+    },
+    "Duration / காலம்": {
+      "en": "100–115 days",
+      "ta": "100–115 நாட்கள்"
+    },
+    "Seed Rate / விதை": {
+      "en": "100–120 kg kernels/ha",
+      "ta": "100–120 கிலோ பருப்பு/எக்"
+    },
+    "Spacing / இடைவெளி": {
+      "en": "30×10 cm",
+      "ta": "30×10 செ.மீ"
+    },
+    "Fertilizer / உரம்": {
+      "en": "25:50:75 kg/ha + 400 kg Gypsum (45d)",
+      "ta": "25:50:75 + ஜிப்சம் 400 கிலோ/எக்"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "2.0–2.8 t/ha (Irrigated)",
+      "ta": "2.0–2.8 டன்/எக்"
+    }
+  },
+  "checklist": [
+    {
+      "en": "Soil test & 12.5 t/ha FYM",
+      "ta": "மண் பரிசோதனை & தொழுஉரம்"
+    },
+    {
+      "en": "Hand-shell bold kernels just before sowing",
+      "ta": "விதைப்புக்கு முன் கையால் உடைத்த பருப்பு"
+    },
+    {
+      "en": "Rhizobium + Trichoderma seed treatment",
+      "ta": "ரைசோபியம் + டிரைக்கோடெர்மா நேர்த்தி"
+    },
+    {
+      "en": "Finish weeding before 40 DAS",
+      "ta": "40 நாளுக்குள் களை முடித்தல்"
+    },
+    {
+      "en": "Apply 400 kg/ha Gypsum + earthing up at 45d",
+      "ta": "45ம் நாளில் ஜிப்சம் + மண் அணைப்பு"
+    },
+    {
+      "en": "Dry pods rapidly to <8% moisture",
+      "ta": "<8% ஈரப்பதத்தில் காய வைத்தல்"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - DGR (Junagadh)",
+      "title": "Groundnut Production Technology",
+      "url": "https://dgr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Groundnut Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

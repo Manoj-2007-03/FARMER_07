@@ -1,0 +1,74 @@
+{
+  "cropId": "pigeon_pea",
+  "name": {
+    "en": "Pigeon Pea",
+    "ta": "துவரை"
+  },
+  "scientificName": "Cajanus cajan",
+  "botanicalFamily": "Fabaceae",
+  "aliases": [
+    "pigeon pea",
+    "red gram",
+    "tur",
+    "arhar",
+    "thuvarai",
+    "துவரை"
+  ],
+  "tanglishAliases": [
+    "thuvarai",
+    "tuvarai",
+    "tur",
+    "arhar",
+    "red gram",
+    "pigeon pea"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/pigeon_pea/pigeon_pea_en.pdf",
+      "fileSize": 1592080,
+      "pages": 9,
+      "sha256": "0eeebb973227edcaf280a0410abf36b1b8aeb9b924a6d200dbc216f5cd7ff10a",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/pigeon_pea/pigeon_pea_ta.pdf",
+      "fileSize": 1640930,
+      "pages": 9,
+      "sha256": "41852c92e9581ad1b028a42f2e92e18d081c3dfb19056f2bfc423ac0786982db",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": true,
+  "references": [
+    {
+      "source": "ICAR - IIPR (Kanpur)",
+      "title": "Pigeon Pea Production Technology",
+      "url": "https://iipr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Pigeon Pea Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

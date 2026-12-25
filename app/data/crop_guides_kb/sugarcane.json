@@ -1,0 +1,1234 @@
+{
+  "crop_id": "sugarcane",
+  "name_en": "Sugarcane",
+  "name_ta": "கரும்பு",
+  "scientific_name": "Saccharum officinarum",
+  "botanical_family": "Poaceae",
+  "category": {
+    "en": "Commercial Crops",
+    "ta": "வணிகப் பயிர்கள்"
+  },
+  "regional_names": {
+    "en": "Karumbu (Tamil), Ganna (Hindi), Cheruku (Telugu), Kabbu (Kannada)",
+    "ta": "Karumbu (Tamil), Ganna (Hindi), Cheruku (Telugu), Kabbu (Kannada)"
+  },
+  "aliases": [
+    "sugarcane",
+    "karumbu",
+    "ganna",
+    "கரும்பு"
+  ],
+  "tanglish_aliases": [
+    "karumbu",
+    "sugarcane",
+    "ganna"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Planting setts/seedlings in the main field.",
+    "ta": "நாள் 1 என்பது பிரதான வயலில் கரணை / நாற்று நடவு செய்யும் நாளைக் குறிக்கும்."
+  },
+  "introduction": {
+    "en": "Sugarcane is India's premier sugar and bio-energy cash crop.\n- Major States: UP, Maharashtra, Karnataka, Tamil Nadu, Gujarat.\n- Major TN Districts: Villupuram, Kallakurichi, Cuddalore, Erode, Thanjavur, Tiruvannamalai.\n- Duration: 10–12 months (Eksali/Plant crop) + Ratoon.",
+    "ta": "கரும்பு (Saccharum officinarum) சர்க்கரை மற்றும் எத்தனால் உற்பத்திக்கான முக்கிய வணிகப் பயிராகும்.\n- தமிழ்நாட்டின் முக்கிய மாவட்டங்கள்: விழுப்புரம், கள்ளக்குறிச்சி, கடலூர், ஈரோடு, தஞ்சாவூர்.\n- பயிர் காலம்: 10–12 மாதங்கள் + மறுதாம்பு."
+  },
+  "climate": {
+    "en": "- Warm humid growth (28–35°C); cool dry ripening (15–22°C) boosts sucrose.\n- Rainfall/Water: 1,500–2,500 mm/year.",
+    "ta": "- வெப்ப ஈரப்பத வளர்ச்சி (28–35°C); குளிர்ந்த முதிர்ச்சி (15–22°C) சர்க்கரைச் சத்தை அதிகரிக்கும்."
+  },
+  "soil": {
+    "en": "- Deep, well-drained loam and clay loam; pH 6.5–7.5; avoid waterlogging.",
+    "ta": "- ஆழமான நல்ல வடிகால் இருமண் நிலம்; pH 6.5–7.5."
+  },
+  "varieties": [
+    {
+      "name": "CO 86032 (Nayana)",
+      "type": {
+        "en": "Mid-Late",
+        "ta": "மத்திய-பின்பருவம்"
+      },
+      "duration_days": "330–360d",
+      "regions": {
+        "en": "Tamil Nadu & Peninsular India",
+        "ta": "தமிழ்நாடு & தென்னிந்தியா"
+      },
+      "season": {
+        "en": "Early/Main/Special",
+        "ta": "முன்/மத்திய/சிறப்புப் பட்டம்"
+      },
+      "yield_potential": {
+        "en": "120–140 t/ha",
+        "ta": "120–140 டன்/எக்"
+      },
+      "features": {
+        "en": "High sucrose, good ratoonability, red rot moderately resistant.",
+        "ta": "அதிக சர்க்கரை, சிறந்த மறுதாம்பு."
+      }
+    },
+    {
+      "name": "CO 0238 (Karan 4)",
+      "type": {
+        "en": "Early",
+        "ta": "முன்பருவம்"
+      },
+      "duration_days": "300–330d",
+      "regions": {
+        "en": "Sub-tropical North India",
+        "ta": "வட இந்தியா"
+      },
+      "season": {
+        "en": "Spring / Autumn",
+        "ta": "வசந்த/இலையுதிர்"
+      },
+      "yield_potential": {
+        "en": "90–110 t/ha",
+        "ta": "90–110 டன்/எக்"
+      },
+      "features": {
+        "en": "High sugar recovery (manage red rot via clean seed).",
+        "ta": "அதிக சர்க்கரைத் திறன்."
+      }
+    },
+    {
+      "name": "CO 11015 (Atulya)",
+      "type": {
+        "en": "Early High Sugar",
+        "ta": "முன்பருவ அதிக சர்க்கரை"
+      },
+      "duration_days": "270–300d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "All seasons",
+        "ta": "அனைத்துப் பட்டம்"
+      },
+      "yield_potential": {
+        "en": "125–135 t/ha",
+        "ta": "125–135 டன்/எக்"
+      },
+      "features": {
+        "en": "Fast growing, red rot tolerant.",
+        "ta": "விரைவான வளர்ச்சி & செவ்வழுகல் தாங்கும்."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "Tamil Nadu: Early (Dec–Jan), Mid (Feb–Mar), Late (Apr–May), Special (Jun–Jul).",
+    "ta": "தமிழ்நாடு: முன்பட்டம் (டிச–ஜன), மத்தியப் பட்டம் (பிப்–மார்), பின்பட்டம் (ஏப்–மே), சிறப்புப் பட்டம் (ஜூன்–ஜூலை)."
+  },
+  "land_preparation": {
+    "en": "1. Deep sub-soiling + 2–3 ploughings + 25 t/ha FYM/pressmud.\n2. Form deep ridges & furrows at 90–150 cm spacing (wide row for SSI/drip).",
+    "ta": "1. ஆழ உழவு + 25 டன்/எக் தொழுஉரம்/ஆலைக் கழிவு.\n2. 90–150 செ.மீ இடைவெளியில் ஆழமான பார்கள் அமைக்கவும்."
+  },
+  "seed_selection": {
+    "en": "- Seed Rate: 75,000 two-budded setts/ha (conventional) OR 12,500–15,000 single-budded SSI seedlings/ha.\n- Treat setts with Carbendazim (0.1%) or aerated steam/hot water (50°C for 2 hrs) against Red Rot & Grassy Shoot.",
+    "ta": "- விதை அளவு: 75,000 இருபருக் கரணைகள்/எக் (அ) SSI முறைக்கு 12,500–15,000 ஒருபரு நாற்றுகள்/எக்.\n- செவ்வழுகல் தடுக்க கரணை நேர்த்தி கட்டாயம்."
+  },
+  "nursery_management": {
+    "en": "For SSI (Sustainable Sugarcane Initiative): raise single-bud chips in pro-trays with coco-peat inside shade net for 25–30 days before transplanting.",
+    "ta": "SSI முறையில் ஒருபரு விதைகளைக் குழித்தட்டில் வளர்த்து 25–30 நாளில் நடவு செய்யலாம்."
+  },
+  "sowing_transplanting": {
+    "en": "Plant setts end-to-end in moist furrows at 90–120 cm row spacing (150×60 cm for SSI drip).",
+    "ta": "90–120 செ.மீ பார்களில் கரணைகளை வரிசையாக நடவும் (SSI: 150×60 செ.மீ)."
+  },
+  "calendar": [
+    {
+      "day_range": "Day 1 – 35 DAP",
+      "stage": {
+        "en": "Germination & Establishment",
+        "ta": "முளைப்புப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Shoots emerging",
+        "ta": "முளைப்புத் தோன்றுதல்"
+      },
+      "activities": {
+        "en": "Plant treated setts/SSI seedlings; gap fill at 25–30 DAP.",
+        "ta": "நேர்த்தி செய்த கரணை நடவு; 25–30 நாளில் இடைநடவு."
+      },
+      "irrigation": {
+        "en": "Light irrigation every 5–7 days",
+        "ta": "5–7 நாட்களுக்கு ஒருமுறை லேசான பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal P (62.5 kg/ha) + FYM",
+        "ta": "அடியுரம் P + தொழுஉரம்"
+      },
+      "weed_mgmt": {
+        "en": "Pre-em herbicide or hand weeding at 25 DAP",
+        "ta": "25ம் நாளில் களை"
+      },
+      "pest_monitoring": {
+        "en": "Watch Early Shoot Borer & termites",
+        "ta": "இளங்குருத்துப் புழு & கறையான்"
+      },
+      "disease_monitoring": {
+        "en": "Rogue smut/grassy shoot clumps",
+        "ta": "கரிப்பூட்டை தூர்களை நீக்கவும்"
+      },
+      "precautions": {
+        "en": "Avoid deep soil cover >5 cm over setts",
+        "ta": "5 செ.மீ-க்கு மேல் மண் மூட வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Uniform sprouting",
+        "ta": "சீரான முளைப்பு"
+      }
+    },
+    {
+      "day_range": "Days 36 – 100 DAP",
+      "stage": {
+        "en": "Tillering & Early Growth",
+        "ta": "தூர் கட்டும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Profuse tillering",
+        "ta": "அதிக தூர்கள்"
+      },
+      "activities": {
+        "en": "1st & 2nd top-dress N+K; partial earthing-up at 45 & 90 DAP.",
+        "ta": "45 & 90ம் நாளில் மேலுரம் & மண் அணைத்தல்."
+      },
+      "irrigation": {
+        "en": "CRITICAL: Regular irrigation every 7–10 days / drip",
+        "ta": "சீரான பாசனம் / சொட்டுநீர்"
+      },
+      "nutrient_mgmt": {
+        "en": "Split N & K at 30, 60, 90 DAP",
+        "ta": "30, 60, 90ம் நாளில் N & K"
+      },
+      "weed_mgmt": {
+        "en": "Trash mulching between rows suppresses weeds",
+        "ta": "சோகை மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Release Trichogramma chilonis; pheromone traps for ESB",
+        "ta": "டிரைக்கோகிரம்மா & இனக்கவர்ச்சிப் பொறி"
+      },
+      "disease_monitoring": {
+        "en": "Watch Red Rot & Wilt",
+        "ta": "செவ்வழுகல் கண்காணிப்பு"
+      },
+      "precautions": {
+        "en": "Earthing-up suppresses excess late tillers",
+        "ta": "மண் அணைத்தல் தேவையற்ற தூர்களைக் கட்டுப்படுத்தும்"
+      },
+      "expected_outcome": {
+        "en": "Healthy millable canes forming",
+        "ta": "வலுவான கரும்புகள்"
+      }
+    },
+    {
+      "day_range": "Days 101 – 210 DAP",
+      "stage": {
+        "en": "Grand Growth Stage",
+        "ta": "விரைவு வளர்ச்சிப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Rapid internode elongation",
+        "ta": "கணுக்கள் நீண்டு வளர்தல்"
+      },
+      "activities": {
+        "en": "Full earthing-up (120 DAP), detrashing dry lower leaves (150 & 210 DAP), propping.",
+        "ta": "120ம் நாளில் முழு மண் அணைப்பு, 150 & 210 நாளில் சோகை உரித்தல் & விட்டம் கட்டுதல்."
+      },
+      "irrigation": {
+        "en": "Peak water demand; maintain moist root zone",
+        "ta": "அதிக நீர் தேவைப் பருவம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Complete final N+K by 90–120 DAP",
+        "ta": "120 நாளுக்குள் உரம் முடித்தல்"
+      },
+      "weed_mgmt": {
+        "en": "Canopy closes; trash mulch",
+        "ta": "சோகை மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Watch Internode Borer & Woolly Aphid",
+        "ta": "கணுப்புழு & பஞ்சு அசுவினி"
+      },
+      "disease_monitoring": {
+        "en": "Watch Red Rot during monsoon",
+        "ta": "மழையில் செவ்வழுகல் கண்காணிப்பு"
+      },
+      "precautions": {
+        "en": "Never apply N after 120 DAP or sugar drops",
+        "ta": "120 நாளுக்குப் பின் யூரியா போடாதீர்கள்"
+      },
+      "expected_outcome": {
+        "en": "Tall, erect, thick canes",
+        "ta": "உயரமான நிமிர்ந்த கரும்புகள்"
+      }
+    },
+    {
+      "day_range": "Days 211 – 300 DAP",
+      "stage": {
+        "en": "Propping & Sucrose Accumulation",
+        "ta": "சோகை உரித்தல் & சர்க்கரை சேர்ப்பு"
+      },
+      "expected_condition": {
+        "en": "Canes sweetening",
+        "ta": "கரும்பில் இனிப்பு சேருதல்"
+      },
+      "activities": {
+        "en": "Tie canes (propping) to prevent lodging; detrash.",
+        "ta": "கரும்பு சாயாமல் விட்டம் கட்டுதல்."
+      },
+      "irrigation": {
+        "en": "Widen interval to 12–15 days",
+        "ta": "12–15 நாளுக்கு ஒருமுறை பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None (only K foliar if stressed)",
+        "ta": "உரமிட வேண்டாம்"
+      },
+      "weed_mgmt": {
+        "en": "Clean bunds",
+        "ta": "வரப்புச் சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Rodent control",
+        "ta": "எலி கட்டுப்பாடு"
+      },
+      "disease_monitoring": {
+        "en": "Rogue red rot",
+        "ta": "நோயுற்ற கரும்பு நீக்கம்"
+      },
+      "precautions": {
+        "en": "Avoid lodging",
+        "ta": "பயிர் சாயாமல் காத்தல்"
+      },
+      "expected_outcome": {
+        "en": "High Brix % canes",
+        "ta": "அதிக பிரிக்ஸ் (சர்க்கரை) கரும்பு"
+      }
+    },
+    {
+      "day_range": "Days 301 – 360 DAP",
+      "stage": {
+        "en": "Maturity & Harvest",
+        "ta": "முதிர்ச்சி & அறுவடை"
+      },
+      "expected_condition": {
+        "en": "Hand refractometer Brix >=18–20%",
+        "ta": "பிரிக்ஸ் >=18–20%"
+      },
+      "activities": {
+        "en": "Withhold water 15–20d before harvest; cut flush at ground level.",
+        "ta": "15–20 நாள் முன் நீர் நிறுத்தி நிலமட்டத்திற்கு வெட்டுதல்."
+      },
+      "irrigation": {
+        "en": "Stop irrigation 15–20d prior",
+        "ta": "15–20 நாள் முன் நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "pest_monitoring": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "disease_monitoring": {
+        "en": "Send to mill within 24 hrs",
+        "ta": "24 மணிக்குள் ஆலைக்கு அனுப்புதல்"
+      },
+      "precautions": {
+        "en": "Flush cut aids ratoon sprouting",
+        "ta": "தரையோடு வெட்டினால் மறுதாம்பு நன்கு முளைக்கும்"
+      },
+      "expected_outcome": {
+        "en": "110–140 t/ha millable cane",
+        "ta": "110–140 டன்/எக் மகசூல்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest (Ratoon)",
+      "stage": {
+        "en": "Ratoon Management",
+        "ta": "மறுதாம்பு பராமரிப்பு"
+      },
+      "expected_condition": {
+        "en": "Stubble shaving & trash mulch",
+        "ta": "தூர் சீவுதல் & சோகை மூடாக்கு"
+      },
+      "activities": {
+        "en": "Shave stubbles, shred trash in alternate furrows, irrigate & fertilize.",
+        "ta": "தூர் சீவி சோகை மூடாக்கு இட்டு உரம் & நீர்."
+      },
+      "irrigation": {
+        "en": "Irrigate immediately after stubble shaving",
+        "ta": "தூர் சீவியவுடன் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "25% extra basal N for ratoon",
+        "ta": "மறுதாம்புக்கு 25% கூடுதல் தழைச்சத்து"
+      },
+      "weed_mgmt": {
+        "en": "Trash mulch",
+        "ta": "சோகை மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Watch ESB",
+        "ta": "குருத்துப் புழு"
+      },
+      "disease_monitoring": {
+        "en": "Avoid ratoon if red rot >10%",
+        "ta": "செவ்வழுகல் அதிகம் எனில் மறுதாம்பு வேண்டாம்"
+      },
+      "precautions": {
+        "en": "Do not burn trash!",
+        "ta": "கரும்பு சோகையை எரிக்காதீர்கள்!"
+      },
+      "expected_outcome": {
+        "en": "Healthy ratoon crop",
+        "ta": "சிறந்த மறுதாம்பு பயிர்"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Critical at germination, tillering, and grand growth; drip fertigation saves 40–50% water. Stop 15–20 days before harvest.",
+    "ta": "முளைப்பு, தூர் மற்றும் விரைவு வளர்ச்சிப் பருவத்தில் நீர் அவசியம்; சொட்டுநீர் 40–50% நீரை மிச்சப்படுத்தும்."
+  },
+  "fertilizer_notes": {
+    "en": "TNAU dose: 275:62.5:112.5 kg N:P2O5:K2O/ha (split N & K at 30, 60, 90 DAP; basal P).",
+    "ta": "TNAU பரிந்துரை: 275:62.5:112.5 கிலோ/எக்டர் (30, 60, 90ம் நாளில் N & K பிரித்து இடவும்)."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Basal",
+        "ta": "அடியுரம்"
+      },
+      "nutrient": {
+        "en": "100% P2O5 + FYM",
+        "ta": "100% P + தொழுஉரம்"
+      },
+      "quantity": {
+        "en": "62.5 kg P2O5/ha + 25 t/ha FYM",
+        "ta": "62.5 கிலோ P/எக் + 25 டன் தொழுஉரம்"
+      },
+      "method": {
+        "en": "Furrow placement",
+        "ta": "பார்களில் இடுதல்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "30, 60 & 90 DAP",
+        "ta": "30, 60 & 90ம் நாள்"
+      },
+      "nutrient": {
+        "en": "N + K2O in 3 equal splits",
+        "ta": "N + K2O 3 பிரிவுகள்"
+      },
+      "quantity": {
+        "en": "91.7 kg N + 37.5 kg K2O/ha each time",
+        "ta": "ஒவ்வொரு முறையும் 91.7 கி N + 37.5 கி K/எக்"
+      },
+      "method": {
+        "en": "Band placement + earthing up",
+        "ta": "மண் அணைத்தல்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Trash mulching in alternate furrows + hand weeding at 30 & 60 DAP.",
+    "ta": "இடைவரிசையில் சோகை மூடாக்கு + 30 & 60ம் நாளில் களை எடுத்தல்."
+  },
+  "pests": [
+    {
+      "name_en": "Early Shoot Borer",
+      "name_ta": "இளங்குருத்துப் புழு",
+      "scientific_name": "Chilo infuscatellus",
+      "affected_parts": {
+        "en": "Young shoot",
+        "ta": "இளம் குருத்து"
+      },
+      "symptoms": {
+        "en": "Dead heart with foul odor.",
+        "ta": "நடுக்குருத்து அழுகி துர்நாற்றம்."
+      },
+      "favourable_conditions": {
+        "en": "Hot dry summer",
+        "ta": "கோடை வறட்சி"
+      },
+      "risk_stage": {
+        "en": "15–60 DAP",
+        "ta": "15–60 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Trash mulch, light earthing up at 45 DAP.",
+        "ta": "சோகை மூடாக்கு, மண் அணைத்தல்."
+      },
+      "management": {
+        "en": "Granulosis virus / pheromone traps.",
+        "ta": "கிரானுலோசிஸ் வைரஸ் / பொறி."
+      }
+    },
+    {
+      "name_en": "Internode Borer",
+      "name_ta": "கணு துளைப்பான்",
+      "scientific_name": "Chilo sacchariphagus indicus",
+      "affected_parts": {
+        "en": "Internodes",
+        "ta": "கணுக்கள்"
+      },
+      "symptoms": {
+        "en": "Boreholes with frass, constricted internodes.",
+        "ta": "கணுக்களில் துளை & சாறு இழப்பு."
+      },
+      "favourable_conditions": {
+        "en": "Humid grand growth",
+        "ta": "வளர்ச்சிப் பருவ ஈரப்பதம்"
+      },
+      "risk_stage": {
+        "en": "120–270 DAP",
+        "ta": "120–270 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Detrashing at 150 & 210 DAP.",
+        "ta": "சோகை உரித்தல்."
+      },
+      "management": {
+        "en": "Release Trichogramma chilonis 6 times.",
+        "ta": "டிரைக்கோகிரம்மா 6 முறை வெளியீடு."
+      }
+    },
+    {
+      "name_en": "Sugarcane Woolly Aphid",
+      "name_ta": "பஞ்சு அசுவினி",
+      "scientific_name": "Ceratovacuna lanigera",
+      "affected_parts": {
+        "en": "Leaf underside",
+        "ta": "இலை அடிப்பகுதி"
+      },
+      "symptoms": {
+        "en": "White woolly colonies & sooty mold.",
+        "ta": "வெள்ளைப் பஞ்சு போன்ற பூச்சி."
+      },
+      "favourable_conditions": {
+        "en": "Cloudy humid weather",
+        "ta": "மேகமூட்டம்"
+      },
+      "risk_stage": {
+        "en": "150–270 DAP",
+        "ta": "150–270 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Conserve Dipha aphidivora & Micromus predators.",
+        "ta": "இயற்கை எதிரிகளைப் பாதுகாத்தல்."
+      },
+      "management": {
+        "en": "Detrash & avoid excess N.",
+        "ta": "சோகை உரித்தல் & யூரியா குறைப்பு."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Red Rot",
+      "name_ta": "செவ்வழுகல் நோய்",
+      "causal_organism": "Colletotrichum falcatum",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Drying 3rd/4th leaf; split cane shows red tissue with white cross-bands & alcoholic smell.",
+        "ta": "தண்டைப் பிளந்தால் வெள்ளைப் பட்டைகளுடன் சிவப்பு அழுகல் & சாராய வாடை."
+      },
+      "favourable_conditions": {
+        "en": "Waterlogging & infected setts",
+        "ta": "நீர் தேக்கம் & நோயுற்ற கரணை"
+      },
+      "prevention": {
+        "en": "Disease-free nursery, sett treatment, resistant varieties.",
+        "ta": "சுத்தமான கரணை, நேர்த்தி, எதிர்ப்பு ரகம்."
+      },
+      "management": {
+        "en": "Uproot & burn clumps; do NOT ratoon infected field.",
+        "ta": "நோயுற்ற கரும்பை எரிக்கவும்; மறுதாம்பு விட வேண்டாம்."
+      }
+    },
+    {
+      "name_en": "Smut",
+      "name_ta": "கரிப்பூட்டை",
+      "causal_organism": "Sporisorium scitamineum",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Long black whip-like structure from shoot tip.",
+        "ta": "நுனியிலிருந்து கருப்புச் சாட்டை போன்ற அமைப்பு."
+      },
+      "favourable_conditions": {
+        "en": "Dry weather & ratoon",
+        "ta": "வறட்சி & மறுதாம்பு"
+      },
+      "prevention": {
+        "en": "Hot water sett treatment.",
+        "ta": "வெந்நீர் கரணை நேர்த்தி."
+      },
+      "management": {
+        "en": "Cover whip in bag & rogue.",
+        "ta": "பையில் மூடி அகற்றவும்."
+      }
+    },
+    {
+      "name_en": "Grassy Shoot Disease",
+      "name_ta": "புல் தூர் நோய்",
+      "causal_organism": "Phytoplasma",
+      "disease_type": {
+        "en": "Phytoplasma",
+        "ta": "பைட்டோபிளாஸ்மா"
+      },
+      "symptoms": {
+        "en": "Profuse pale yellow grass-like tillers.",
+        "ta": "புல் போன்ற வெளிறிய மெல்லிய தூர்கள்."
+      },
+      "favourable_conditions": {
+        "en": "Infected seed & aphids",
+        "ta": "நோயுற்ற கரணை"
+      },
+      "prevention": {
+        "en": "Aerated steam/hot water treatment.",
+        "ta": "வெந்நீர் நேர்த்தி."
+      },
+      "management": {
+        "en": "Rogue infected clumps.",
+        "ta": "தூர்களை அகற்றவும்."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Sugarcane.",
+        "ta": "கரும்பு பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Propping (tying canes) at 210–240 DAP prevents cyclone/wind lodging.",
+    "ta": "210–240 நாளில் விட்டம் கட்டுவது புயல் காற்றில் சாயாமல் காக்கும்."
+  },
+  "organic_cultivation": {
+    "en": "25 t/ha FYM/pressmud + biofertilizers + trash mulching + Trichogramma cards.",
+    "ta": "25 டன் தொழுஉரம்/ஆலைக் கழிவு + சோகை மூடாக்கு + டிரைக்கோகிரம்மா."
+  },
+  "intercultural_operations": {
+    "en": "Earthing up (45, 90, 120 DAP), Detrashing (150, 210 DAP), Propping (210–240 DAP).",
+    "ta": "மண் அணைத்தல், சோகை உரித்தல், விட்டம் கட்டுதல்."
+  },
+  "harvesting": {
+    "en": "Harvest at 11–12 months when Brix >=18–20%; cut flush at ground level and mill within 24 hrs.",
+    "ta": "11–12 மாதத்தில் பிரிக்ஸ் >=18–20% ஆகும்போது அறுவடை செய்து 24 மணிக்குள் ஆலைக்கு அனுப்பவும்."
+  },
+  "post_harvest": {
+    "en": "Do not store cut cane; crush within 24 hrs to prevent sucrose inversion loss.",
+    "ta": "வெட்டிய கரும்பை 24 மணிக்குள் அரைக்க வேண்டும்; இல்லையெனில் எடை & சர்க்கரை குறையும்."
+  },
+  "yield_economics": {
+    "en": "110–140 t/ha (44–56 t/acre). Revenue = Cane Weight (t) × FRP/SAP Price.",
+    "ta": "எதிர்பார்க்கப்படும் மகசூல்: 110–140 டன்/எக்டர் (44–56 டன்/ஏக்கர்). நிகர லாபம் = மொத்த வருமானம் − சாகுபடி செலவு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Burning sugarcane trash",
+        "ta": "கரும்பு சோகையை எரித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Quick field clearing",
+        "ta": "விரைவாகச் சுத்தம் செய்ய"
+      },
+      "crop_impact": {
+        "en": "Destroys organic matter & soil microbes",
+        "ta": "மண் வளம் & நுண்ணுயிர் அழிதல்"
+      },
+      "prevention": {
+        "en": "Shred & mulch trash",
+        "ta": "சோகை மூடாக்கு"
+      },
+      "correct_practice": {
+        "en": "Use trash as mulch in ratoon",
+        "ta": "மறுதாம்பில் சோகை மூடாக்கு இடுதல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Applying Nitrogen after 120 DAP",
+        "ta": "120 நாளுக்குப் பின் யூரியா போடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Wanting heavier cane",
+        "ta": "எடை கூட்ட நினைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Drops sucrose % & delays maturity",
+        "ta": "சர்க்கரை சத்து குறையும்"
+      },
+      "prevention": {
+        "en": "Finish N by 90–120 DAP",
+        "ta": "120 நாளுக்குள் உரம் முடித்தல்"
+      },
+      "correct_practice": {
+        "en": "Complete N splits by 90 DAP",
+        "ta": "90 நாளில் மேலுரம் முடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Sugarcane?",
+        "ta": "கரும்பு விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Dec–Jan (Early), Feb–Mar (Mid), Apr–May (Late) in TN.",
+        "ta": "டிச–ஜன, பிப்–மார், ஏப்–மே."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Sugarcane seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு கரும்பு விதை தேவை?"
+      },
+      "answer": {
+        "en": "75,000 two-bud setts/ha (or 12,500–15,000 SSI seedlings/ha).",
+        "ta": "75,000 இருபருக் கரணை/எக் (SSI: 12,500–15,000 நாற்று/எக்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Sugarcane?",
+        "ta": "கரும்பு பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Every 7–10 days in growth; drip saves 45% water; stop 15–20d before harvest.",
+        "ta": "7–10 நாளில் பாசனம்; அறுவடைக்கு 15–20 நாள் முன் நிறுத்தம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Sugarcane?",
+        "ta": "கரும்பு பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "Basal P + split N & K at 30, 60, 90 DAP.",
+        "ta": "அடியுரம் P + 30, 60, 90ம் நாளில் N & K."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Sugarcane?",
+        "ta": "கரும்பு பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Sugarcane leaves turning yellow?",
+        "ta": "கரும்பு இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Sugarcane?",
+        "ta": "கரும்பு பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Trash mulch, detrashing, Trichogramma cards, and clean seed.",
+        "ta": "சோகை மூடாக்கு, சோகை உரித்தல் & டிரைக்கோகிரம்மா."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Sugarcane?",
+        "ta": "கரும்பு அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "At 10–12 months when Brix is 18–20%.",
+        "ta": "10–12 மாதத்தில் பிரிக்ஸ் 18–20% ஆகும்போது."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Sugarcane be stored?",
+        "ta": "அறுவடை செய்த கரும்பு தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Mill within 24 hours of harvest; do not store cut cane.",
+        "ta": "வெட்டிய 24 மணிக்குள் ஆலைக்கு அனுப்ப வேண்டும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Sugarcane?",
+        "ta": "கரும்பு பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "110–140 t/ha (44–56 t/acre).",
+        "ta": "110–140 டன்/எக்டர்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is SSI in sugarcane?",
+        "ta": "கரும்பில் SSI முறை என்றால் என்ன?"
+      },
+      "answer": {
+        "en": "Sustainable Sugarcane Initiative: single-bud pro-tray seedlings at 150×60 cm spacing with drip — saves 80% seed & 40% water.",
+        "ta": "ஒருபரு குழித்தட்டு நாற்று + அகல வரிசை + சொட்டுநீர் — 80% விதை & 40% நீர் சேமிப்பு."
+      }
+    },
+    {
+      "question": {
+        "en": "How to identify Red Rot?",
+        "ta": "செவ்வழுகல் நோயை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Split cane shows red tissue with white cross-bands and alcoholic odor.",
+        "ta": "தண்டைப் பிளந்தால் வெள்ளைப் பட்டையுடன் சிவப்பு அழுகல் & சாராய வாடை."
+      }
+    },
+    {
+      "question": {
+        "en": "Should I burn trash for ratoon?",
+        "ta": "மறுதாம்புக்குச் சோகையை எரிக்கலாமா?"
+      },
+      "answer": {
+        "en": "No! Mulching trash conserves moisture, suppresses weeds, and adds organic carbon.",
+        "ta": "கூடாது! சோகை மூடாக்கு ஈரப்பதம் காத்து களைகளைத் தடுக்கும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why detrash sugarcane?",
+        "ta": "சோகை உரிப்பது ஏன் அவசியம்?"
+      },
+      "answer": {
+        "en": "Detrashing at 150 & 210 DAP reduces internode borer and improves aeration.",
+        "ta": "கணுப்புழு மற்றும் காற்றோட்டத்தைக் கட்டுப்படுத்த 150 & 210 நாளில் சோகை உரிக்க வேண்டும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Can pulses be intercropped?",
+        "ta": "கரும்பில் ஊடுபயிர் இடலாமா?"
+      },
+      "answer": {
+        "en": "Yes, black gram, green gram, or soybean in first 75 days gives bonus income.",
+        "ta": "ஆம், முதல் 75 நாளில் உளுந்து/பாசிப்பயறு இடலாம்."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Sugarcane (Saccharum officinarum)",
+      "ta": "கரும்பு"
+    },
+    "Duration / காலம்": {
+      "en": "10–12 months",
+      "ta": "10–12 மாதங்கள்"
+    },
+    "Seed Rate / விதை": {
+      "en": "75,000 setts/ha | 12,500–15,000 SSI/ha",
+      "ta": "75,000 கரணை/எக் | 12,500–15,000 SSI/எக்"
+    },
+    "Spacing / இடைவெளி": {
+      "en": "90–120 cm (Conv) | 150×60 cm (SSI)",
+      "ta": "90–120 செ.மீ | 150×60 செ.மீ (SSI)"
+    },
+    "Fertilizer / உரம்": {
+      "en": "275:62.5:112.5 kg N:P2O5:K2O/ha",
+      "ta": "275:62.5:112.5 கிலோ/எக்"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "110–140 t/ha",
+      "ta": "110–140 டன்/எக்"
+    }
+  },
+  "checklist": [
+    {
+      "en": "Deep ploughing + 25 t/ha FYM/pressmud",
+      "ta": "ஆழ உழவு + 25 டன் தொழுஉரம்"
+    },
+    {
+      "en": "Disease-free sett selection & treatment",
+      "ta": "நோயற்ற கரணைத் தேர்வு & நேர்த்தி"
+    },
+    {
+      "en": "Split N & K at 30, 60, 90 DAP",
+      "ta": "30, 60, 90 நாளில் N & K"
+    },
+    {
+      "en": "Earthing up at 45, 90, 120 DAP",
+      "ta": "மண் அணைத்தல்"
+    },
+    {
+      "en": "Detrashing at 150 & 210 DAP",
+      "ta": "சோகை உரித்தல்"
+    },
+    {
+      "en": "Propping before monsoon winds",
+      "ta": "விட்டம் கட்டுதல்"
+    },
+    {
+      "en": "Trash mulch for ratoon",
+      "ta": "மறுதாம்பில் சோகை மூடாக்கு"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - Sugarcane Breeding Institute (Coimbatore)",
+      "title": "Sugarcane Varieties & SSI Technology",
+      "url": "https://sugarcane.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Sugarcane Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

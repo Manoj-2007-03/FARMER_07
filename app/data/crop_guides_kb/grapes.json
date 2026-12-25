@@ -1,0 +1,1233 @@
+{
+  "crop_id": "grapes",
+  "name_en": "Grapes",
+  "name_ta": "திராட்சை",
+  "scientific_name": "Vitis vinifera",
+  "botanical_family": "Vitaceae",
+  "category": {
+    "en": "Perennial Fruit / Plantation Crops",
+    "ta": "பல்லாண்டுப் பழம் / தோட்டப் பயிர்கள்"
+  },
+  "regional_names": {
+    "en": "Thiratchai (Tamil), Angoor (Hindi), Draksha (Telugu), Drakshi (Kannada)",
+    "ta": "Thiratchai (Tamil), Angoor (Hindi), Draksha (Telugu), Drakshi (Kannada)"
+  },
+  "aliases": [
+    "grapes",
+    "grape",
+    "angoor",
+    "thiratchai",
+    "dratchai",
+    "திராட்சை"
+  ],
+  "tanglish_aliases": [
+    "thiratchai",
+    "dratchai",
+    "grapes",
+    "angoor"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": true,
+  "day1_definition": {
+    "en": "Year 1 refers to the Year of Planting grafted/certified planting material in the permanent orchard.",
+    "ta": "ஆண்டு 1 என்பது தோட்டத்தில் ஒட்டுக் கன்று / தரமான கன்று நடவு செய்யும் ஆண்டைக் குறிக்கும் (பல்லாண்டுப் பயிர்)."
+  },
+  "introduction": {
+    "en": "Grapes (Vitis vinifera) is a high-value perennial vine crop grown for table fruit, raisins, and wine.\n- Major States: Maharashtra, Karnataka, Tamil Nadu, Mizoram, Punjab.\n- TN: Theni (Cumbum Valley), Dindigul, Coimbatore, Krishnagiri.",
+    "ta": "திராட்சை (Vitis vinifera) அதிக வருமானம் தரும் பல்லாண்டுக் கொடிப் பயிராகும்.\n- தமிழ்நாடு: தேனி (கம்பம் பள்ளத்தாக்கு), திண்டுக்கல், கோவை, கிருஷ்ணகிரி."
+  },
+  "climate": {
+    "en": "- Warm dry climate (15–35°C); rain during flowering/ripening causes downy mildew & berry cracking.",
+    "ta": "- வெப்ப வறட்சிப் பயிர் (15–35°C); பூக்கும்/பழுக்கும் போது மழை வந்தால் நோய் அதிகரிக்கும்."
+  },
+  "soil": {
+    "en": "- Deep, well-drained sandy loam to red loam; pH 6.5–7.5; low salinity.",
+    "ta": "- நல்ல வடிகால் மணல் கலந்த செம்மண்; pH 6.5–7.5."
+  },
+  "varieties": [
+    {
+      "name": "Muscat Hamburg (Panneer Thiratchai)",
+      "type": {
+        "en": "Seeded Table",
+        "ta": "விதை உள்ள பன்னீர்"
+      },
+      "duration_days": "Perennial (120d/cycle)",
+      "regions": {
+        "en": "Tamil Nadu (Theni/Dindigul)",
+        "ta": "தமிழ்நாடு (தேனி)"
+      },
+      "season": {
+        "en": "2 crops/yr in TN",
+        "ta": "ஆண்டுக்கு 2 அறுவடை"
+      },
+      "yield_potential": {
+        "en": "25–30 t/ha/yr",
+        "ta": "25–30 டன்/எக்/ஆண்டு"
+      },
+      "features": {
+        "en": "Musky aroma, deep purple berries.",
+        "ta": "நறுமணமிக்க பன்னீர் திராட்சை."
+      }
+    },
+    {
+      "name": "Thompson Seedless",
+      "type": {
+        "en": "Seedless Table/Raisin",
+        "ta": "விதையற்ற ரகம்"
+      },
+      "duration_days": "Perennial",
+      "regions": {
+        "en": "MH, KA, TN",
+        "ta": "மகாராஷ்டிரா, கர்நாடகா, தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Apr & Oct pruning",
+        "ta": "ஏப் & அக் கவாத்து"
+      },
+      "yield_potential": {
+        "en": "25–35 t/ha/yr",
+        "ta": "25–35 டன்/எக்/ஆண்டு"
+      },
+      "features": {
+        "en": "Export table & raisin standard.",
+        "ta": "ஏற்றுமதி & உலர் திராட்சை."
+      }
+    },
+    {
+      "name": "Sharad Seedless",
+      "type": {
+        "en": "Black Seedless",
+        "ta": "கருப்பு விதையற்றது"
+      },
+      "duration_days": "Perennial",
+      "regions": {
+        "en": "MH, KA, TN",
+        "ta": "மகாராஷ்டிரா, கர்நாடகா"
+      },
+      "season": {
+        "en": "Oct pruning",
+        "ta": "அக் கவாத்து"
+      },
+      "yield_potential": {
+        "en": "25–30 t/ha/yr",
+        "ta": "25–30 டன்/எக்/ஆண்டு"
+      },
+      "features": {
+        "en": "Crisp black seedless berries.",
+        "ta": "கருப்பு விதையற்ற பழம்."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "Planting: Jan–Feb or Jun–Jul; TN gets 2 harvests/year via staggered pruning.",
+    "ta": "நடவு: ஜன–பிப் அல்லது ஜூன்–ஜூலை; தமிழ்நாட்டில் ஆண்டுக்கு 2 அறுவடை."
+  },
+  "land_preparation": {
+    "en": "Erect Pandal (bower) or Y-trellis system; dig 60×60×60 cm trenches/pits with 25 kg FYM + neem cake.",
+    "ta": "பந்தல் (Pandal) அல்லது Y-வடிவக் கம்பி அமைப்பு; 60×60×60 செ.மீ குழியில் தொழுஉரம்."
+  },
+  "seed_selection": {
+    "en": "1-year-old rooted hardwood cuttings (or Dogridge salt/nematode-tolerant rootstock) from certified nurseries.",
+    "ta": "1 வயது வேர் பிடித்த கன்றுகள் (அ) டாக்ரிட்ஜ் வேர்க்கால் ஒட்டுக் கன்றுகள்."
+  },
+  "nursery_management": {
+    "en": "Nursery-raised rooted cuttings for 3–4 months before field planting.",
+    "ta": "நாற்றங்காலில் 3–4 மாதம் வேர் பிடிக்க வைத்து நடவு."
+  },
+  "sowing_transplanting": {
+    "en": "Plant at 3.0×1.8 m (Pandal) or 3.0×1.5 m (Y-trellis); train single stem straight up to pandal wire.",
+    "ta": "3.0×1.8 மீ இடைவெளியில் நட்டு ஒற்றைக் கொடியாகப் பந்தலுக்கு ஏற்றவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Year 1 (Establishment)",
+      "stage": {
+        "en": "Trellis Training",
+        "ta": "பந்தல் ஏற்றுதல்"
+      },
+      "expected_condition": {
+        "en": "Single trunk reaching pandal",
+        "ta": "பந்தலை அடையும் கொடி"
+      },
+      "activities": {
+        "en": "Train single stem to wire, pinch tip to form 2 primary arms & secondary arms.",
+        "ta": "ஒற்றைத் தண்டைப் பந்தலுக்கு ஏற்றிப் பக்கக் கிளைகள் அமைத்தல்."
+      },
+      "irrigation": {
+        "en": "Drip 10–15 L/vine/day",
+        "ta": "சொட்டுநீர் 10–15 லி/கொடி"
+      },
+      "nutrient_mgmt": {
+        "en": "Balanced NPK + FYM",
+        "ta": "தொழுஉரம் + NPK"
+      },
+      "weed_mgmt": {
+        "en": "Basin mulch",
+        "ta": "மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Watch flea beetle & thrips",
+        "ta": "தெள்ளு வண்டு & இலைப்பேன்"
+      },
+      "disease_monitoring": {
+        "en": "Watch downy/powdery mildew",
+        "ta": "அடி/சாம்பல் நோய்"
+      },
+      "precautions": {
+        "en": "Pinch tendrils on main trunk",
+        "ta": "தண்டில் பற்றுக்கம்பி நீக்கம்"
+      },
+      "expected_outcome": {
+        "en": "Full pandal framework",
+        "ta": "சீரான பந்தல் கட்டமைப்பு"
+      }
+    },
+    {
+      "day_range": "Year 2+ (0 – 15 Days after Pruning)",
+      "stage": {
+        "en": "Pruning & Bud Break",
+        "ta": "கவாத்து & துளிர்"
+      },
+      "expected_condition": {
+        "en": "Swelling buds",
+        "ta": "மொட்டுகள் வெடித்தல்"
+      },
+      "activities": {
+        "en": "Prune canes (foundation/fruit pruning), paste cut ends with Bordeaux/Trichoderma.",
+        "ta": "கவாத்து செய்து வெட்டு நுனியில் போர்டோ பசை தடவுதல்."
+      },
+      "irrigation": {
+        "en": "Heavy irrigation right after pruning, then withhold 5d",
+        "ta": "கவாத்து செய்தவுடன் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "FYM + basal P, K + 1/3 N",
+        "ta": "தொழுஉரம் + P, K + 1/3 N"
+      },
+      "weed_mgmt": {
+        "en": "Plough interspaces",
+        "ta": "இடை உழவு"
+      },
+      "pest_monitoring": {
+        "en": "CRITICAL: Flea Beetle eats swelling buds!",
+        "ta": "தெள்ளு வண்டு மொட்டுகளைத் தின்னும்!"
+      },
+      "disease_monitoring": {
+        "en": "Watch anthracnose",
+        "ta": "ஆந்த்ராக்னோஸ்"
+      },
+      "precautions": {
+        "en": "Follow variety-specific bud count",
+        "ta": "ரகத்திற்கு ஏற்பக் கணு விட்டு வெட்டவும்"
+      },
+      "expected_outcome": {
+        "en": "Uniform bud burst",
+        "ta": "சீரான துளிர்"
+      }
+    },
+    {
+      "day_range": "Days 16 – 45 after Pruning",
+      "stage": {
+        "en": "Shoot Growth & Flowering",
+        "ta": "தளிர் & பூக்கும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Panicles & bloom",
+        "ta": "பூங்கொத்துகள்"
+      },
+      "activities": {
+        "en": "Shoot thinning, GA3 dipping (seedless) per NRCG schedule.",
+        "ta": "கிளைக் கவாத்து & GA3 நேர்த்தி."
+      },
+      "irrigation": {
+        "en": "Drip 20–30 L/vine/day",
+        "ta": "20–30 லி/கொடி/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "N + Boron + Zn foliar",
+        "ta": "N + போரான் + துத்தநாகம்"
+      },
+      "weed_mgmt": {
+        "en": "Clean",
+        "ta": "சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Watch Thrips (causes berry scab!)",
+        "ta": "இலைப்பேன் கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "CRITICAL: Downy Mildew in dew/rain",
+        "ta": "அடிச்சாம்பல் நோய்"
+      },
+      "precautions": {
+        "en": "Avoid spray during peak bloom",
+        "ta": "பூக்கும்போது தெளிக்க வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Healthy cluster set",
+        "ta": "நல்ல குலைப் பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Days 46 – 90 after Pruning",
+      "stage": {
+        "en": "Berry Set & Sizing",
+        "ta": "பிஞ்சு & காய் பெருத்தல்"
+      },
+      "expected_condition": {
+        "en": "Green berries expanding",
+        "ta": "பச்சைக் காய்கள் பெருத்தல்"
+      },
+      "activities": {
+        "en": "Berry thinning, cluster positioning, Magnesium/Potash fertigation.",
+        "ta": "காய் கலைத்தல், மெக்னீசியம்/பொட்டாஷ் உரம்."
+      },
+      "irrigation": {
+        "en": "Peak water 30–45 L/vine/day",
+        "ta": "30–45 லி/கொடி/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "High Potash + Mg + Ca",
+        "ta": "அதிக பொட்டாஷ் + Mg + Ca"
+      },
+      "weed_mgmt": {
+        "en": "Mulch",
+        "ta": "மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Watch Mealybug in clusters!",
+        "ta": "குலையில் மாவுப்பூச்சி!"
+      },
+      "disease_monitoring": {
+        "en": "Watch Powdery Mildew",
+        "ta": "சாம்பல் நோய்"
+      },
+      "precautions": {
+        "en": "Strictly observe PHI",
+        "ta": "PHI காத்திருப்பு"
+      },
+      "expected_outcome": {
+        "en": "Uniform plump berries",
+        "ta": "சீரான பெரிய காய்கள்"
+      }
+    },
+    {
+      "day_range": "Days 91 – 125 after Pruning",
+      "stage": {
+        "en": "Veraison, Ripening & Harvest",
+        "ta": "நிறம் மாறுதல் & அறுவடை"
+      },
+      "expected_condition": {
+        "en": "Brix 16–20°; full colour",
+        "ta": "பிரிக்ஸ் 16–20°"
+      },
+      "activities": {
+        "en": "Stop irrigation 7–10d before harvest for sweetness; clip clusters in cool morning.",
+        "ta": "அறுவடைக்கு 7–10 நாள் முன் நீர் நிறுத்தி காலை நேரத்தில் குலை வெட்டுதல்."
+      },
+      "irrigation": {
+        "en": "Stop 7–10d before harvest",
+        "ta": "7–10 நாள் முன் நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "K2SO4 only if needed",
+        "ta": "பொட்டாஷ் மட்டும்"
+      },
+      "weed_mgmt": {
+        "en": "Sanitation",
+        "ta": "சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Bird/bat nets if needed",
+        "ta": "பறவை வலை"
+      },
+      "disease_monitoring": {
+        "en": "Watch berry rot",
+        "ta": "பழ அழுகல்"
+      },
+      "precautions": {
+        "en": "Never wash clusters with water before packing",
+        "ta": "பேக்கிங் முன் கழுவ வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Sweet exportable clusters",
+        "ta": "இனிப்பான குலைகள்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Grading, Pre-cooling & Cold Storage",
+        "ta": "தரம் பிரிப்பு & குளிர்பதனம்"
+      },
+      "expected_condition": {
+        "en": "Clean 2–5 kg CFB boxes",
+        "ta": "அட்டைப் பெட்டியில் குலைகள்"
+      },
+      "activities": {
+        "en": "Trim damaged berries, pack in ventilated CFB boxes with grape guard pad, pre-cool & store at 0–1°C (90–95% RH).",
+        "ta": "சேதமடைந்த காய்களை நீக்கி 0–1°C குளிர்பதனத்தில் சேமிப்பு."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "pest_monitoring": {
+        "en": "Residue compliance check",
+        "ta": "எச்சப் பரிசோதனை"
+      },
+      "disease_monitoring": {
+        "en": "Grape guard pad prevents grey mold",
+        "ta": "பூஞ்சாணம் தடுப்பு"
+      },
+      "precautions": {
+        "en": "Handle without rubbing waxy bloom",
+        "ta": "பழத்தின் மெழுகு பூச்சு கலையாமல் கையாளவும்"
+      },
+      "expected_outcome": {
+        "en": "4–8 weeks cold storage life",
+        "ta": "4–8 வார சேமிப்பு"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Drip irrigation (10–45 L/vine/day); withhold 7–10 days before harvest to raise Brix sweetness and prevent berry cracking.",
+    "ta": "சொட்டுநீர் (10–45 லி/கொடி/நாள்); இனிப்பு (Brix) கூட அறுவடைக்கு 7–10 நாள் முன் நீர் நிறுத்தவும்."
+  },
+  "fertilizer_notes": {
+    "en": "TNAU Muscat: 50 kg FYM + 200:160:600 g N:P2O5:K2O/vine/crop (high Potash for sweetness & colour).",
+    "ta": "TNAU பன்னீர் திராட்சை: 50 கிலோ தொழுஉரம் + 200:160:600 கிராம் N:P2O5:K2O/கொடி/பருவம்."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "At Pruning",
+        "ta": "கவாத்து சமயம்"
+      },
+      "nutrient": {
+        "en": "50 kg FYM + 100% P + 50% N & K",
+        "ta": "தொழுஉரம் + 100% P + 50% N, K"
+      },
+      "quantity": {
+        "en": "100:160:300 g NPK/vine",
+        "ta": "100:160:300 கி NPK/கொடி"
+      },
+      "method": {
+        "en": "Trench around vine",
+        "ta": "கொடியைச் சுற்றி"
+      },
+      "source": "TNAU / ICAR-NRCG"
+    },
+    {
+      "stage": {
+        "en": "45–60 Days post-pruning",
+        "ta": "45–60ம் நாள்"
+      },
+      "nutrient": {
+        "en": "Remaining 50% N & K + MgSO4",
+        "ta": "மீதமுள்ள 50% N, K + MgSO4"
+      },
+      "quantity": {
+        "en": "100:0:300 g NPK/vine",
+        "ta": "100:0:300 கி NPK/கொடி"
+      },
+      "method": {
+        "en": "Drip fertigation / soil",
+        "ta": "சொட்டுநீர் உரம்"
+      },
+      "source": "TNAU / ICAR-NRCG"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Basin mulching & shallow inter-cultivation.",
+    "ta": "மரப் பாத்திகளில் மூடாக்கு இடுதல் மற்றும் மேலோட்ட இடைஉழவு மூலம் களைகளைக் கட்டுப்படுத்தவும்."
+  },
+  "pests": [
+    {
+      "name_en": "Grapevine Flea Beetle",
+      "name_ta": "தெள்ளு வண்டு",
+      "scientific_name": "Scelodonta strigicollis",
+      "affected_parts": {
+        "en": "Swelling buds",
+        "ta": "துளிரும் மொட்டு"
+      },
+      "symptoms": {
+        "en": "Holes in sprouting buds.",
+        "ta": "மொட்டுகளைத் தின்று சேதம்."
+      },
+      "favourable_conditions": {
+        "en": "Right after pruning",
+        "ta": "கவாத்துக்குப் பின்"
+      },
+      "risk_stage": {
+        "en": "0–15 days post-pruning",
+        "ta": "கவாத்து 0–15 நாள்"
+      },
+      "prevention": {
+        "en": "Remove loose bark.",
+        "ta": "தளர்ந்த பட்டை நீக்கம்."
+      },
+      "management": {
+        "en": "Consult NRCG/AO right at bud-break.",
+        "ta": "AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Mealybug",
+      "name_ta": "மாவுப்பூச்சி",
+      "scientific_name": "Maconellicoccus hirsutus",
+      "affected_parts": {
+        "en": "Clusters & stems",
+        "ta": "குலை & தண்டு"
+      },
+      "symptoms": {
+        "en": "White cottony mass & sticky honeydew on bunches.",
+        "ta": "குலைகளில் வெள்ளைப் பஞ்சு."
+      },
+      "favourable_conditions": {
+        "en": "Warm dry weather",
+        "ta": "வறண்ட வெப்பம்"
+      },
+      "risk_stage": {
+        "en": "Berry sizing–ripening",
+        "ta": "காய் வளர்ச்சி"
+      },
+      "prevention": {
+        "en": "Ant control; release Cryptolaemus montrouzieri ladybird beetles!",
+        "ta": "எறும்பு கட்டுப்பாடு; கிரிப்டோலேமஸ் வண்டு வெளியீடு!"
+      },
+      "management": {
+        "en": "Biocontrol + neem oil.",
+        "ta": "உயிரியல் கட்டுப்பாடு."
+      }
+    },
+    {
+      "name_en": "Thrips",
+      "name_ta": "இலைப்பேன்",
+      "scientific_name": "Scirtothrips dorsalis",
+      "affected_parts": {
+        "en": "Shoots & young berries",
+        "ta": "துளிர் & பிஞ்சு"
+      },
+      "symptoms": {
+        "en": "Scabby corky patches on berries.",
+        "ta": "பழத்தில் சொறி."
+      },
+      "favourable_conditions": {
+        "en": "Dry weather",
+        "ta": "வறட்சி"
+      },
+      "risk_stage": {
+        "en": "Flowering–berry set",
+        "ta": "பூ–பிஞ்சு"
+      },
+      "prevention": {
+        "en": "Blue sticky traps.",
+        "ta": "நீல ஒட்டுப்பொறி."
+      },
+      "management": {
+        "en": "Neem / AO advice.",
+        "ta": "AO ஆலோசனை."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Downy Mildew",
+      "name_ta": "அடிச்சாம்பல் நோய்",
+      "causal_organism": "Plasmopara viticola",
+      "disease_type": {
+        "en": "Oomycete",
+        "ta": "பூஞ்சாண வகை"
+      },
+      "symptoms": {
+        "en": "Oily yellow spots on upper leaf & white downy growth below.",
+        "ta": "இலை மேல் எண்ணெய்ப் புள்ளி & அடியில் வெண் பூஞ்சாணம்."
+      },
+      "favourable_conditions": {
+        "en": "Rain/dew (18–25°C, RH >80%)",
+        "ta": "மழை & பனி"
+      },
+      "prevention": {
+        "en": "Canopy aeration & shoot thinning.",
+        "ta": "கவாத்து & காற்றோட்டம்."
+      },
+      "management": {
+        "en": "Immediate AO-guided spray per NRCG calendar.",
+        "ta": "NRCG அட்டவணைப்படி AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Powdery Mildew",
+      "name_ta": "சாம்பல் நோய்",
+      "causal_organism": "Erysiphe necator",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "White powdery patches on leaves & cracking berries.",
+        "ta": "வெள்ளைப் பொடி & காய் வெடிப்பு."
+      },
+      "favourable_conditions": {
+        "en": "Cool dry weather",
+        "ta": "குளிர் வறட்சி"
+      },
+      "prevention": {
+        "en": "Open canopy.",
+        "ta": "காற்றோட்டம்."
+      },
+      "management": {
+        "en": "Wettable sulphur per AO.",
+        "ta": "AO ஆலோசனைப்படி கந்தகம்."
+      }
+    },
+    {
+      "name_en": "Anthracnose",
+      "name_ta": "ஆந்த்ராக்னோஸ்",
+      "causal_organism": "Elsinoe ampelina",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Bird's-eye spots on berries & shoots.",
+        "ta": "பழத்தில் பறவைக் கண் புள்ளி."
+      },
+      "favourable_conditions": {
+        "en": "Rain",
+        "ta": "மழை"
+      },
+      "prevention": {
+        "en": "Bordeaux paste on pruning cuts.",
+        "ta": "போர்டோ பசை."
+      },
+      "management": {
+        "en": "Consult AO.",
+        "ta": "AO ஆலோசனை."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Grapes.",
+        "ta": "திராட்சை பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Rain at ripening causes berry splitting; install plastic rain-shelters if feasible.",
+    "ta": "பழுக்கும்போது மழை வந்தால் பழம் வெடிக்கும்; காற்றோட்ட கவாத்து அவசியம்."
+  },
+  "organic_cultivation": {
+    "en": "50 kg FYM + Trichoderma + Cryptolaemus predator for mealybug + sticky traps.",
+    "ta": "50 கிலோ தொழுஉரம் + டிரைக்கோடெர்மா + மாவுப்பூச்சிக்கு கிரிப்டோலேமஸ் வண்டு."
+  },
+  "intercultural_operations": {
+    "en": "Pruning (foundation & fruit), shoot thinning, berry thinning, pandal training.",
+    "ta": "கவாத்து, கிளை & காய் கலைத்தல், பந்தல் பயிற்சி."
+  },
+  "harvesting": {
+    "en": "Harvest at 16–20° Brix sweetness; clip clusters in morning without disturbing waxy bloom.",
+    "ta": "16–20° பிரிக்ஸ் இனிப்பில் காலை நேரத்தில் குலைகளை வெட்டவும்."
+  },
+  "post_harvest": {
+    "en": "Trim bad berries, pack in 2–5 kg CFB boxes with grape guard, store at 0–1°C.",
+    "ta": "2–5 கிலோ அட்டைப் பெட்டியில் 0–1°C குளிர்பதனத்தில் சேமிக்கவும்."
+  },
+  "yield_economics": {
+    "en": "25–35 t/ha/year. Net Profit = (Yield × Selling Price) − Cultivation Cost.",
+    "ta": "மகசூல்: 25–35 டன்/எக்டர்/ஆண்டு. நிகர லாபம் = வருமானம் − செலவு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Irrigating right up to harvest day",
+        "ta": "அறுவடை நாள் வரை நீர் பாய்ச்சுதல்"
+      },
+      "why_it_happens": {
+        "en": "Wanting heavier berries",
+        "ta": "எடை கூட்ட ஆசை"
+      },
+      "crop_impact": {
+        "en": "Low Brix sweetness & berry cracking",
+        "ta": "இனிப்பு குறைந்து பழம் வெடிக்கும்"
+      },
+      "prevention": {
+        "en": "Stop water 7–10d before harvest",
+        "ta": "7–10 நாள் முன் நிறுத்தம்"
+      },
+      "correct_practice": {
+        "en": "Withhold irrigation 7–10d pre-harvest",
+        "ta": "7–10 நாள் முன் நீர் நிறுத்தம்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Delayed harvesting after full maturity",
+        "ta": "முதிர்ந்த பின் அறுவடையைத் தாமதித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Waiting for labor/harvester",
+        "ta": "ஆள்/இயந்திரம் தாமதம்"
+      },
+      "crop_impact": {
+        "en": "Grain shattering, bird loss & rain damage",
+        "ta": "மணி உதிர்தல் & மழைச் சேதம்"
+      },
+      "prevention": {
+        "en": "Book harvester early",
+        "ta": "முன்கூட்டியே ஏற்பாடு"
+      },
+      "correct_practice": {
+        "en": "Harvest promptly at physiological maturity",
+        "ta": "முதிர்ந்தவுடன் உடனே அறுவடை"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Grapes?",
+        "ta": "திராட்சை விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Plant Jan–Feb or Jun–Jul; staggered pruning gives 2 crops/yr in TN.",
+        "ta": "ஜன–பிப் அல்லது ஜூன்–ஜூலை நடவு."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Grapes seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு திராட்சை விதை தேவை?"
+      },
+      "answer": {
+        "en": "~1,850 vines/ha (3.0×1.8 m pandal).",
+        "ta": "எக்டருக்கு ~1,850 கொடிகள் (3.0×1.8 மீ)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Grapes?",
+        "ta": "திராட்சை பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Drip 10–45 L/vine/day; stop 7–10d before harvest.",
+        "ta": "சொட்டுநீர் 10–45 லி/கொடி/நாள்; அறுவடைக்கு 7–10 நாள் முன் நிறுத்தம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Grapes?",
+        "ta": "திராட்சை பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "50 kg FYM + 200:160:600 g NPK/vine/crop.",
+        "ta": "50 கி தொழுஉரம் + 200:160:600 கி NPK/கொடி."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Grapes?",
+        "ta": "திராட்சை பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Grapes leaves turning yellow?",
+        "ta": "திராட்சை இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Grapes?",
+        "ta": "திராட்சை பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Cryptolaemus biocontrol for mealybug, sticky traps, and NRCG IPM.",
+        "ta": "கிரிப்டோலேமஸ் வண்டு, ஒட்டுப்பொறி & NRCG IPM."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Grapes?",
+        "ta": "திராட்சை அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "90–125 days after pruning at 16–20° Brix.",
+        "ta": "கவாத்து செய்த 90–125 நாளில் (16–20° பிரிக்ஸ்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Grapes be stored?",
+        "ta": "அறுவடை செய்த திராட்சை தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "CFB boxes with grape guard pad at 0–1°C.",
+        "ta": "0–1°C குளிர்பதனத்தில் அட்டைப் பெட்டியில் சேமிப்பு."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Grapes?",
+        "ta": "திராட்சை பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "25–35 t/ha/year.",
+        "ta": "25–35 டன்/எக்டர்/ஆண்டு."
+      }
+    },
+    {
+      "question": {
+        "en": "How to control Mealybug in grape bunches?",
+        "ta": "திராட்சைக் குலையில் மாவுப்பூச்சியை எப்படிக் கட்டுப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Control ants on trunk and release Cryptolaemus montrouzieri predatory beetles (1,500–2,000/ha).",
+        "ta": "எறும்பைத் தடுத்து கிரிப்டோலேமஸ் பொறி வண்டுகளை வெளியிடவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why use Dogridge rootstock?",
+        "ta": "டாக்ரிட்ஜ் வேர்க்கால் ஏன் பயன்படுத்தப்படுகிறது?"
+      },
+      "answer": {
+        "en": "Tolerates soil salinity, drought, and nematodes.",
+        "ta": "உவர் மண், வறட்சி மற்றும் நூற்புழுவைத் தாங்கும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How many crops per year in Tamil Nadu?",
+        "ta": "தமிழ்நாட்டில் ஆண்டிற்கு எத்தனை அறுவடை?"
+      },
+      "answer": {
+        "en": "2 crops per year through planned pruning and rest cycles.",
+        "ta": "திட்டமிட்ட கவாத்து மூலம் ஆண்டுக்கு 2 அறுவடை."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do grape berries crack?",
+        "ta": "திராட்சைப் பழம் ஏன் வெடிக்கிறது?"
+      },
+      "answer": {
+        "en": "Sudden rain or heavy irrigation during ripening.",
+        "ta": "பழுக்கும் பருவத்தில் திடீர் மழை அல்லது அதிகப் பாசனம்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the safe Brix for harvest?",
+        "ta": "அறுவடைக்குச் சரியான இனிப்பு அளவு (Brix) என்ன?"
+      },
+      "answer": {
+        "en": "16–18° Brix for Muscat; 18–20° Brix for Thompson Seedless.",
+        "ta": "பன்னீர்: 16–18° பிரிக்ஸ்; விதையற்றது: 18–20° பிரிக்ஸ்."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Grapes (Vitis vinifera)",
+      "ta": "திராட்சை"
+    },
+    "Type / வகை": {
+      "en": "Perennial Vine (2 crops/yr TN)",
+      "ta": "பல்லாண்டுக் கொடி"
+    },
+    "Spacing / இடைவெளி": {
+      "en": "3.0×1.8 m (1,850 vines/ha)",
+      "ta": "3.0×1.8 மீ"
+    },
+    "Fertilizer / உரம்": {
+      "en": "200:160:600 g NPK/vine/crop",
+      "ta": "200:160:600 கி NPK/கொடி"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "25–35 t/ha/yr",
+      "ta": "25–35 டன்/எக்டர்/ஆண்டு"
+    }
+  },
+  "checklist": [
+    {
+      "en": "Pandal/Y-trellis erected",
+      "ta": "பந்தல் / Y-கம்பி அமைப்பு"
+    },
+    {
+      "en": "Certified rooted cuttings / Dogridge",
+      "ta": "சான்று கன்றுகள்"
+    },
+    {
+      "en": "Drip irrigation installed",
+      "ta": "சொட்டுநீர் அமைத்தல்"
+    },
+    {
+      "en": "Timed pruning + Bordeaux paste",
+      "ta": "உரிய நேர கவாத்து + போர்டோ பசை"
+    },
+    {
+      "en": "Flea beetle & downy mildew watch",
+      "ta": "தெள்ளு வண்டு & அடிச்சாம்பல் கண்காணிப்பு"
+    },
+    {
+      "en": "Cryptolaemus release for mealybug",
+      "ta": "மாவுப்பூச்சிக்கு கிரிப்டோலேமஸ்"
+    },
+    {
+      "en": "Stop water 7–10d before harvest",
+      "ta": "7–10 நாள் முன் நீர் நிறுத்தம்"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - NRCG (Pune)",
+      "title": "Grape Cultivation & Residue-Free IPM",
+      "url": "https://nrcgrapes.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Grapes Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

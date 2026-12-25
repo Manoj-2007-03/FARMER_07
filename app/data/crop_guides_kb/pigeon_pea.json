@@ -1,0 +1,1243 @@
+{
+  "crop_id": "pigeon_pea",
+  "name_en": "Pigeon Pea",
+  "name_ta": "துவரை",
+  "scientific_name": "Cajanus cajan",
+  "botanical_family": "Fabaceae",
+  "category": {
+    "en": "Pulses (Legumes)",
+    "ta": "பயறு வகைகள்"
+  },
+  "regional_names": {
+    "en": "Thuvarai (Tamil), Arhar / Tur (Hindi), Kandulu (Telugu), Togari (Kannada)",
+    "ta": "Thuvarai (Tamil), Arhar / Tur (Hindi), Kandulu (Telugu), Togari (Kannada)"
+  },
+  "aliases": [
+    "pigeon pea",
+    "red gram",
+    "tur",
+    "arhar",
+    "thuvarai",
+    "துவரை"
+  ],
+  "tanglish_aliases": [
+    "thuvarai",
+    "tuvarai",
+    "tur",
+    "arhar",
+    "red gram",
+    "pigeon pea"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Sowing (DAS) in the main field.",
+    "ta": "நாள் 1 என்பது வயலில் விதை விதைக்கும் நாளைக் குறிக்கும்."
+  },
+  "introduction": {
+    "en": "Pigeon Pea (Red Gram / Thuvarai) is a deep-rooted, drought-hardy pulse ideal for sole and intercropping.\n- Major States: Maharashtra, Karnataka, MP, UP, Gujarat, Telangana, TN.\n- TN: Krishnagiri, Dharmapuri, Salem, Vellore, Namakkal.",
+    "ta": "துவரை (Cajanus cajan) ஆழமான வேர் கொண்ட வறட்சி தாங்கும் முக்கியப் பயறு வகைப் பயிராகும்."
+  },
+  "climate": {
+    "en": "- Warm climate 25–35°C; 600–1,000 mm rainfall; frost-sensitive.",
+    "ta": "- வெப்ப மண்டலப் பயிர் (25–35°C); உறைபனி தாங்காது."
+  },
+  "soil": {
+    "en": "- Well-drained red loam and black soils; pH 6.0–7.5.",
+    "ta": "- நல்ல வடிகால் செம்மண் & கரிசல்; pH 6.0–7.5."
+  },
+  "varieties": [
+    {
+      "name": "CO 8",
+      "type": {
+        "en": "Medium Duration",
+        "ta": "மத்திய காலம்"
+      },
+      "duration_days": "155–160d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Adi (Jun–Jul)",
+        "ta": "ஆடி (ஜூன்–ஜூலை)"
+      },
+      "yield_potential": {
+        "en": "1.5–1.8 t/ha",
+        "ta": "1.5–1.8 டன்/எக்"
+      },
+      "features": {
+        "en": "Sterility mosaic & wilt tolerant.",
+        "ta": "மலட்டுத் தேமல் & வாடல் தாங்கும்."
+      }
+    },
+    {
+      "name": "VBN 3",
+      "type": {
+        "en": "Short-Medium",
+        "ta": "குறுகிய-மத்திய"
+      },
+      "duration_days": "100–110d",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Adi / Purattasi",
+        "ta": "ஆடி / புரட்டாசி"
+      },
+      "yield_potential": {
+        "en": "1.0–1.2 t/ha",
+        "ta": "1.0–1.2 டன்/எக்"
+      },
+      "features": {
+        "en": "Compact, suitable for intercrop.",
+        "ta": "ஊடுபயிருக்கு ஏற்றது."
+      }
+    },
+    {
+      "name": "ICPL 87119 (Asha)",
+      "type": {
+        "en": "Medium-Long",
+        "ta": "மத்திய-நீண்ட"
+      },
+      "duration_days": "165d",
+      "regions": {
+        "en": "Central & South India",
+        "ta": "மத்திய & தென்னிந்தியா"
+      },
+      "season": {
+        "en": "Kharif",
+        "ta": "கரீப்"
+      },
+      "yield_potential": {
+        "en": "1.6–2.0 t/ha",
+        "ta": "1.6–2.0 டன்/எக்"
+      },
+      "features": {
+        "en": "Wilt & SMD resistant.",
+        "ta": "வாடல் & தேமல் எதிர்ப்பு."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "Kharif / Adi (Jun–Jul) with onset of monsoon; Purattasi (Sep–Oct) for short-duration.",
+    "ta": "ஆடி (ஜூன்–ஜூலை) அல்லது புரட்டாசி (செப்–அக்)."
+  },
+  "land_preparation": {
+    "en": "1. 2 ploughings + 12.5 t/ha FYM (or rice-fallow zero-till broadcasting for Green/Black Gram).\n2. Ensure drainage channels; pulses hate waterlogging.",
+    "ta": "1. 2 முறை உழவு + 12.5 டன்/எக் தொழுஉரம்.\n2. வடிகால் வசதி அவசியம்; பயறு வகைகள் நீர் தேக்கத்தைத் தாங்காது."
+  },
+  "seed_selection": {
+    "en": "- Certified seed.\n- Seed Rate: 10–15 kg/ha (4–6 kg/acre) sole crop; 3–4 kg/ha intercrop.\n- Treat with Trichoderma viride (4 g/kg) + Rhizobium (600 g/ha) + Phosphobacteria (600 g/ha).",
+    "ta": "- சான்றளிக்கப்பட்ட விதை.\n- விதை அளவு: 10–15 கிலோ/எக்டர் (தனிப்பயிர்); 3–4 கிலோ/எக்டர் (ஊடுபயிர்).\n- டிரைக்கோடெர்மா + ரைசோபியம் + பாஸ்போபாக்டீரியா விதை நேர்த்தி."
+  },
+  "nursery_management": {
+    "en": "Direct-sown field crop; no nursery required. Inoculate seed with Rhizobium & PSB just before sowing.",
+    "ta": "நேரடி விதைப்புப் பயிர்; நாற்றங்கால் தேவையில்லை. விதைப்புக்கு முன் ரைசோபியம் & PSB நேர்த்தி செய்யவும்."
+  },
+  "sowing_transplanting": {
+    "en": "- Line sowing at spacing: 60–90×20–30 cm. at 3–4 cm depth using seed drill or behind country plough; gap fill at 7–10 DAS.",
+    "ta": "- வரிசை விதைப்பு இடைவெளி: 60–90×20–30 செ.மீ. (3–4 செ.மீ ஆழம்); 7–10 நாளில் இடைநடவு செய்யவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Day 1 – 15 DAS",
+      "stage": {
+        "en": "Emergence",
+        "ta": "முளைப்புப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Uniform cotyledons",
+        "ta": "சீரான முளைப்பு"
+      },
+      "activities": {
+        "en": "Check germination; gap fill within 7 DAS.",
+        "ta": "முளைப்பு கண்காணிப்பு; 7 நாளில் இடைநடவு."
+      },
+      "irrigation": {
+        "en": "Light life irrigation if dry",
+        "ta": "தேவைப்பட்டால் லேசான பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Basal 25:50:25 kg/ha (Irrigated)",
+        "ta": "அடியுரம்"
+      },
+      "weed_mgmt": {
+        "en": "Pre-em or plan 1st weeding at 15–20 DAS",
+        "ta": "15–20 நாளில் களை"
+      },
+      "pest_monitoring": {
+        "en": "Watch stem fly & aphids",
+        "ta": "தண்டு ஈ & அசுவினி"
+      },
+      "disease_monitoring": {
+        "en": "Watch seedling root rot",
+        "ta": "வேர் அழுகல்"
+      },
+      "precautions": {
+        "en": "Avoid standing water",
+        "ta": "நீர் தேங்கக் கூடாது"
+      },
+      "expected_outcome": {
+        "en": "Healthy seedlings",
+        "ta": "ஆரோக்கியப் பயிர்"
+      }
+    },
+    {
+      "day_range": "Days 16 – 35 DAS",
+      "stage": {
+        "en": "Vegetative & Branching",
+        "ta": "வளர்ச்சி & கிளைப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Root nodules fixing N",
+        "ta": "வேர் முடிச்சுகள் உருவாதல்"
+      },
+      "activities": {
+        "en": "Hand weeding at 20 & 35 DAS; nipping at 30–35 DAS in Chickpea.",
+        "ta": "20 & 35 நாளில் களை; கொண்டைக்கடலையில் 30–35 நாளில் நுனி கிள்ளுதல்."
+      },
+      "irrigation": {
+        "en": "Irrigate at branching if dry",
+        "ta": "வறட்சியில் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "2% DAP foliar spray at pre-flowering",
+        "ta": "பூக்கும் முன் 2% டிஏபி தெளிப்பு"
+      },
+      "weed_mgmt": {
+        "en": "Critical weed-free period (15–35 DAS)",
+        "ta": "களை இல்லா முக்கியக் காலம்"
+      },
+      "pest_monitoring": {
+        "en": "Yellow sticky traps (Whitefly/YMV)",
+        "ta": "மஞ்சள் ஒட்டுப்பொறி"
+      },
+      "disease_monitoring": {
+        "en": "Rogue YMV-infected plants immediately",
+        "ta": "மஞ்சள் தேமல் செடிகளை உடனே அகற்றவும்"
+      },
+      "precautions": {
+        "en": "Do not over-irrigate",
+        "ta": "அதிக நீர் வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Good branching",
+        "ta": "நல்ல கிளை வளர்ச்சி"
+      }
+    },
+    {
+      "day_range": "Days 36 – 55 DAS",
+      "stage": {
+        "en": "Flowering",
+        "ta": "பூக்கும் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Flowers & early pods",
+        "ta": "பூக்கள் & பிஞ்சு"
+      },
+      "activities": {
+        "en": "Install pheromone traps for Pod Borer (12/ha); bird perches (20/ha).",
+        "ta": "காய்ப்புழு இனக்கவர்ச்சிப் பொறி (12/எக்) & பறவை இருக்கை."
+      },
+      "irrigation": {
+        "en": "CRITICAL: Irrigate at flowering/pod initiation",
+        "ta": "பூக்கும் & பிஞ்சுப் பருவப் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "TNAU Pulse Wonder 5 kg/ha foliar spray at peak flowering",
+        "ta": "பூக்கும்போது பயறு அதிசயம் 5 கிலோ/எக் தெளிப்பு"
+      },
+      "weed_mgmt": {
+        "en": "Clean",
+        "ta": "சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Scout Helicoverpa / Maruca pod borers",
+        "ta": "காய்ப்புழு கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch Powdery Mildew & Wilt",
+        "ta": "சாம்பல் நோய் & வாடல்"
+      },
+      "precautions": {
+        "en": "Avoid midday insecticide sprays",
+        "ta": "மதியம் தெளிக்க வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "High pod set",
+        "ta": "அதிக காய் பிடிப்பு"
+      }
+    },
+    {
+      "day_range": "Days 56 – 85 DAS",
+      "stage": {
+        "en": "Pod Filling",
+        "ta": "காய் முதிர்ச்சிப் பருவம்"
+      },
+      "expected_condition": {
+        "en": "Pods swelling with grains",
+        "ta": "காய்களில் பருப்பு திரளுதல்"
+      },
+      "activities": {
+        "en": "2nd Pulse Wonder / 2% DAP spray 15 days after 1st.",
+        "ta": "15 நாள் கழித்து 2வது தெளிப்பு."
+      },
+      "irrigation": {
+        "en": "Light irrigation at pod filling; stop 10d before harvest",
+        "ta": "காய் பிடிப்புப் பாசனம்"
+      },
+      "nutrient_mgmt": {
+        "en": "Foliar K/DAP if stressed",
+        "ta": "தேவைப்பட்டால் இலை வழி உரம்"
+      },
+      "weed_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "pest_monitoring": {
+        "en": "Check pod borer & pod bug",
+        "ta": "காய்ப்புழு & காய் நாவாய்ப்பூச்சி"
+      },
+      "disease_monitoring": {
+        "en": "Watch rust/blight",
+        "ta": "துரு/கருகல்"
+      },
+      "precautions": {
+        "en": "Observe PHI",
+        "ta": "PHI காத்திருப்பு"
+      },
+      "expected_outcome": {
+        "en": "Well-filled pods",
+        "ta": "நிறைந்த காய்கள்"
+      }
+    },
+    {
+      "day_range": "Days 70 – 150 DAS",
+      "stage": {
+        "en": "Maturity & Harvest",
+        "ta": "முதிர்ச்சி & அறுவடை"
+      },
+      "expected_condition": {
+        "en": "80% pods dry & brown/black",
+        "ta": "80% காய்கள் காய்ந்து பழுப்பு/கருப்பு"
+      },
+      "activities": {
+        "en": "Harvest when 80% pods mature to avoid shattering.",
+        "ta": "80% காய்கள் முதிர்ந்தவுடன் அறுவடை."
+      },
+      "irrigation": {
+        "en": "Stopped",
+        "ta": "நிறுத்தம்"
+      },
+      "nutrient_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "weed_mgmt": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "pest_monitoring": {
+        "en": "None",
+        "ta": "தேவையில்லை"
+      },
+      "disease_monitoring": {
+        "en": "Harvest dry",
+        "ta": "உலர் நிலையில் அறுவடை"
+      },
+      "precautions": {
+        "en": "Do not delay harvest",
+        "ta": "தாமதித்தால் காய் வெடிக்கும்"
+      },
+      "expected_outcome": {
+        "en": "Clean pulse harvest",
+        "ta": "நல்ல பயறு மகசூல்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Threshing, Drying & Bruchids Control",
+        "ta": "கதிரடித்தல் & வண்டு தடுப்பு"
+      },
+      "expected_condition": {
+        "en": "Dry grain <=9–10% moisture",
+        "ta": "<=9–10% ஈரப்பதத்தில் தானியம்"
+      },
+      "activities": {
+        "en": "Sun-dry, thresh, clean, dry to <=9% moisture; coat seed with neem/edible oil or store in airtight bins.",
+        "ta": "9% ஈரப்பதத்திற்குக் காய வைத்துக் காற்றுப்புகாத கலனில் சேமிப்பு."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "Clean yard",
+        "ta": "களம் சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Prevent Pulse Beetle (Bruchids) via airtight storage",
+        "ta": "பயறு வண்டு தடுக்கக் காற்றுப்புகாத சேமிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Keep dry",
+        "ta": "உலர்வாக வைத்தல்"
+      },
+      "precautions": {
+        "en": "Never store damp pulses",
+        "ta": "ஈரப் பயறைச் சேமிக்க வேண்டாம்"
+      },
+      "expected_outcome": {
+        "en": "Beetle-free storage",
+        "ta": "வண்டில்லாத சேமிப்பு"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Pulses require very little water (2–3 irrigations); critical at flowering and pod filling. Strictly avoid waterlogging.",
+    "ta": "பயறு வகைகளுக்குக் குறைந்த நீரே போதும்; பூக்கும் மற்றும் காய் பிடிக்கும் பருவம் முக்கியம்; நீர் தேங்கக் கூடாது."
+  },
+  "fertilizer_notes": {
+    "en": "25:50:25:20 kg N:P2O5:K2O:S/ha + Rhizobium.",
+    "ta": "25:50:25:20 கிலோ N:P2O5:K2O:S/எக் + ரைசோபியம்."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Basal",
+        "ta": "அடியுரம்"
+      },
+      "nutrient": {
+        "en": "100% N, P, K, S",
+        "ta": "முழு அடியுரம்"
+      },
+      "quantity": {
+        "en": "25:50:25:20 kg/ha",
+        "ta": "25:50:25:20 கிலோ/எக்"
+      },
+      "method": {
+        "en": "Furrow placement",
+        "ta": "வரிசையில் இடுதல்"
+      },
+      "source": "TNAU / IIPR"
+    },
+    {
+      "stage": {
+        "en": "Flowering",
+        "ta": "பூக்கும் பருவம்"
+      },
+      "nutrient": {
+        "en": "Pulse Wonder / 2% DAP",
+        "ta": "பயறு அதிசயம் / 2% டிஏபி"
+      },
+      "quantity": {
+        "en": "5 kg/ha or 2%",
+        "ta": "5 கிலோ/எக்"
+      },
+      "method": {
+        "en": "Foliar spray",
+        "ta": "இலை வழி தெளிப்பு"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Critical weed-free period: first 35 days; hand weeding at 15–20 & 35 DAS.",
+    "ta": "முதல் 35 நாட்கள் களை இல்லாமல் வைக்கவும்; 15–20 & 35ம் நாளில் களை."
+  },
+  "pests": [
+    {
+      "name_en": "Gram Pod Borer",
+      "name_ta": "காய்ப்புழு",
+      "scientific_name": "Helicoverpa armigera",
+      "affected_parts": {
+        "en": "Buds & pods",
+        "ta": "மொட்டு & காய்"
+      },
+      "symptoms": {
+        "en": "Bored pods.",
+        "ta": "காய்களில் துளை."
+      },
+      "favourable_conditions": {
+        "en": "Flowering",
+        "ta": "பூக்கும் பருவம்"
+      },
+      "risk_stage": {
+        "en": "75–130 DAS",
+        "ta": "75–130 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Pheromone traps; bird perches.",
+        "ta": "இனக்கவர்ச்சிப் பொறி."
+      },
+      "management": {
+        "en": "HaNPV / Bt / NSKE 5%.",
+        "ta": "HaNPV / Bt / NSKE 5%."
+      }
+    },
+    {
+      "name_en": "Spotted Pod Borer",
+      "name_ta": "புள்ளிக் காய்ப்புழு",
+      "scientific_name": "Maruca vitrata",
+      "affected_parts": {
+        "en": "Webbed flowers & pods",
+        "ta": "வலை பின்னிய பூ & காய்"
+      },
+      "symptoms": {
+        "en": "Webbing of flowers & bored pods.",
+        "ta": "பூக்களை வலை பின்னித் துளைத்தல்."
+      },
+      "favourable_conditions": {
+        "en": "Humid flowering",
+        "ta": "ஈரப்பதம்"
+      },
+      "risk_stage": {
+        "en": "70–120 DAS",
+        "ta": "70–120 நாட்கள்"
+      },
+      "prevention": {
+        "en": "NSKE 5% at bud stage.",
+        "ta": "மொட்டுப் பருவத்தில் NSKE 5%."
+      },
+      "management": {
+        "en": "Bt / AO advice.",
+        "ta": "Bt / AO ஆலோசனை."
+      }
+    },
+    {
+      "name_en": "Pod Fly",
+      "name_ta": "காய் ஈ",
+      "scientific_name": "Melanagromyza obtusa",
+      "affected_parts": {
+        "en": "Seeds inside pod",
+        "ta": "காய்க்குள் விதை"
+      },
+      "symptoms": {
+        "en": "Pinholes on pods; shriveled damaged seeds.",
+        "ta": "காயில் ஊசித் துளை."
+      },
+      "favourable_conditions": {
+        "en": "Cool podding",
+        "ta": "குளிர் காய் பருவம்"
+      },
+      "risk_stage": {
+        "en": "95–135 DAS",
+        "ta": "95–135 நாட்கள்"
+      },
+      "prevention": {
+        "en": "Timely sowing.",
+        "ta": "சரியான நேர விதைப்பு."
+      },
+      "management": {
+        "en": "Consult AO.",
+        "ta": "AO ஆலோசனை."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Sterility Mosaic Disease (SMD)",
+      "name_ta": "மலட்டுத் தேமல் நோய்",
+      "causal_organism": "Pigeonpea Sterility Mosaic Virus (mite vector)",
+      "disease_type": {
+        "en": "Viral",
+        "ta": "வைரஸ்"
+      },
+      "symptoms": {
+        "en": "Bushy pale green plants with no flowers.",
+        "ta": "பூக்காமல் புதர் போல் வளர்தல்."
+      },
+      "favourable_conditions": {
+        "en": "Eriophyid mite",
+        "ta": "சிலந்திப் பூச்சி"
+      },
+      "prevention": {
+        "en": "Resistant varieties (CO 8, Asha).",
+        "ta": "எதிர்ப்பு ரகம்."
+      },
+      "management": {
+        "en": "Rogue infected plants early.",
+        "ta": "நோயுற்ற செடி நீக்கம்."
+      }
+    },
+    {
+      "name_en": "Fusarium Wilt",
+      "name_ta": "வாடல் நோய்",
+      "causal_organism": "Fusarium udum",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "Wilting & purple-black streak inside stem.",
+        "ta": "தண்டுக்குள் கருப்புக் கோடு & வாடல்."
+      },
+      "favourable_conditions": {
+        "en": "Monocropping",
+        "ta": "தொடர் சாகுபடி"
+      },
+      "prevention": {
+        "en": "Intercrop sorghum; Trichoderma.",
+        "ta": "சோளம் ஊடுபயிர்; டிரைக்கோடெர்மா."
+      },
+      "management": {
+        "en": "Crop rotation.",
+        "ta": "பயிர் சுழற்சி."
+      }
+    },
+    {
+      "name_en": "Phytophthora Stem Blight",
+      "name_ta": "தண்டு கருகல்",
+      "causal_organism": "Phytophthora drechsleri",
+      "disease_type": {
+        "en": "Oomycete",
+        "ta": "பூஞ்சாண வகை"
+      },
+      "symptoms": {
+        "en": "Brown water-soaked stem lesions & snapping.",
+        "ta": "தண்டில் பழுப்பு அழுகல்."
+      },
+      "favourable_conditions": {
+        "en": "Waterlogging",
+        "ta": "நீர் தேக்கம்"
+      },
+      "prevention": {
+        "en": "Ridge planting & drainage.",
+        "ta": "பார் நடவு & வடிகால்."
+      },
+      "management": {
+        "en": "Drain water immediately.",
+        "ta": "நீர் வடித்தல்."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Pigeon Pea.",
+        "ta": "துவரை பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Open drainage channels immediately during heavy rain to prevent Phytophthora/root rot.",
+    "ta": "கனமழையில் வேர் அழுகல் தடுக்க உடனே வடிகால் திறக்கவும்."
+  },
+  "organic_cultivation": {
+    "en": "12.5 t/ha FYM + Rhizobium + PSB + Trichoderma + Neem/NPV/Bt IPM.",
+    "ta": "12.5 டன் தொழுஉரம் + ரைசோபியம் + பாஸ்போபாக்டீரியா + வேப்பம்/NPV/Bt IPM."
+  },
+  "intercultural_operations": {
+    "en": "Weeding (20 & 35 DAS), Foliar 2% DAP / Pulse Wonder at flowering.",
+    "ta": "களை எடுத்தல் (20 & 35 நாள்), பூக்கும்போது 2% டிஏபி / பயறு அதிசயம் தெளிப்பு."
+  },
+  "harvesting": {
+    "en": "Harvest at 110–165 days when 80% pods turn brown and dry.",
+    "ta": "80% காய்கள் பழுப்பாகி காயும்போது அறுவடை."
+  },
+  "post_harvest": {
+    "en": "Sun-dry pods, thresh, dry grain to <=9–10% moisture, and store in airtight Pusa bins / bags to prevent pulse beetle.",
+    "ta": "காய வைத்துத் தாளடித்து <=9–10% ஈரப்பதத்தில் காற்றுப்புகாத கலன்களில் சேமிக்கவும்."
+  },
+  "yield_economics": {
+    "en": "Expected Yield: 1.2–2.0 t/ha (5–8 q/acre) sole crop. Net Profit = (Yield × Selling Price) − Cultivation Cost.",
+    "ta": "மகசூல்: 1.2–2.0 டன்/எக்டர் (5–8 குவிண்டால்/ஏக்கர்). நிகர லாபம் = வருமானம் − செலவு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Waterlogging / over-irrigation",
+        "ta": "அதிக நீர் பாய்ச்சுதல்"
+      },
+      "why_it_happens": {
+        "en": "Flooding like paddy",
+        "ta": "நெல் போல் நீர் கட்டுதல்"
+      },
+      "crop_impact": {
+        "en": "Root rot, wilt & flower drop",
+        "ta": "வேர் அழுகல் & பூ உதிர்தல்"
+      },
+      "prevention": {
+        "en": "Provide drains & light irrigation",
+        "ta": "வடிகால் & லேசான பாசனம்"
+      },
+      "correct_practice": {
+        "en": "Light irrigation only at branching, flowering, podding",
+        "ta": "முக்கிய நிலைகளில் மட்டும் லேசான பாசனம்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Rhizobium seed inoculation",
+        "ta": "ரைசோபியம் விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Not buying biofertilizer",
+        "ta": "உயிர் உரம் வாங்காதது"
+      },
+      "crop_impact": {
+        "en": "Poor nodulation & lower yield",
+        "ta": "வேர் முடிச்சு குறைந்து மகசூல் இழப்பு"
+      },
+      "prevention": {
+        "en": "Inoculate before sowing",
+        "ta": "விதைக்குமுன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Rhizobium + PSB + Trichoderma seed treatment",
+        "ta": "ரைசோபியம் + PSB + டிரைக்கோடெர்மா நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Pigeon Pea?",
+        "ta": "துவரை விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Kharif / Adi (Jun–Jul) with onset of monsoon; Purattasi (Sep–Oct) for short-duration.",
+        "ta": "ஆடி (ஜூன்–ஜூலை) அல்லது புரட்டாசி (செப்–அக்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Pigeon Pea seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு துவரை விதை தேவை?"
+      },
+      "answer": {
+        "en": "10–15 kg/ha (4–6 kg/acre) sole crop; 3–4 kg/ha intercrop.",
+        "ta": "10–15 கிலோ/எக்டர் (தனிப்பயிர்); 3–4 கிலோ/எக்டர் (ஊடுபயிர்)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Pigeon Pea?",
+        "ta": "துவரை பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "2–3 light irrigations; critical at flowering and pod filling; never waterlog.",
+        "ta": "2–3 லேசான பாசனங்கள்; பூக்கும் & காய் பருவம் முக்கியம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Pigeon Pea?",
+        "ta": "துவரை பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "25:50:25:20 kg N:P2O5:K2O:S/ha + Rhizobium.",
+        "ta": "25:50:25:20 கிலோ N:P2O5:K2O:S/எக் + ரைசோபியம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Pigeon Pea?",
+        "ta": "துவரை பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Pigeon Pea leaves turning yellow?",
+        "ta": "துவரை இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Pigeon Pea?",
+        "ta": "துவரை பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Rhizobium + Trichoderma seed treatment, pheromone traps (12/ha), bird perches, and HaNPV/Bt/NSKE 5%.",
+        "ta": "விதை நேர்த்தி, இனக்கவர்ச்சிப் பொறி & HaNPV/Bt/NSKE 5%."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Pigeon Pea?",
+        "ta": "துவரை அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "Harvest at 110–165 days when 80% pods turn brown and dry.",
+        "ta": "80% காய்கள் பழுப்பாகி காயும்போது அறுவடை."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Pigeon Pea be stored?",
+        "ta": "அறுவடை செய்த துவரை தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Dry grain to <=9–10% moisture and store in airtight bins to prevent bruchids.",
+        "ta": "<=9–10% ஈரப்பதத்திற்குக் காய வைத்துக் காற்றுப்புகாத கலனில் சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Pigeon Pea?",
+        "ta": "துவரை பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "Expected Yield: 1.2–2.0 t/ha (5–8 q/acre) sole crop. Net Profit = (Yield × Selling Price) − Cultivation Cost.",
+        "ta": "மகசூல்: 1.2–2.0 டன்/எக்டர் (5–8 குவிண்டால்/ஏக்கர்). நிகர லாபம் = வருமானம் − செலவு."
+      }
+    },
+    {
+      "question": {
+        "en": "How does 2% DAP / Pulse Wonder spray help Pigeon Pea?",
+        "ta": "2% டிஏபி / பயறு அதிசயம் தெளிப்பு எவ்வாறு உதவுகிறது?"
+      },
+      "answer": {
+        "en": "Spraying at flowering and 15 days later prevents flower drop and boosts pod filling by 15–20%.",
+        "ta": "பூ உதிர்வைத் தடுத்து காய் பிடிப்பை 15–20% அதிகரிக்கும்."
+      }
+    },
+    {
+      "question": {
+        "en": "How to prevent pulse beetle (Bruchids) in storage?",
+        "ta": "சேமிப்பில் பயறு வண்டுகளை எப்படிக் கட்டுப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Sun-dry seed to <=9% moisture and store in airtight containers or coat with 1% neem/castor oil.",
+        "ta": "9% ஈரப்பதத்திற்குக் காய வைத்துக் காற்றுப்புகாத கலனில் சேமிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the spacing for Pigeon Pea?",
+        "ta": "துவரை பயிருக்கு இடைவெளி என்ன?"
+      },
+      "answer": {
+        "en": "60–90×20–30 cm.",
+        "ta": "60–90×20–30 செ.மீ."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do Pigeon Pea flowers drop?",
+        "ta": "பூக்கள் ஏன் உதிர்கின்றன?"
+      },
+      "answer": {
+        "en": "Moisture stress, high heat, or lack of foliar nutrition. Irrigate lightly and spray 2% DAP.",
+        "ta": "நீர் வறட்சி அல்லது சத்து குறைபாடு. 2% டிஏபி தெளிக்கவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Does Pigeon Pea enrich soil?",
+        "ta": "துவரை மண் வளத்தைக் கூட்டுமா?"
+      },
+      "answer": {
+        "en": "Yes! As a legume, it fixes atmospheric nitrogen through Rhizobium root nodules for the next crop.",
+        "ta": "ஆம், வேர் முடிச்சுகள் மூலம் காற்றிலுள்ள தழைச்சத்தை மண்ணில் நிலைநிறுத்தும்."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Pigeon Pea (Cajanus cajan)",
+      "ta": "துவரை (Cajanus cajan)"
+    },
+    "Duration / காலம்": {
+      "en": "130–165 days",
+      "ta": "130–165 days"
+    },
+    "Season / பருவம்": {
+      "en": "Kharif / Adi (Jun–Jul) with onset of monsoon; Purattasi (Sep–Oct) for short-duration.",
+      "ta": "ஆடி (ஜூன்–ஜூலை) அல்லது புரட்டாசி (செப்–அக்)."
+    },
+    "Seed Rate / விதை": {
+      "en": "10–15 kg/ha (4–6 kg/acre) sole crop; 3–4 kg/ha intercrop.",
+      "ta": "10–15 கிலோ/எக்டர் (தனிப்பயிர்); 3–4 கிலோ/எக்டர் (ஊடுபயிர்)."
+    },
+    "Spacing / இடைவெளி": {
+      "en": "60–90×20–30 cm.",
+      "ta": "60–90×20–30 செ.மீ."
+    },
+    "Fertilizer / உரம்": {
+      "en": "25:50:25:20 kg N:P2O5:K2O:S/ha + Rhizobium.",
+      "ta": "25:50:25:20 கிலோ N:P2O5:K2O:S/எக் + ரைசோபியம்."
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "Expected Yield: 1.2–2.0 t/ha (5–8 q/acre) sole crop. Net Profit = (Yield × Selling Price) − Cultivation Cost.",
+      "ta": "மகசூல்: 1.2–2.0 டன்/எக்டர் (5–8 குவிண்டால்/ஏக்கர்). நிகர லாபம் = வருமானம் − செலவு."
+    }
+  },
+  "checklist": [
+    {
+      "en": "Soil test & 12.5 t/ha FYM",
+      "ta": "மண் பரிசோதனை & தொழுஉரம்"
+    },
+    {
+      "en": "Rhizobium + PSB + Trichoderma seed treatment",
+      "ta": "ரைசோபியம் + டிரைக்கோடெர்மா நேர்த்தி"
+    },
+    {
+      "en": "Sow at 3–4 cm depth with drainage",
+      "ta": "3–4 செ.மீ ஆழத்தில் வடிகாலுடன் விதைப்பு"
+    },
+    {
+      "en": "Weed at 20 & 35 DAS",
+      "ta": "20 & 35 நாளில் களை"
+    },
+    {
+      "en": "2% DAP / Pulse Wonder at flowering",
+      "ta": "பூக்கும்போது 2% டிஏபி / பயறு அதிசயம்"
+    },
+    {
+      "en": "Pheromone traps for pod borer",
+      "ta": "காய்ப்புழு இனக்கவர்ச்சிப் பொறி"
+    },
+    {
+      "en": "Dry grain to <=9–10% moisture",
+      "ta": "<=9–10% ஈரப்பதத்தில் சேமிப்பு"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - IIPR (Kanpur)",
+      "title": "Pigeon Pea Production Technology",
+      "url": "https://iipr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Pigeon Pea Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

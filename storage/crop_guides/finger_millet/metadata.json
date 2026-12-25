@@ -1,0 +1,72 @@
+{
+  "cropId": "finger_millet",
+  "name": {
+    "en": "Finger Millet",
+    "ta": "கேழ்வரகு"
+  },
+  "scientificName": "Eleusine coracana",
+  "botanicalFamily": "Poaceae",
+  "aliases": [
+    "finger millet",
+    "ragi",
+    "kezhvaragu",
+    "kelvaragu",
+    "கேழ்வரகு",
+    "ராகி"
+  ],
+  "tanglishAliases": [
+    "kezhvaragu",
+    "kelvaragu",
+    "ragi",
+    "finger millet"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/finger_millet/finger_millet_en.pdf",
+      "fileSize": 1422113,
+      "pages": 9,
+      "sha256": "f16e967f6bfd76aba8373481fe7a2cd8e767a1bfefed18954fe766f267d91cb3",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/finger_millet/finger_millet_ta.pdf",
+      "fileSize": 1472514,
+      "pages": 9,
+      "sha256": "a0f0d8942823066bc01f4f83cc796dece455d05efbee220be168d6bf41dd110a",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - IIMR / TNAU",
+      "title": "Finger Millet Production Technology",
+      "url": "https://www.millets.res.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Finger Millet Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

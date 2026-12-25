@@ -1,0 +1,70 @@
+{
+  "cropId": "barley",
+  "name": {
+    "en": "Barley",
+    "ta": "பார்லி"
+  },
+  "scientificName": "Hordeum vulgare",
+  "botanicalFamily": "Poaceae",
+  "aliases": [
+    "barley",
+    "jau",
+    "vaarkothumai",
+    "பார்லி",
+    "வார்கோதுமை"
+  ],
+  "tanglishAliases": [
+    "barley",
+    "vaarkothumai",
+    "jau"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/barley/barley_en.pdf",
+      "fileSize": 1420839,
+      "pages": 9,
+      "sha256": "a6be26884661f748e51c40a4539ea208ef1964ba11ccb3f5a6b4eaa9245ad3c9",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/barley/barley_ta.pdf",
+      "fileSize": 1472512,
+      "pages": 9,
+      "sha256": "df78c6374fa8247b64769a8e3743d043a8fb1ba65a3bf310afff923da98b6322",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "ICAR - IIWBR (Karnal)",
+      "title": "Barley Production Technology",
+      "url": "https://iiwbr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Barley Cultivation Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}

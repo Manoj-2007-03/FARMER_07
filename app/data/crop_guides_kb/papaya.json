@@ -1,0 +1,1230 @@
+{
+  "crop_id": "papaya",
+  "name_en": "Papaya",
+  "name_ta": "பப்பாளி",
+  "scientific_name": "Carica papaya",
+  "botanical_family": "Caricaceae",
+  "category": {
+    "en": "Fruits",
+    "ta": "பழப் பயிர்கள்"
+  },
+  "regional_names": {
+    "en": "Pappali (Tamil), Papeeta (Hindi), Boppayi (Telugu), Parangi (Kannada)",
+    "ta": "Pappali (Tamil), Papeeta (Hindi), Boppayi (Telugu), Parangi (Kannada)"
+  },
+  "aliases": [
+    "papaya",
+    "papeeta",
+    "pappali",
+    "பப்பாளி"
+  ],
+  "tanglish_aliases": [
+    "pappali",
+    "papaya",
+    "papeeta"
+  ],
+  "version": "1.0",
+  "last_reviewed": "2026-12-25",
+  "is_perennial": false,
+  "day1_definition": {
+    "en": "Day 1 refers to the Day of Transplanting (DAT) 45-day-old polybag seedlings into the main field.",
+    "ta": "நாள் 1 என்பது 45 நாள் பாலித்தீன் பை நாற்றுகளை வயலில் நடவு செய்யும் நாளைக் குறிக்கும்."
+  },
+  "introduction": {
+    "en": "Papaya (Carica papaya) is a fast-growing, year-round tropical fruit crop yielding within 9–10 months.\n- Major States: AP, Gujarat, Karnataka, Maharashtra, MP, Tamil Nadu.\n- TN: Coimbatore, Erode, Tiruppur, Dharmapuri, Krishnagiri, Dindigul.\n- Economic life: 2.5–3 years.",
+    "ta": "பப்பாளி (Carica papaya) நட்ட 9–10 மாதங்களில் பலன் தரும் அதிக வருமானப் பழப் பயிராகும்.\n- தமிழ்நாடு: கோவை, ஈரோடு, திருப்பூர், தர்மபுரி, கிருஷ்ணகிரி, திண்டுக்கல்."
+  },
+  "climate": {
+    "en": "- Warm frost-free climate (22–32°C); <10°C or waterlogging >24 hrs kills plants rapidly.",
+    "ta": "- 22–32°C; 24 மணி நேரத்திற்கு மேல் நீர் தேங்கினால் பப்பாளி அழுகிவிடும்."
+  },
+  "soil": {
+    "en": "- Deep, rich, well-drained sandy loam or red loam; pH 6.0–7.0; strict drainage mandatory.",
+    "ta": "- நல்ல வடிகால் வசதியுள்ள மணல் கலந்த செம்மண்; pH 6.0–7.0."
+  },
+  "varieties": [
+    {
+      "name": "Red Lady (Taiwan 786)",
+      "type": {
+        "en": "Gynodioecious Hybrid",
+        "ta": "இருபால் வீரிய ஒட்டு"
+      },
+      "duration_days": "Fruiting 9 mo",
+      "regions": {
+        "en": "Pan-India",
+        "ta": "இந்தியா முழுவதும்"
+      },
+      "season": {
+        "en": "Year-round",
+        "ta": "ஆண்டு முழுவதும்"
+      },
+      "yield_potential": {
+        "en": "80–100 t/ha/2 yrs",
+        "ta": "80–100 டன்/எக்"
+      },
+      "features": {
+        "en": "Every plant bears fruit; sweet red flesh.",
+        "ta": "அனைத்து மரமும் காய்க்கும்; சிவப்புச் சதை."
+      }
+    },
+    {
+      "name": "CO 8",
+      "type": {
+        "en": "Dioecious Red Pulp",
+        "ta": "ஆண்-பெண் தனி ரகம்"
+      },
+      "duration_days": "Fruiting 9–10 mo",
+      "regions": {
+        "en": "Tamil Nadu",
+        "ta": "தமிழ்நாடு"
+      },
+      "season": {
+        "en": "Year-round",
+        "ta": "ஆண்டு முழுவதும்"
+      },
+      "yield_potential": {
+        "en": "100–120 t/ha",
+        "ta": "100–120 டன்/எக்"
+      },
+      "features": {
+        "en": "High yield & papain; keep 1 male per 10 female trees.",
+        "ta": "10 பெண் மரத்திற்கு 1 ஆண் மரம் விடவும்."
+      }
+    },
+    {
+      "name": "Arka Surya / Arka Prabhath",
+      "type": {
+        "en": "Gynodioecious (IIHR)",
+        "ta": "இருபால் ரகம்"
+      },
+      "duration_days": "Fruiting 9 mo",
+      "regions": {
+        "en": "South India",
+        "ta": "தென்னிந்தியா"
+      },
+      "season": {
+        "en": "Year-round",
+        "ta": "ஆண்டு முழுவதும்"
+      },
+      "yield_potential": {
+        "en": "70–85 t/ha",
+        "ta": "70–85 டன்/எக்"
+      },
+      "features": {
+        "en": "Good keeping quality.",
+        "ta": "நல்ல சேமிப்புத் தரம்."
+      }
+    }
+  ],
+  "seasons": {
+    "en": "Feb–Mar, Jun–Jul, Oct–Nov (avoid heavy monsoon peak at planting).",
+    "ta": "பிப்–மார், ஜூன்–ஜூலை, அக்–நவ (கனமழை தவிர்க்கவும்)."
+  },
+  "land_preparation": {
+    "en": "Plough + raised beds/mounds (30 cm high) + 45×45×45 cm pits with 10 kg FYM + Trichoderma.",
+    "ta": "உழவு + 30 செ.மீ மேட்டுப் பாத்தி + 45 செ.மீ குழியில் 10 கிலோ தொழுஉரம்."
+  },
+  "seed_selection": {
+    "en": "Gynodioecious hybrids: 100–150 g/ha; Dioecious (CO 8): 500 g/ha. Treat seed with Trichoderma.",
+    "ta": "இருபால் ஒட்டு: 100–150 கிராம்/எக்; CO 8: 500 கிராம்/எக்."
+  },
+  "nursery_management": {
+    "en": "Raise seedlings in polybags (coco-peat + soil + vermicompost) inside 40-mesh net house for 45 days (15–20 cm tall) to prevent PRSV.",
+    "ta": "PRSV வைரஸ் தடுக்க 40-மெஷ் வலைக்குள் 45 நாள் பாலித்தீன் பை நாற்றுகள் வளர்க்கவும்."
+  },
+  "sowing_transplanting": {
+    "en": "1.8×1.8 m (~3,000 plants/ha) or 2.0×2.0 m; keep collar ABOVE soil line to prevent collar rot.",
+    "ta": "1.8×1.8 மீ இடைவெளியில் நட்டுத் தண்டு அழுகல் தடுக்க மட்டத்திற்கு மேல் நடவும்."
+  },
+  "calendar": [
+    {
+      "day_range": "Months 1 – 2",
+      "stage": {
+        "en": "Establishment",
+        "ta": "வேர் பிடிப்பு"
+      },
+      "expected_condition": {
+        "en": "New leaves",
+        "ta": "புதிய இலைகள்"
+      },
+      "activities": {
+        "en": "Transplant on raised mound; install drip away from trunk.",
+        "ta": "மேட்டில் நடவு; தண்டைத் தொடாதவாறு சொட்டுநீர்."
+      },
+      "irrigation": {
+        "en": "8–10 L/plant/day (drip)",
+        "ta": "8–10 லி/செடி/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "Start bi-monthly/weekly NPK",
+        "ta": "உரமிடல் தொடக்கம்"
+      },
+      "weed_mgmt": {
+        "en": "Hand weed",
+        "ta": "கைக்களை"
+      },
+      "pest_monitoring": {
+        "en": "Watch aphids (PRSV vector)",
+        "ta": "அசுவினி கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch collar rot",
+        "ta": "அடித்தண்டு அழுகல்"
+      },
+      "precautions": {
+        "en": "NEVER touch wet soil to stem!",
+        "ta": "தண்டில் நீர் படக் கூடாது!"
+      },
+      "expected_outcome": {
+        "en": "Healthy young plants",
+        "ta": "ஆரோக்கியச் செடிகள்"
+      }
+    },
+    {
+      "day_range": "Months 3 – 5",
+      "stage": {
+        "en": "Vegetative & Sexing",
+        "ta": "வளர்ச்சி & பாலினத் தேர்வு"
+      },
+      "expected_condition": {
+        "en": "First flower buds",
+        "ta": "முதல் பூக்கள்"
+      },
+      "activities": {
+        "en": "For dioecious (CO 8), thin to 1 male per 10 females at flowering.",
+        "ta": "CO 8 ரகத்தில் 10 பெண் மரத்திற்கு 1 ஆண் மரம் மட்டும் விடவும்."
+      },
+      "irrigation": {
+        "en": "12–16 L/plant/day",
+        "ta": "12–16 லி/செடி/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "NPK every 2 months (50:50:50 g)",
+        "ta": "2 மாதத்திற்கு ஒருமுறை 50:50:50 கி"
+      },
+      "weed_mgmt": {
+        "en": "Mulch",
+        "ta": "மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Watch Papaya Mealybug!",
+        "ta": "பப்பாளி மாவுப்பூச்சி!"
+      },
+      "disease_monitoring": {
+        "en": "Rogue PRSV plants immediately",
+        "ta": "வைரஸ் மரம் உடனே நீக்கம்"
+      },
+      "precautions": {
+        "en": "Keep border maize barrier",
+        "ta": "மக்காச்சோள வரப்புப் பயிர்"
+      },
+      "expected_outcome": {
+        "en": "Fruit-bearing stand",
+        "ta": "காய்க்கும் மரங்கள்"
+      }
+    },
+    {
+      "day_range": "Months 6 – 9",
+      "stage": {
+        "en": "Flowering & Fruit Set",
+        "ta": "பூ & காய் பிடிப்பு"
+      },
+      "expected_condition": {
+        "en": "Fruits stacking on trunk",
+        "ta": "தண்டில் வரிசையாகக் காய்கள்"
+      },
+      "activities": {
+        "en": "Fruit thinning if overcrowded; spray Borax 0.1% + ZnSO4 0.25%.",
+        "ta": "நெருக்கக் காய் கலைத்தல்; போரான்/துத்தநாகம் தெளிப்பு."
+      },
+      "irrigation": {
+        "en": "16–20 L/plant/day",
+        "ta": "16–20 லி/செடி/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "High Potash + Boron",
+        "ta": "அதிக பொட்டாஷ் + போரான்"
+      },
+      "weed_mgmt": {
+        "en": "Clean",
+        "ta": "சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Monitor Mealybug & Whitefly",
+        "ta": "மாவுப்பூச்சி & வெள்ளை ஈ"
+      },
+      "disease_monitoring": {
+        "en": "Watch Powdery Mildew",
+        "ta": "சாம்பல் நோய்"
+      },
+      "precautions": {
+        "en": "Ensure drainage in rain",
+        "ta": "மழையில் வடிகால்"
+      },
+      "expected_outcome": {
+        "en": "Heavy fruit column",
+        "ta": "நிறைந்த காய்கள்"
+      }
+    },
+    {
+      "day_range": "Months 9 – 24+",
+      "stage": {
+        "en": "Maturity & Continuous Harvest",
+        "ta": "முதிர்ச்சி & தொடர் அறுவடை"
+      },
+      "expected_condition": {
+        "en": "Yellow-orange tinge at apex",
+        "ta": "நுனியில் மஞ்சள் நிறம்"
+      },
+      "activities": {
+        "en": "Harvest when skin shows first yellow streak; wrap in paper/foam.",
+        "ta": "முதல் மஞ்சள் கோடு தெரியும்போது அறுவடை."
+      },
+      "irrigation": {
+        "en": "Steady 18–22 L/plant/day",
+        "ta": "18–22 லி/செடி/நாள்"
+      },
+      "nutrient_mgmt": {
+        "en": "Continue 2-month NPK splits",
+        "ta": "தொடர் உரமிடல்"
+      },
+      "weed_mgmt": {
+        "en": "Clean",
+        "ta": "சுத்தம்"
+      },
+      "pest_monitoring": {
+        "en": "Monitor fruit fly",
+        "ta": "பழ ஈ கண்காணிப்பு"
+      },
+      "disease_monitoring": {
+        "en": "Watch anthracnose",
+        "ta": "ஆந்த்ராக்னோஸ்"
+      },
+      "precautions": {
+        "en": "Do not bruise latex-rich skin",
+        "ta": "தோலில் அடிபடாமல் பறிக்கவும்"
+      },
+      "expected_outcome": {
+        "en": "75–110 t/ha total",
+        "ta": "75–110 டன்/எக் மகசூல்"
+      }
+    },
+    {
+      "day_range": "Months 12 – 30",
+      "stage": {
+        "en": "Second Year Maintenance",
+        "ta": "2ம் ஆண்டுப் பராமரிப்பு"
+      },
+      "expected_condition": {
+        "en": "Continued fruiting",
+        "ta": "தொடர் காய்ப்பு"
+      },
+      "activities": {
+        "en": "Prune dead lower petioles; support heavy trees in wind.",
+        "ta": "காய்ந்த மட்டை நீக்கம்; காற்றில் ஆதரவு."
+      },
+      "irrigation": {
+        "en": "Drip",
+        "ta": "சொட்டுநீர்"
+      },
+      "nutrient_mgmt": {
+        "en": "10 kg FYM/yr + NPK",
+        "ta": "10 கிலோ தொழுஉரம் + NPK"
+      },
+      "weed_mgmt": {
+        "en": "Mulch",
+        "ta": "மூடாக்கு"
+      },
+      "pest_monitoring": {
+        "en": "Acerophagus papayae wasp for mealybug",
+        "ta": "அசிரோபேகஸ் ஒட்டுண்ணி"
+      },
+      "disease_monitoring": {
+        "en": "Watch collar rot",
+        "ta": "அடித்தண்டு அழுகல்"
+      },
+      "precautions": {
+        "en": "Replace orchard after 2.5–3 yrs",
+        "ta": "3 ஆண்டில் மறுநடவு"
+      },
+      "expected_outcome": {
+        "en": "Sustained income",
+        "ta": "தொடர் வருமானம்"
+      }
+    },
+    {
+      "day_range": "Post-Harvest",
+      "stage": {
+        "en": "Grading, Wrapping & Ripening",
+        "ta": "தரம் பிரிப்பு & சேமிப்பு"
+      },
+      "expected_condition": {
+        "en": "Spotless fruits",
+        "ta": "சுத்தமான பழங்கள்"
+      },
+      "activities": {
+        "en": "Wash, grade, wrap individually in paper/net sleeves, pack single-layer in CFB boxes; store at 12–13°C.",
+        "ta": "கழுவித் தரம் பிரித்து அட்டைப் பெட்டியில் 12–13°C-ல் சேமிப்பு."
+      },
+      "irrigation": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "nutrient_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "weed_mgmt": {
+        "en": "N/A",
+        "ta": "பொருந்தாது"
+      },
+      "pest_monitoring": {
+        "en": "Clean packhouse",
+        "ta": "சுத்தம்"
+      },
+      "disease_monitoring": {
+        "en": "Anthracnose check",
+        "ta": "அழுகல் பரிசோதனை"
+      },
+      "precautions": {
+        "en": "No Calcium Carbide!",
+        "ta": "கார்பைடு கல் வேண்டாம்!"
+      },
+      "expected_outcome": {
+        "en": "Sweet golden papayas",
+        "ta": "இனிப்பான பப்பாளி"
+      }
+    }
+  ],
+  "irrigation": {
+    "en": "Drip irrigation (8–22 L/plant/day) keeping water 20–30 cm away from trunk; never let water touch stem.",
+    "ta": "தண்டிலிருந்து 20–30 செ.மீ தள்ளி சொட்டுநீர் இடவும்; தண்டில் நீர் படக் கூடாது."
+  },
+  "fertilizer_notes": {
+    "en": "TNAU dose: 50:50:50 g N:P2O5:K2O per plant every 2 months (300:300:300 g/plant/year) + 10 kg FYM.",
+    "ta": "TNAU பரிந்துரை: 2 மாதத்திற்கு ஒருமுறை 50:50:50 கிராம் N:P2O5:K2O/மரம் + 10 கிலோ தொழுஉரம்."
+  },
+  "fertilizer_table": [
+    {
+      "stage": {
+        "en": "Basal (Pit)",
+        "ta": "குழி அடியுரம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "10 kg FYM + Trichoderma/plant",
+        "ta": "10 கிலோ தொழுஉரம் + டிரைக்கோடெர்மா"
+      },
+      "method": {
+        "en": "Mix in mound/pit",
+        "ta": "குழியில் கலக்கவும்"
+      },
+      "source": "TNAU"
+    },
+    {
+      "stage": {
+        "en": "Every 2 Months (from 3rd mo)",
+        "ta": "2 மாதத்திற்கு ஒருமுறை"
+      },
+      "nutrient": {
+        "en": "N:P2O5:K2O",
+        "ta": "N:P2O5:K2O"
+      },
+      "quantity": {
+        "en": "50:50:50 g/plant (300 g/yr)",
+        "ta": "50:50:50 கிராம்/மரம்"
+      },
+      "method": {
+        "en": "Ring 30 cm away from stem",
+        "ta": "தண்டிலிருந்து 30 செ.மீ தள்ளி"
+      },
+      "source": "TNAU / IIHR"
+    },
+    {
+      "stage": {
+        "en": "Organic / Micronutrient",
+        "ta": "தொழுஉரம் / நுண்ணூட்டம்"
+      },
+      "nutrient": {
+        "en": "FYM + Biofertilizers",
+        "ta": "தொழுஉரம் + உயிர் உரம்"
+      },
+      "quantity": {
+        "en": "12.5 t/ha FYM + Rhizobium/Azospirillum + PSB",
+        "ta": "12.5 டன் தொழுஉரம் + உயிர் உரம்"
+      },
+      "method": {
+        "en": "Incorporate before planting",
+        "ta": "நடவுக்கு முன் மண்ணில் கலக்கவும்"
+      },
+      "source": "TNAU / ICAR"
+    }
+  ],
+  "weed_management": {
+    "en": "Hand weeding & organic mulching around mounds.",
+    "ta": "மேட்டுப் பாத்திகளைச் சுற்றிக் கைக்களை எடுத்தல் மற்றும் இயற்கை மூடாக்கு இடுதல் மூலம் களைகளைக் கட்டுப்படுத்தவும்."
+  },
+  "pests": [
+    {
+      "name_en": "Papaya Mealybug",
+      "name_ta": "பப்பாளி மாவுப்பூச்சி",
+      "scientific_name": "Paracoccus marginatus",
+      "affected_parts": {
+        "en": "Leaves, stems & fruits",
+        "ta": "இலை, தண்டு & காய்"
+      },
+      "symptoms": {
+        "en": "Thick white waxy colonies & black sooty mold.",
+        "ta": "வெள்ளை மெழுகு பூச்சி & கரும்பூஞ்சாணம்."
+      },
+      "favourable_conditions": {
+        "en": "Dry warm weather",
+        "ta": "வறண்ட வெப்பம்"
+      },
+      "risk_stage": {
+        "en": "All stages",
+        "ta": "அனைத்து நிலை"
+      },
+      "prevention": {
+        "en": "DO NOT spray broad-spectrum chemicals; release Acerophagus papayae parasitoid wasp (100/acre)!",
+        "ta": "ரசாயனம் தெளிக்காதீர்கள்; அசிரோபேகஸ் பாப்பாயே ஒட்டுண்ணி வெளியிடவும்!"
+      },
+      "management": {
+        "en": "Classical biocontrol via KVK/TNAU.",
+        "ta": "KVK மூலம் ஒட்டுண்ணி வெளியீடு."
+      }
+    },
+    {
+      "name_en": "Aphids (PRSV Vector)",
+      "name_ta": "அசுவினி",
+      "scientific_name": "Myzus persicae",
+      "affected_parts": {
+        "en": "Leaves",
+        "ta": "இலைகள்"
+      },
+      "symptoms": {
+        "en": "Transmits Papaya Ringspot Virus.",
+        "ta": "வளையப் புள்ளி வைரஸ் பரப்புதல்."
+      },
+      "favourable_conditions": {
+        "en": "Dry spells",
+        "ta": "வறட்சி"
+      },
+      "risk_stage": {
+        "en": "1–6 months",
+        "ta": "1–6 மாதம்"
+      },
+      "prevention": {
+        "en": "2 rows maize border barrier; 40-mesh nursery.",
+        "ta": "மக்காச்சோள வரப்புப் பயிர்."
+      },
+      "management": {
+        "en": "Neem oil 3%.",
+        "ta": "வேப்ப எண்ணெய் 3%."
+      }
+    },
+    {
+      "name_en": "Root-Knot Nematode",
+      "name_ta": "வேர் முடிச்சு நூற்புழு",
+      "scientific_name": "Meloidogyne incognita",
+      "affected_parts": {
+        "en": "Roots",
+        "ta": "வேர்கள்"
+      },
+      "symptoms": {
+        "en": "Galls on roots & stunted plants.",
+        "ta": "வேரில் முடிச்சு & குட்டை."
+      },
+      "favourable_conditions": {
+        "en": "Sandy soil",
+        "ta": "மணல் நிலம்"
+      },
+      "risk_stage": {
+        "en": "All stages",
+        "ta": "அனைத்து நிலை"
+      },
+      "prevention": {
+        "en": "Neem cake + Paecilomyces.",
+        "ta": "வேப்பம் புண்ணாக்கு."
+      },
+      "management": {
+        "en": "Marigold intercrop.",
+        "ta": "செண்டுமல்லி ஊடுபயிர்."
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "name_en": "Papaya Ringspot Virus (PRSV)",
+      "name_ta": "வளையப் புள்ளி வைரஸ்",
+      "causal_organism": "Potyvirus (Aphid vector)",
+      "disease_type": {
+        "en": "Viral",
+        "ta": "வைரஸ்"
+      },
+      "symptoms": {
+        "en": "Mosaic mottling, shoestring leaves & dark green ringspots on fruits.",
+        "ta": "இலை சுருங்கி பழத்தில் கரும்பச்சை வளையப் புள்ளிகள்."
+      },
+      "favourable_conditions": {
+        "en": "Aphid vector",
+        "ta": "அசுவினி"
+      },
+      "prevention": {
+        "en": "40-mesh net nursery + maize border crop; rogue infected trees early.",
+        "ta": "வலை நாற்றங்கால் + மக்காச்சோள வரப்பு."
+      },
+      "management": {
+        "en": "Uproot & destroy infected trees.",
+        "ta": "நோயுற்ற மரத்தை உடனே அகற்றவும்."
+      }
+    },
+    {
+      "name_en": "Collar / Foot Rot",
+      "name_ta": "அடித்தண்டு அழுகல்",
+      "causal_organism": "Pythium aphanidermatum",
+      "disease_type": {
+        "en": "Oomycete",
+        "ta": "பூஞ்சாண வகை"
+      },
+      "symptoms": {
+        "en": "Water-soaked soft rot at ground level; tree topples.",
+        "ta": "அடித்தண்டு அழுகி மரம் சாய்தல்."
+      },
+      "favourable_conditions": {
+        "en": "Waterlogging touching stem",
+        "ta": "தண்டில் நீர் தேக்கம்"
+      },
+      "prevention": {
+        "en": "Plant on 30 cm raised mounds; keep drip away from stem; Trichoderma.",
+        "ta": "மேட்டில் நடவு; தண்டில் நீர் படாமல் பாசனம்."
+      },
+      "management": {
+        "en": "Drain water & drench Trichoderma.",
+        "ta": "நீர் வடித்து டிரைக்கோடெர்மா."
+      }
+    },
+    {
+      "name_en": "Powdery Mildew",
+      "name_ta": "சாம்பல் நோய்",
+      "causal_organism": "Oidium caricae",
+      "disease_type": {
+        "en": "Fungal",
+        "ta": "பூஞ்சாண நோய்"
+      },
+      "symptoms": {
+        "en": "White powder on leaf underside.",
+        "ta": "இலை அடியில் வெள்ளைப் பொடி."
+      },
+      "favourable_conditions": {
+        "en": "Cool weather",
+        "ta": "குளிர்"
+      },
+      "prevention": {
+        "en": "Clean orchard.",
+        "ta": "சுத்தம்."
+      },
+      "management": {
+        "en": "Wettable sulphur per AO.",
+        "ta": "AO ஆலோசனை."
+      }
+    }
+  ],
+  "deficiencies": [
+    {
+      "nutrient": {
+        "en": "Nitrogen (N)",
+        "ta": "தழைச்சத்து (N)"
+      },
+      "symptoms": {
+        "en": "Uniform yellowing of older lower leaves and stunted growth in Papaya.",
+        "ta": "பப்பாளி பயிரில் கீழ் பழைய இலைகள் சீராக மஞ்சளாதல் மற்றும் குட்டை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Insufficient basal/top N or leaching under heavy rain.",
+        "ta": "போதுமான தழைச்சத்து இடாமை அல்லது மழையில் சத்து வடிதல்."
+      },
+      "verification": {
+        "en": "Soil Health Card & Leaf Colour Chart (LCC).",
+        "ta": "மண் வள அட்டை & இலை வண்ண அட்டை (LCC)."
+      },
+      "corrective_action": {
+        "en": "Apply recommended split N or 1–2% urea foliar spray.",
+        "ta": "பரிந்துரை அளவு மேலுரம் அல்லது 1–2% யூரியா தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Phosphorus (P)",
+        "ta": "மணிச்சத்து (P)"
+      },
+      "symptoms": {
+        "en": "Purplish-red tint on older leaves, poor root & tiller growth.",
+        "ta": "பழைய இலைகளில் ஊதா நிறம், குறைந்த வேர் மற்றும் கிளை வளர்ச்சி."
+      },
+      "causes": {
+        "en": "Low soil P, acidic/alkaline pH fixation.",
+        "ta": "குறைந்த மணிச்சத்து, அமில/கார pH."
+      },
+      "verification": {
+        "en": "Soil test for available P.",
+        "ta": "மண் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply basal SSP/DAP + Phosphobacteria per soil test.",
+        "ta": "அடியுரமாக பாஸ்பேட் + பாஸ்போபாக்டீரியா இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Potassium (K)",
+        "ta": "சாம்பல்சத்து (K)"
+      },
+      "symptoms": {
+        "en": "Tip and marginal scorching of older leaves; weak stalks prone to lodging.",
+        "ta": "பழைய இலைகளின் ஓரங்கள் கருகுதல்; பயிர் சாயும் தன்மை."
+      },
+      "causes": {
+        "en": "Light sandy soils or continuous N-only fertilization.",
+        "ta": "மணல் நிலம் அல்லது யூரியா மட்டும் இடுதல்."
+      },
+      "verification": {
+        "en": "Soil K test & tissue analysis.",
+        "ta": "மண் மற்றும் இலைப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply MOP/SOP per Soil Health Card.",
+        "ta": "மண் பரிசோதனைப்படி பொட்டாஷ் இடுதல்."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Zinc (Zn)",
+        "ta": "துத்தநாகம் (Zn)"
+      },
+      "symptoms": {
+        "en": "Interveinal chlorosis, bleached bands or rusty spots on young leaves; stunted internodes.",
+        "ta": "இளம் இலைகளில் நரம்புகளுக்கிடையே வெளுப்பு / துருப் புள்ளிகள்."
+      },
+      "causes": {
+        "en": "Calcareous/alkaline soils or high-P buildup.",
+        "ta": "சுண்ணாம்பு மண் அல்லது அதிக பாஸ்பரஸ்."
+      },
+      "verification": {
+        "en": "Soil DTPA-Zn test.",
+        "ta": "மண் துத்தநாகப் பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Apply ZnSO4 25 kg/ha basal or 0.5% ZnSO4 foliar spray.",
+        "ta": "அடியுரமாக 25 கிலோ/எக் அல்லது 0.5% ஜிங்க் சல்பேட் தெளிப்பு."
+      }
+    },
+    {
+      "nutrient": {
+        "en": "Iron (Fe)",
+        "ta": "இரும்புச்சத்து (Fe)"
+      },
+      "symptoms": {
+        "en": "Interveinal yellowing (chlorosis) on youngest emerging leaves while veins stay green.",
+        "ta": "புதிய நுனி இலைகளில் நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் இருத்தல்."
+      },
+      "causes": {
+        "en": "High pH calcareous soils or waterlogging.",
+        "ta": "அதிக pH சுண்ணாம்பு மண்."
+      },
+      "verification": {
+        "en": "Soil pH & Fe test.",
+        "ta": "மண் pH & இரும்புச்சத்து பரிசோதனை."
+      },
+      "corrective_action": {
+        "en": "Foliar spray of FeSO4 0.5% + citric acid 0.1% twice at 10-day intervals.",
+        "ta": "0.5% பெர்ரஸ் சல்பேட் + 0.1% சிட்ரிக் அமிலம் இலை வழி தெளிப்பு."
+      }
+    }
+  ],
+  "weather_management": {
+    "en": "Open drainage immediately in heavy rain; mound planting saves papaya from collar rot.",
+    "ta": "மழையில் உடனே வடிகால் திறக்கவும்; மேட்டுப் பாத்தி நடவு அவசியம்."
+  },
+  "organic_cultivation": {
+    "en": "10 kg FYM + Trichoderma + neem cake + Acerophagus papayae wasp biocontrol.",
+    "ta": "10 கிலோ தொழுஉரம் + டிரைக்கோடெர்மா + அசிரோபேகஸ் ஒட்டுண்ணி."
+  },
+  "intercultural_operations": {
+    "en": "Mound planting, thinning male trees (CO 8), fruit thinning, maize border.",
+    "ta": "மேட்டு நடவு, ஆண் மரம் குறைத்தல், காய் கலைத்தல், மக்காச்சோள வரப்பு."
+  },
+  "harvesting": {
+    "en": "Harvest at 9–10 months when fruit apex shows first yellow-orange tinge.",
+    "ta": "9–10 மாதத்தில் பழ நுனி மஞ்சளாகும்போது அறுவடை."
+  },
+  "post_harvest": {
+    "en": "Wrap in paper/foam sleeves, pack single-layer in CFB boxes, store at 12–13°C.",
+    "ta": "காகிதத்தில் சுற்றி அட்டைப் பெட்டியில் 12–13°C-ல் சேமிப்பு."
+  },
+  "yield_economics": {
+    "en": "75–110 t/ha over 2 years. Net Profit = (Yield × Selling Price) − Cultivation Cost.",
+    "ta": "2 ஆண்டில் 75–110 டன்/எக்டர். நிகர லாபம் = வருமானம் − செலவு."
+  },
+  "mistakes": [
+    {
+      "mistake": {
+        "en": "Planting in flat waterlogged pits",
+        "ta": "பள்ளத்தில் நீர் தேங்கும் வகையில் நடுதல்"
+      },
+      "why_it_happens": {
+        "en": "No raised mound",
+        "ta": "மேட்டுப் பாத்தி இல்லாமை"
+      },
+      "crop_impact": {
+        "en": "Collar rot kills trees within 48 hrs of rain",
+        "ta": "மழையில் 48 மணி நேரத்தில் மரம் சாயும்"
+      },
+      "prevention": {
+        "en": "Plant on 30 cm raised mounds",
+        "ta": "30 செ.மீ மேட்டில் நடவு"
+      },
+      "correct_practice": {
+        "en": "Raised mound + drip 30 cm away from stem",
+        "ta": "மேட்டு நடவு + தண்டைத் தள்ளி சொட்டுநீர்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Skipping Soil Health Card testing",
+        "ta": "மண் பரிசோதனை செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Relying on guesswork",
+        "ta": "அனுமானத்தில் உரமிடுதல்"
+      },
+      "crop_impact": {
+        "en": "Nutrient imbalance & wasted fertilizer cost",
+        "ta": "சத்து சமநிலையின்மை & வீண் செலவு"
+      },
+      "prevention": {
+        "en": "Test soil every 2–3 years",
+        "ta": "2–3 ஆண்டுக்கு ஒருமுறை மண் பரிசோதனை"
+      },
+      "correct_practice": {
+        "en": "Apply NPK & micronutrients per soil test",
+        "ta": "மண் வள அட்டைப்படி உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Excessive Urea application",
+        "ta": "அதிகப்படியான யூரியா இடுதல்"
+      },
+      "why_it_happens": {
+        "en": "Chasing dark green foliage",
+        "ta": "பசுமைக்காக அதிக யூரியா"
+      },
+      "crop_impact": {
+        "en": "Lodging, pest & disease surge",
+        "ta": "பயிர் சாய்தல், பூச்சி-நோய் அதிகரிப்பு"
+      },
+      "prevention": {
+        "en": "Use Leaf Colour Chart & split doses",
+        "ta": "LCC & பிரித்து உரமிடுதல்"
+      },
+      "correct_practice": {
+        "en": "Balanced N:P:K application",
+        "ta": "சமச்சீர் N:P:K உரமிடல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Ignoring seed treatment",
+        "ta": "விதை நேர்த்தி செய்யாமை"
+      },
+      "why_it_happens": {
+        "en": "Sowing directly from bag",
+        "ta": "நேரடியாக விதைத்தல்"
+      },
+      "crop_impact": {
+        "en": "Seed-borne diseases & poor stand",
+        "ta": "விதை வழி நோய்கள் & குறைந்த முளைப்பு"
+      },
+      "prevention": {
+        "en": "Treat seeds 24 hrs before sowing",
+        "ta": "விதைப்புக்கு 24 மணி முன் நேர்த்தி"
+      },
+      "correct_practice": {
+        "en": "Bio-agent/recommended seed treatment",
+        "ta": "உயிர்/பரிந்துரை விதை நேர்த்தி"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Late weeding after 45 days",
+        "ta": "45 நாட்களுக்குப் பின் களை எடுத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Labor shortage",
+        "ta": "ஆள் பற்றாக்குறை"
+      },
+      "crop_impact": {
+        "en": "30–40% yield loss from early competition",
+        "ta": "ஆரம்பக் களைப் போட்டியால் 30–40% இழப்பு"
+      },
+      "prevention": {
+        "en": "Plan weeding at 15–35 DAS/DAT",
+        "ta": "15–35 நாளில் களை எடுத்தல்"
+      },
+      "correct_practice": {
+        "en": "Keep crop weed-free in critical first 40 days",
+        "ta": "முதல் 40 நாட்கள் களை இல்லாமல் வைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Storing grain with high moisture",
+        "ta": "அதிக ஈரப்பதத்துடன் தானிய சேமிப்பு"
+      },
+      "why_it_happens": {
+        "en": "Insufficient sun-drying",
+        "ta": "சரியாகக் காய வைக்காதது"
+      },
+      "crop_impact": {
+        "en": "Mold, aflatoxin & weevil infestation",
+        "ta": "பூஞ்சாணம் மற்றும் வண்டு தாக்குதல்"
+      },
+      "prevention": {
+        "en": "Check moisture before bagging",
+        "ta": "மூட்டை பிடிக்குமுன் ஈரப்பதம் பார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Dry to <=12–14% moisture before storage",
+        "ta": "12–14% ஈரப்பதத்திற்குக் காய வைத்து சேமித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Sowing at wrong depth",
+        "ta": "தவறான ஆழத்தில் விதைத்தல்"
+      },
+      "why_it_happens": {
+        "en": "Unadjusted seed drill/plough",
+        "ta": "சீரற்ற உழவு"
+      },
+      "crop_impact": {
+        "en": "Patchy germination & weak seedlings",
+        "ta": "சீரற்ற முளைப்பு"
+      },
+      "prevention": {
+        "en": "Calibrate sowing depth",
+        "ta": "விதைப்பு ஆழம் சரிபார்த்தல்"
+      },
+      "correct_practice": {
+        "en": "Sow at recommended 2–5 cm depth",
+        "ta": "பரிந்துரைக்கப்பட்ட ஆழத்தில் விதைத்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Waterlogging in early growth",
+        "ta": "ஆரம்ப வளர்ச்சியில் நீர் தேக்கம்"
+      },
+      "why_it_happens": {
+        "en": "Lack of field drainage channels",
+        "ta": "வடிகால் வாய்க்கால் இன்மை"
+      },
+      "crop_impact": {
+        "en": "Root asphyxiation & yellowing",
+        "ta": "வேர் அழுகல் & மஞ்சளாதல்"
+      },
+      "prevention": {
+        "en": "Prepare perimeter drains",
+        "ta": "வயலைச் சுற்றி வடிகால் அமைத்தல்"
+      },
+      "correct_practice": {
+        "en": "Drain excess rainwater immediately",
+        "ta": "மழைநீரை உடனே வடித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Calendar pesticide spraying without scouting",
+        "ta": "பூச்சி பார்க்காமல் மருந்து தெளித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Fear of pest outbreak",
+        "ta": "பயம் காரணமாக"
+      },
+      "crop_impact": {
+        "en": "Destroys beneficial predators & raises cost",
+        "ta": "நன்மை செய்யும் பூச்சிகள் அழிதல்"
+      },
+      "prevention": {
+        "en": "Monitor weekly & check ETL",
+        "ta": "வாரந்தோறும் கண்காணிப்பு"
+      },
+      "correct_practice": {
+        "en": "Follow IPM & spray only above ETL",
+        "ta": "IPM முறைப்படி தேவைப்படும்போது மட்டும் தெளித்தல்"
+      }
+    },
+    {
+      "mistake": {
+        "en": "Delayed harvesting after full maturity",
+        "ta": "முதிர்ந்த பின் அறுவடையைத் தாமதித்தல்"
+      },
+      "why_it_happens": {
+        "en": "Waiting for labor/harvester",
+        "ta": "ஆள்/இயந்திரம் தாமதம்"
+      },
+      "crop_impact": {
+        "en": "Grain shattering, bird loss & rain damage",
+        "ta": "மணி உதிர்தல் & மழைச் சேதம்"
+      },
+      "prevention": {
+        "en": "Book harvester early",
+        "ta": "முன்கூட்டியே ஏற்பாடு"
+      },
+      "correct_practice": {
+        "en": "Harvest promptly at physiological maturity",
+        "ta": "முதிர்ந்தவுடன் உடனே அறுவடை"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "When is the best time to sow Papaya?",
+        "ta": "பப்பாளி விதைக்க சிறந்த பருவம் எது?"
+      },
+      "answer": {
+        "en": "Feb–Mar, Jun–Jul, Oct–Nov.",
+        "ta": "பிப்–மார், ஜூன்–ஜூலை, அக்–நவ."
+      }
+    },
+    {
+      "question": {
+        "en": "How much Papaya seed is required per acre/hectare?",
+        "ta": "ஒரு ஏக்கர்/எக்டருக்கு எவ்வளவு பப்பாளி விதை தேவை?"
+      },
+      "answer": {
+        "en": "100–150 g/ha (Red Lady) | 500 g/ha (CO 8).",
+        "ta": "100–150 கிராம்/எக் (ரெட் லேடி) | 500 கிராம்/எக் (CO 8)."
+      }
+    },
+    {
+      "question": {
+        "en": "How frequently should I irrigate Papaya?",
+        "ta": "பப்பாளி பயிருக்கு எப்போது நீர்ப்பாசனம் செய்ய வேண்டும்?"
+      },
+      "answer": {
+        "en": "Drip 8–22 L/plant/day kept 30 cm away from trunk.",
+        "ta": "தண்டிலிருந்து 30 செ.மீ தள்ளி சொட்டுநீர் 8–22 லி/நாள்."
+      }
+    },
+    {
+      "question": {
+        "en": "When should fertilizer be applied to Papaya?",
+        "ta": "பப்பாளி பயிருக்கு உரம் எப்போது இட வேண்டும்?"
+      },
+      "answer": {
+        "en": "50:50:50 g NPK/plant every 2 months.",
+        "ta": "2 மாதத்திற்கு ஒருமுறை 50:50:50 கிராம் NPK/மரம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I identify nutrient deficiency in Papaya?",
+        "ta": "பப்பாளி பயிரில் ஊட்டச்சத்துக் குறைபாட்டை எப்படி அறிவது?"
+      },
+      "answer": {
+        "en": "Yellowing of lower leaves indicates N deficiency; marginal scorching indicates K; young leaf chlorosis indicates Zn/Fe. Confirm with a Soil Health Card.",
+        "ta": "கீழ் இலை மஞ்சள் = தழைச்சத்து; ஓரக் கருகல் = பொட்டாஷ்; இளம் இலை வெளுப்பு = துத்தநாகம்/இரும்பு. மண் பரிசோதனை மூலம் உறுதி செய்யவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are Papaya leaves turning yellow?",
+        "ta": "பப்பாளி இலைகள் ஏன் மஞ்சளாகின்றன?"
+      },
+      "answer": {
+        "en": "Common causes include Nitrogen/Zinc deficiency, waterlogging, root/stem pest damage, or foliar disease. Check soil drainage and roots before spraying.",
+        "ta": "தழைச்சத்து/துத்தநாகக் குறைபாடு, நீர் தேக்கம், வேர்/தண்டுப் பூச்சி அல்லது இலை நோய் காரணமாக இருக்கலாம்."
+      }
+    },
+    {
+      "question": {
+        "en": "How can I prevent major pests in Papaya?",
+        "ta": "பப்பாளி பயிரில் முக்கியப் பூச்சிகளை எவ்வாறு தடுப்பது?"
+      },
+      "answer": {
+        "en": "Maize border, 40-mesh nursery, and Acerophagus papayae wasp for mealybug.",
+        "ta": "மக்காச்சோள வரப்பு, வலை நாற்றங்கால் & அசிரோபேகஸ் ஒட்டுண்ணி."
+      }
+    },
+    {
+      "question": {
+        "en": "When can I harvest Papaya?",
+        "ta": "பப்பாளி அறுவடை எப்போது செய்யலாம்?"
+      },
+      "answer": {
+        "en": "9–10 months onwards when yellow streak appears.",
+        "ta": "9–10 மாதம் முதல் மஞ்சள் கோடு தோன்றும்போது."
+      }
+    },
+    {
+      "question": {
+        "en": "How should harvested Papaya be stored?",
+        "ta": "அறுவடை செய்த பப்பாளி தானியத்தை எவ்வாறு சேமிப்பது?"
+      },
+      "answer": {
+        "en": "Wrap in paper sleeves, pack in CFB boxes, store at 12–13°C.",
+        "ta": "அட்டைப் பெட்டியில் 12–13°C-ல் சேமிப்பு."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the expected yield of Papaya?",
+        "ta": "பப்பாளி பயிரில் எதிர்பார்க்கப்படும் மகசூல் எவ்வளவு?"
+      },
+      "answer": {
+        "en": "75–110 t/ha over 2 years.",
+        "ta": "2 ஆண்டில் 75–110 டன்/எக்டர்."
+      }
+    },
+    {
+      "question": {
+        "en": "How to control Papaya Mealybug?",
+        "ta": "பப்பாளி மாவுப்பூச்சியை எப்படிக் கட்டுப்படுத்துவது?"
+      },
+      "answer": {
+        "en": "Release Acerophagus papayae parasitoid wasps (available from KVK/TNAU); avoid chemical sprays.",
+        "ta": "KVK/TNAU-ல் கிடைக்கும் அசிரோபேகஸ் பாப்பாயே ஒட்டுண்ணியை வெளியிடவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do papaya trees topple at base?",
+        "ta": "பப்பாளி அடிமரம் அழுகிச் சாய்வது ஏன்?"
+      },
+      "answer": {
+        "en": "Collar rot from water touching the trunk. Plant on 30 cm mounds with drip 30 cm away.",
+        "ta": "தண்டில் நீர் தேங்குவதால். 30 செ.மீ மேட்டில் நட்டுத் தள்ளி சொட்டுநீர் இடவும்."
+      }
+    },
+    {
+      "question": {
+        "en": "Do Red Lady trees need separate male trees?",
+        "ta": "ரெட் லேடி ரகத்திற்கு ஆண் மரம் தேவையா?"
+      },
+      "answer": {
+        "en": "No, Red Lady is gynodioecious (all plants bear fruit). Only dioecious varieties like CO 8 need 1 male per 10 females.",
+        "ta": "இல்லை, அனைத்து மரமும் காய்க்கும். CO 8-க்கு மட்டும் 10:1 ஆண் மரம் தேவை."
+      }
+    },
+    {
+      "question": {
+        "en": "How to prevent Ringspot Virus (PRSV)?",
+        "ta": "வளையப் புள்ளி வைரஸை எப்படிக் தடுப்பது?"
+      },
+      "answer": {
+        "en": "40-mesh net nursery, 2 rows maize border crop, and rogue infected trees early.",
+        "ta": "வலை நாற்றங்கால் + மக்காச்சோள வரப்பு + நோயுற்ற மரம் நீக்கம்."
+      }
+    },
+    {
+      "question": {
+        "en": "When to harvest papaya?",
+        "ta": "பப்பாளியை எப்போது பறிக்க வேண்டும்?"
+      },
+      "answer": {
+        "en": "When the first yellow-orange streak appears at the fruit apex.",
+        "ta": "பழத்தின் நுனியில் முதல் மஞ்சள் கோடு தெரியும்போது."
+      }
+    }
+  ],
+  "quick_reference": {
+    "Crop / பயிர்": {
+      "en": "Papaya (Carica papaya)",
+      "ta": "பப்பாளி"
+    },
+    "Duration / காலம்": {
+      "en": "Fruiting 9–10 mo (2.5–3 yrs life)",
+      "ta": "9–10 மாதத்தில் காய்ப்பு"
+    },
+    "Spacing / இடைவெளி": {
+      "en": "1.8×1.8 m (3,000/ha)",
+      "ta": "1.8×1.8 மீ (3,000/எக்)"
+    },
+    "Fertilizer / உரம்": {
+      "en": "50:50:50 g NPK/plant every 2 mo",
+      "ta": "50:50:50 கி NPK (2 மாதத்திற்கு ஒருமுறை)"
+    },
+    "Expected Yield / மகசூல்": {
+      "en": "75–110 t/ha",
+      "ta": "75–110 டன்/எக்டர்"
+    }
+  },
+  "checklist": [
+    {
+      "en": "30 cm raised mounds with drainage",
+      "ta": "30 செ.மீ மேட்டுப் பாத்தி"
+    },
+    {
+      "en": "45d net-house polybag seedlings",
+      "ta": "வலை நாற்றங்கால் பாலித்தீன் கன்று"
+    },
+    {
+      "en": "Maize border barrier around field",
+      "ta": "மக்காச்சோள வரப்புப் பயிர்"
+    },
+    {
+      "en": "Drip 30 cm away from trunk",
+      "ta": "தண்டைத் தள்ளி சொட்டுநீர்"
+    },
+    {
+      "en": "50:50:50 g NPK every 2 months",
+      "ta": "2 மாதத்திற்கு ஒருமுறை NPK"
+    },
+    {
+      "en": "Release Acerophagus wasp for mealybug",
+      "ta": "மாவுப்பூச்சிக்கு அசிரோபேகஸ் ஒட்டுண்ணி"
+    },
+    {
+      "en": "Harvest at first yellow streak",
+      "ta": "முதல் மஞ்சள் கோட்டில் அறுவடை"
+    },
+    {
+      "en": "Field drainage channels cleared",
+      "ta": "வடிகால் வாய்க்கால்கள் சுத்தம்"
+    },
+    {
+      "en": "Weekly pest & disease scouting",
+      "ta": "வாரந்தோறும் பூச்சி & நோய் கண்காணிப்பு"
+    },
+    {
+      "en": "Critical flowering/seed-fill irrigation",
+      "ta": "பூக்கும் & காய் பருவப் பாசனம் உறுதி"
+    },
+    {
+      "en": "Clean, dry storage prepared",
+      "ta": "உலர்ந்த சேமிப்பு வசதி தயார்"
+    }
+  ],
+  "references": [
+    {
+      "source": "ICAR - IIHR (Bengaluru)",
+      "title": "Papaya Cultivation & PRSV Management",
+      "url": "https://www.iihr.res.in/",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Papaya Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "expert_review_required": true,
+  "review_notes": "Compiled from ICAR/TNAU/KVK official manuals; pending local agricultural officer review."
+}

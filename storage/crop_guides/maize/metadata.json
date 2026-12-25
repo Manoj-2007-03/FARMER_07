@@ -1,0 +1,71 @@
+{
+  "cropId": "maize",
+  "name": {
+    "en": "Maize",
+    "ta": "மக்காச்சோளம்"
+  },
+  "scientificName": "Zea mays",
+  "botanicalFamily": "Poaceae",
+  "aliases": [
+    "maize",
+    "corn",
+    "makkacholam",
+    "makka",
+    "மக்காச்சோளம்"
+  ],
+  "tanglishAliases": [
+    "makkacholam",
+    "makka cholam",
+    "maize",
+    "corn"
+  ],
+  "version": "1.0",
+  "guides": {
+    "en": {
+      "filePath": "storage/crop_guides/maize/maize_en.pdf",
+      "fileSize": 1431688,
+      "pages": 9,
+      "sha256": "31591f17b18ec26dbc56fc4cd01f1b458dfd5e97ed968c45c22b613ee3a69fbb",
+      "version": "1.0",
+      "status": "validated"
+    },
+    "ta": {
+      "filePath": "storage/crop_guides/maize/maize_ta.pdf",
+      "fileSize": 1465919,
+      "pages": 9,
+      "sha256": "99896372f9f6deb5d86c0754e28fcf8bd191aab634ac4117c9b323926852951d",
+      "version": "1.0",
+      "status": "validated"
+    }
+  },
+  "hasRealPhoto": false,
+  "references": [
+    {
+      "source": "TNAU Agritech Portal",
+      "title": "Maize Crop Production Guide",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_cropproduction_cereal_maize.html",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "source": "ICAR - IIMR (Ludhiana)",
+      "title": "Maize Cultivation & Fall Armyworm IPM",
+      "url": "https://iimr.icar.gov.in/",
+      "verified_date": "2026-12-25"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Pending agricultural officer / expert review."
+    ],
+    "reference_count": 2,
+    "faq_count": 15,
+    "mistake_count": 10,
+    "calendar_stages": 6
+  },
+  "reviewStatus": "pending_expert_review",
+  "lastReviewedAt": "2026-12-25",
+  "approvedAt": null,
+  "published": true
+}
